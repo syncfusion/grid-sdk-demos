@@ -1,0 +1,1133 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>syncfusion.olapgriddemos.wpf</name>
+    </assembly>
+    <members>
+        <member name="T:syncfusion.olapgriddemos.wpf.MDXEditor">
+            <summary>
+            Interaction logic for MDXEditor.xaml
+            </summary>
+            <summary>
+            MDXEditor
+            </summary>
+        </member>
+        <member name="M:syncfusion.olapgriddemos.wpf.MDXEditor.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:syncfusion.olapgriddemos.wpf.AppearanceViewModel">
+            <summary>
+            Interaction logic for OlapGrid view.
+            </summary>
+        </member>
+        <member name="F:syncfusion.olapgriddemos.wpf.AppearanceViewModel.ConnectionString">
+            <summary>
+            Shared connection string.
+            </summary>
+        </member>
+        <member name="M:syncfusion.olapgriddemos.wpf.AppearanceViewModel.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:syncfusion.olapgriddemos.wpf.AppearanceViewModel"/> class.
+            </summary>
+        </member>
+        <member name="P:syncfusion.olapgriddemos.wpf.AppearanceViewModel.GridDataManager">
+            <summary>
+            Gets or sets the grid data manager.
+            </summary>
+            <value>The grid data manager.</value>
+        </member>
+        <member name="P:syncfusion.olapgriddemos.wpf.AppearanceViewModel.ColorList">
+            <summary>
+            Gets the color list.
+            </summary>
+            <value>The color list.</value>
+        </member>
+        <member name="P:syncfusion.olapgriddemos.wpf.AppearanceViewModel.ValueCellAlignments">
+            <summary>
+            Gets the value cell alignments.
+            </summary>
+            <value>The value cell alignments.</value>
+        </member>
+        <member name="P:syncfusion.olapgriddemos.wpf.AppearanceViewModel.FontWeightList">
+            <summary>
+            Gets the font weight list.
+            </summary>
+            <value>The font weight list.</value>
+        </member>
+        <member name="P:syncfusion.olapgriddemos.wpf.AppearanceViewModel.FontList">
+            <summary>
+            Gets the font list.
+            </summary>
+            <value>The font list.</value>
+        </member>
+        <member name="P:syncfusion.olapgriddemos.wpf.AppearanceViewModel.BrowseCommand">
+            <summary>
+            Gets or sets the browse command.
+            </summary>
+            <value>The browse command.</value>
+        </member>
+        <member name="P:syncfusion.olapgriddemos.wpf.AppearanceViewModel.ExpanderVisibilityCommand">
+            <summary>
+            Gets or sets the expander visibility command.
+            </summary>
+            <value>The expander visibility command.</value>
+        </member>
+        <member name="M:syncfusion.olapgriddemos.wpf.AppearanceViewModel.GetColors">
+            <summary>
+            Gets the colors.
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:syncfusion.olapgriddemos.wpf.AppearanceViewModel.ToggleExpanderVisibility(System.Object)">
+            <summary>
+            Toggles the expander visibility.
+            </summary>
+            <param name="parameter">The parameter.</param>
+        </member>
+        <member name="M:syncfusion.olapgriddemos.wpf.AppearanceViewModel.BrowseImage(System.Object)">
+            <summary>
+            Browses the image.
+            </summary>
+            <param name="parm">The parm.</param>
+        </member>
+        <member name="M:syncfusion.olapgriddemos.wpf.AppearanceViewModel.OlapReport">
+            <summary>
+            Creates the OlapReport.
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="T:syncfusion.olapgriddemos.wpf.Enum`1">
+            <summary>
+            Generic enumeration class.
+            </summary>
+            <typeparam name="T"></typeparam>
+        </member>
+        <member name="M:syncfusion.olapgriddemos.wpf.Enum`1.GetNames">
+            <summary>
+            Gets the names.
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="T:syncfusion.olapgriddemos.wpf.CellSelectionViewModel">
+            <summary>
+            Interaction logic for OlapGrid view.
+            </summary>
+        </member>
+        <member name="F:syncfusion.olapgriddemos.wpf.CellSelectionViewModel.ConnectionString">
+            <summary>
+            Shared connection string.
+            </summary>
+        </member>
+        <member name="M:syncfusion.olapgriddemos.wpf.CellSelectionViewModel.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:syncfusion.olapgriddemos.wpf.CellSelectionViewModel"/> class.
+            </summary>
+        </member>
+        <member name="P:syncfusion.olapgriddemos.wpf.CellSelectionViewModel.GridDataManager">
+            <summary>
+            Gets or sets the grid data manager.
+            </summary>
+            <value>The grid data manager.</value>
+        </member>
+        <member name="M:syncfusion.olapgriddemos.wpf.CellSelectionViewModel.ProductSalesReport">
+            <summary>
+            Report on Product Internet Sales Amount over Country and Year.
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="T:syncfusion.olapgriddemos.wpf.CellTemplateViewModel">
+            <summary>
+            Interaction logic for OlapGrid view.
+            </summary>
+        </member>
+        <member name="F:syncfusion.olapgriddemos.wpf.CellTemplateViewModel.ConnectionString">
+            <summary>
+            Shared connection string.
+            </summary>
+        </member>
+        <member name="M:syncfusion.olapgriddemos.wpf.CellTemplateViewModel.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:syncfusion.olapgriddemos.wpf.CellTemplateViewModel"/> class.
+            </summary>
+        </member>
+        <member name="P:syncfusion.olapgriddemos.wpf.CellTemplateViewModel.GridDataManager">
+            <summary>
+            Gets or sets the grid data manager.
+            </summary>
+            <value>The grid data manager.</value>
+        </member>
+        <member name="M:syncfusion.olapgriddemos.wpf.CellTemplateViewModel.Dispose">
+            <summary>
+            IDisposal method
+            </summary>
+        </member>
+        <member name="M:syncfusion.olapgriddemos.wpf.CellTemplateViewModel.ProductSalesReport">
+            <summary>
+            Creates the OlapReport.
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="T:syncfusion.olapgriddemos.wpf.ConditionalFormattingViewModel">
+            <summary>
+            Interaction logic for OlapGrid view.
+            </summary>
+        </member>
+        <member name="F:syncfusion.olapgriddemos.wpf.ConditionalFormattingViewModel.ConnectionString">
+            <summary>
+            Shared connection string.
+            </summary>
+        </member>
+        <member name="M:syncfusion.olapgriddemos.wpf.ConditionalFormattingViewModel.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:syncfusion.olapgriddemos.wpf.ConditionalFormattingViewModel"/> class.
+            </summary>
+        </member>
+        <member name="P:syncfusion.olapgriddemos.wpf.ConditionalFormattingViewModel.GridDataManager">
+            <summary>
+            Gets or sets the grid data manager.
+            </summary>
+            <value>The grid data manager.</value>
+        </member>
+        <member name="M:syncfusion.olapgriddemos.wpf.ConditionalFormattingViewModel.ProductSalesReport">
+            <summary>
+            Report on Product Internet Sales Amount over Country and Year.
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="T:syncfusion.olapgriddemos.wpf.DrillStateViewModel">
+            <summary>
+            Interaction logic for OlapGrid view.
+            </summary>
+        </member>
+        <member name="F:syncfusion.olapgriddemos.wpf.DrillStateViewModel.ConnectionString">
+            <summary>
+            Shared connection string.
+            </summary>
+        </member>
+        <member name="M:syncfusion.olapgriddemos.wpf.DrillStateViewModel.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:syncfusion.olapgriddemos.wpf.DrillStateViewModel"/> class.
+            </summary>
+        </member>
+        <member name="P:syncfusion.olapgriddemos.wpf.DrillStateViewModel.GridDataManager">
+            <summary>
+            Gets or sets the grid data manager.
+            </summary>
+            <value>The grid data manager.</value>
+        </member>
+        <member name="P:syncfusion.olapgriddemos.wpf.DrillStateViewModel.DrillEventCommand">
+            <summary>
+            Gets or sets the drill event command.
+            </summary>
+            <value>The drill event command.</value>
+        </member>
+        <member name="M:syncfusion.olapgriddemos.wpf.DrillStateViewModel.CreateOlapReport">
+            <summary>
+            Creates the OlapReport.
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="T:syncfusion.olapgriddemos.wpf.DrillThroughReportViewModel">
+            <summary>
+            Interaction logic for OlapGrid view.
+            </summary>
+        </member>
+        <member name="F:syncfusion.olapgriddemos.wpf.DrillThroughReportViewModel.ConnectionString">
+            <summary>
+            Shared connection string.
+            </summary>
+        </member>
+        <member name="M:syncfusion.olapgriddemos.wpf.DrillThroughReportViewModel.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:syncfusion.olapgriddemos.wpf.DrillThroughReportViewModel"/> class.
+            </summary>
+        </member>
+        <member name="P:syncfusion.olapgriddemos.wpf.DrillThroughReportViewModel.GridDataManager1">
+            <summary>
+            Gets or sets the grid data manager.
+            </summary>
+            <value>The grid data manager.</value>
+        </member>
+        <member name="P:syncfusion.olapgriddemos.wpf.DrillThroughReportViewModel.GridDataManager2">
+            <summary>
+            Gets or sets the grid data manager2.
+            </summary>
+            <value>The grid data manager2.</value>
+        </member>
+        <member name="P:syncfusion.olapgriddemos.wpf.DrillThroughReportViewModel.HyperlinkCellCommand">
+            <summary>
+            Gets or sets the hyperlink cell command.
+            </summary>
+            <value>The hyperlink cell command.</value>
+        </member>
+        <member name="M:syncfusion.olapgriddemos.wpf.DrillThroughReportViewModel.ResellerSalesReport">
+            <summary>
+            Report for Reseller Sales Amount over Geography and Product
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:syncfusion.olapgriddemos.wpf.DrillThroughReportViewModel.ProductPromotionReport">
+            <summary>
+            Report for Reseller Sales Amount Product Promotion.
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:syncfusion.olapgriddemos.wpf.DrillThroughReportViewModel.GetOlapReport(Syncfusion.Olap.Engine.PivotValueCellData)">
+            <summary>
+            OlapReport for Sales Reason sliced by Product and Date
+            </summary>
+            <param name="pivotValueCellData">The Pivot value cell data.</param>
+            <returns></returns>
+        </member>
+        <member name="T:syncfusion.olapgriddemos.wpf.DrillTypesViewModel">
+            <summary>
+            Interaction logic for OlapGrid view.
+            </summary>
+        </member>
+        <member name="F:syncfusion.olapgriddemos.wpf.DrillTypesViewModel.ConnectionString">
+            <summary>
+            Shared connection string.
+            </summary>
+        </member>
+        <member name="M:syncfusion.olapgriddemos.wpf.DrillTypesViewModel.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:syncfusion.olapgriddemos.wpf.DrillTypesViewModel"/> class.
+            </summary>
+        </member>
+        <member name="P:syncfusion.olapgriddemos.wpf.DrillTypesViewModel.GridDataManager">
+            <summary>
+            Gets or sets the grid data manager.
+            </summary>
+            <value>The grid data manager.</value>
+        </member>
+        <member name="P:syncfusion.olapgriddemos.wpf.DrillTypesViewModel.DrillSelectionCommand">
+            <summary>
+            Gets or sets the drill selection command.
+            </summary>
+            <value>The drill selection command.</value>
+        </member>
+        <member name="M:syncfusion.olapgriddemos.wpf.DrillTypesViewModel.CreateOlapReport">
+            <summary>
+            OlapReport for Gross Profit over Product and Year
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="T:syncfusion.olapgriddemos.wpf.ExportingGridViewModel">
+            <summary>
+            Interaction logic for OlapGrid view.
+            </summary>
+        </member>
+        <member name="F:syncfusion.olapgriddemos.wpf.ExportingGridViewModel.ConnectionString">
+            <summary>
+            Shared connection string.
+            </summary>
+        </member>
+        <member name="M:syncfusion.olapgriddemos.wpf.ExportingGridViewModel.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:syncfusion.olapgriddemos.wpf.ExportingGridViewModel"/> class.
+            </summary>
+        </member>
+        <member name="P:syncfusion.olapgriddemos.wpf.ExportingGridViewModel.GridDataManager">
+            <summary>
+            Gets or sets the grid data manager.
+            </summary>
+            <value>The grid data manager.</value>
+        </member>
+        <member name="P:syncfusion.olapgriddemos.wpf.ExportingGridViewModel.GridLayout">
+            <summary>
+            Gets or sets the grid layout.
+            </summary>
+            <value>The grid layout.</value>
+        </member>
+        <member name="P:syncfusion.olapgriddemos.wpf.ExportingGridViewModel.ExportGridStyleInfo">
+            <summary>
+            Gets or sets the export style info.
+            </summary>
+            <value>The export style info.</value>
+        </member>
+        <member name="P:syncfusion.olapgriddemos.wpf.ExportingGridViewModel.ExportCommand">
+            <summary>
+            Gets or sets the export command.
+            </summary>
+            <value>The export command.</value>
+        </member>
+        <member name="M:syncfusion.olapgriddemos.wpf.ExportingGridViewModel.LoadReports">
+            <summary>
+            Creates the OlapReport.
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="T:syncfusion.olapgriddemos.wpf.FrozenHeaderViewModel">
+            <summary>
+            Interaction logic for OlapGrid view.
+            </summary>
+        </member>
+        <member name="F:syncfusion.olapgriddemos.wpf.FrozenHeaderViewModel.ConnectionString">
+            <summary>
+            Shared connection string.
+            </summary>
+        </member>
+        <member name="M:syncfusion.olapgriddemos.wpf.FrozenHeaderViewModel.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:syncfusion.olapgriddemos.wpf.FrozenHeaderViewModel"/> class.
+            </summary>
+        </member>
+        <member name="P:syncfusion.olapgriddemos.wpf.FrozenHeaderViewModel.GridDataManager">
+            <summary>
+            Gets or sets the grid data manager.
+            </summary>
+            <value>The grid data manager.</value>
+        </member>
+        <member name="M:syncfusion.olapgriddemos.wpf.FrozenHeaderViewModel.CreateReport">
+            <summary>
+            Creates the OlapReport.
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="T:syncfusion.olapgriddemos.wpf.GridLayoutViewModel">
+            <summary>
+            Interaction logic for OlapGrid view.
+            </summary>
+        </member>
+        <member name="F:syncfusion.olapgriddemos.wpf.GridLayoutViewModel.ConnectionString">
+            <summary>
+            Shared connection string.
+            </summary>
+        </member>
+        <member name="M:syncfusion.olapgriddemos.wpf.GridLayoutViewModel.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:syncfusion.olapgriddemos.wpf.GridLayoutViewModel"/> class.
+            </summary>
+        </member>
+        <member name="P:syncfusion.olapgriddemos.wpf.GridLayoutViewModel.GridDataManager">
+            <summary>
+            Gets or sets the grid data manager.
+            </summary>
+            <value>The grid data manager.</value>
+        </member>
+        <member name="P:syncfusion.olapgriddemos.wpf.GridLayoutViewModel.GridLayout">
+            <summary>
+            Gets the layouts.
+            </summary>
+            <value>The layouts.</value>
+        </member>
+        <member name="M:syncfusion.olapgriddemos.wpf.GridLayoutViewModel.CreateOlapReport">
+            <summary>
+            Creates the OlapReport.
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="F:syncfusion.olapgriddemos.wpf.GridPagingViewModel.ConnectionString">
+            <summary>
+            Shared connection string.
+            </summary>
+        </member>
+        <member name="M:syncfusion.olapgriddemos.wpf.GridPagingViewModel.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:syncfusion.olapgriddemos.wpf.GridPagingViewModel"/> class.
+            </summary>
+        </member>
+        <member name="P:syncfusion.olapgriddemos.wpf.GridPagingViewModel.GridDataManager">
+            <summary>
+            Gets or sets the grid data manager.
+            </summary>
+            <value>The grid data manager.</value>
+        </member>
+        <member name="M:syncfusion.olapgriddemos.wpf.GridPagingViewModel.CreateOlapReport">
+            <summary>
+            Creates the OlapReport.
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="T:syncfusion.olapgriddemos.wpf.HyperlinkCellViewModel">
+            <summary>
+            Interaction logic for OlapGrid view.
+            </summary>
+        </member>
+        <member name="F:syncfusion.olapgriddemos.wpf.HyperlinkCellViewModel.ConnectionString">
+            <summary>
+            Shared connection string.
+            </summary>
+        </member>
+        <member name="M:syncfusion.olapgriddemos.wpf.HyperlinkCellViewModel.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:syncfusion.olapgriddemos.wpf.HyperlinkCellViewModel"/> class.
+            </summary>
+        </member>
+        <member name="P:syncfusion.olapgriddemos.wpf.HyperlinkCellViewModel.GridDataManager">
+            <summary>
+            Gets or sets the grid data manager.
+            </summary>
+            <value>The grid data manager.</value>
+        </member>
+        <member name="P:syncfusion.olapgriddemos.wpf.HyperlinkCellViewModel.ListOfArguments">
+            <summary>
+            Gets or sets the list of arguments.
+            </summary>
+            <value>The list of arguments.</value>
+        </member>
+        <member name="P:syncfusion.olapgriddemos.wpf.HyperlinkCellViewModel.ClearCommand">
+            <summary>
+            Gets or sets the clear command.
+            </summary>
+            <value>The clear command.</value>
+        </member>
+        <member name="M:syncfusion.olapgriddemos.wpf.HyperlinkCellViewModel.ClearListBox(System.Object)">
+            <summary>
+            Clears the list box.
+            </summary>
+            <param name="parm">The parm.</param>
+        </member>
+        <member name="M:syncfusion.olapgriddemos.wpf.HyperlinkCellViewModel.CreateReport">
+            <summary>
+            Creates the OlapReport.
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="T:syncfusion.olapgriddemos.wpf.KPIViewModel">
+            <summary>
+            Interaction logic for OlapGrid view.
+            </summary>
+        </member>
+        <member name="F:syncfusion.olapgriddemos.wpf.KPIViewModel.ConnectionString">
+            <summary>
+            Shared connection string.
+            </summary>
+        </member>
+        <member name="M:syncfusion.olapgriddemos.wpf.KPIViewModel.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:syncfusion.olapgriddemos.wpf.KPIViewModel"/> class.
+            </summary>
+        </member>
+        <member name="P:syncfusion.olapgriddemos.wpf.KPIViewModel.GridDataManager">
+            <summary>
+            Gets or sets the grid data manager.
+            </summary>
+            <value>The grid data manager.</value>
+        </member>
+        <member name="P:syncfusion.olapgriddemos.wpf.KPIViewModel.ProductList">
+            <summary>
+            Gets or sets the product list.
+            </summary>
+            <value>The product list.</value>
+        </member>
+        <member name="P:syncfusion.olapgriddemos.wpf.KPIViewModel.SelectedProductName">
+            <summary>
+            Gets or sets the name of the selected product.
+            </summary>
+            <value>The name of the selected product.</value>
+        </member>
+        <member name="P:syncfusion.olapgriddemos.wpf.KPIViewModel.ReportList">
+            <summary>
+            Gets or sets the report list.
+            </summary>
+            <value>The report list.</value>
+        </member>
+        <member name="P:syncfusion.olapgriddemos.wpf.KPIViewModel.SelectedReportName">
+            <summary>
+            Gets or sets the name of the selected report.
+            </summary>
+            <value>The name of the selected report.</value>
+        </member>
+        <member name="P:syncfusion.olapgriddemos.wpf.KPIViewModel.EnableProductList">
+            <summary>
+            Gets or sets a value indicating whether [enable product list].
+            </summary>
+            <value><c>true</c> if [enable product list]; otherwise, <c>false</c>.</value>
+        </member>
+        <member name="T:syncfusion.olapgriddemos.wpf.MDXQueryViewModel">
+            <summary>
+            Interaction logic for OlapGrid view.
+            </summary>
+        </member>
+        <member name="F:syncfusion.olapgriddemos.wpf.MDXQueryViewModel.ConnectionString">
+            <summary>
+            Shared connection string.
+            </summary>
+        </member>
+        <member name="M:syncfusion.olapgriddemos.wpf.MDXQueryViewModel.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:syncfusion.olapgriddemos.wpf.MDXQueryViewModel"/> class.
+            </summary>
+        </member>
+        <member name="P:syncfusion.olapgriddemos.wpf.MDXQueryViewModel.GridDataManager">
+            <summary>
+            Gets or sets the grid data manager.
+            </summary>
+            <value>The grid data manager.</value>
+        </member>
+        <member name="P:syncfusion.olapgriddemos.wpf.MDXQueryViewModel.ReportDelegateCommand">
+            <summary>
+            Gets or sets the delegate command to show legend.
+            </summary>
+            <value>The delegate command to show legend.</value>
+        </member>
+        <member name="M:syncfusion.olapgriddemos.wpf.MDXQueryViewModel.ReportSelection(System.Object)">
+            <summary>
+            Toggles the report.
+            </summary>
+            <param name="param">The parameter.</param>
+        </member>
+        <member name="T:syncfusion.olapgriddemos.wpf.MemberPropertiesViewModel">
+            <summary>
+            Interaction logic for OlapGrid view.
+            </summary>
+        </member>
+        <member name="F:syncfusion.olapgriddemos.wpf.MemberPropertiesViewModel.ConnectionString">
+            <summary>
+            Shared connection string.
+            </summary>
+        </member>
+        <member name="M:syncfusion.olapgriddemos.wpf.MemberPropertiesViewModel.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:syncfusion.olapgriddemos.wpf.MemberPropertiesViewModel"/> class.
+            </summary>
+        </member>
+        <member name="P:syncfusion.olapgriddemos.wpf.MemberPropertiesViewModel.GridDataManager">
+            <summary>
+            Gets or sets the grid data manager.
+            </summary>
+            <value>The grid data manager.</value>
+        </member>
+        <member name="M:syncfusion.olapgriddemos.wpf.MemberPropertiesViewModel.ReportWithMemberProperties">
+            <summary>
+            Creates the OlapReport with Member properties.
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="T:syncfusion.olapgriddemos.wpf.OlapGridDemoViewModel">
+            <summary>
+            Interaction logic for OlapClient view.
+            </summary>
+        </member>
+        <member name="M:syncfusion.olapgriddemos.wpf.OlapGridDemoViewModel.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:syncfusion.olapgriddemos.wpf.OlapGridDemoViewModel"/> class.
+            </summary>
+        </member>
+        <member name="T:syncfusion.olapgriddemos.wpf.ReportInCodeViewModel">
+            <summary>
+            Interaction logic for OlapGrid view.
+            </summary>
+        </member>
+        <member name="F:syncfusion.olapgriddemos.wpf.ReportInCodeViewModel.ConnectionString">
+            <summary>
+            Shared connection string.
+            </summary>
+        </member>
+        <member name="M:syncfusion.olapgriddemos.wpf.ReportInCodeViewModel.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:syncfusion.olapgriddemos.wpf.ReportInCodeViewModel"/> class.
+            </summary>
+        </member>
+        <member name="P:syncfusion.olapgriddemos.wpf.ReportInCodeViewModel.GridDataManager">
+            <summary>
+            Gets or sets the grid data manager.
+            </summary>
+            <value>The grid data manager.</value>
+        </member>
+        <member name="P:syncfusion.olapgriddemos.wpf.ReportInCodeViewModel.ReportSelectionCommand">
+            <summary>
+            Gets or sets the report selection command.
+            </summary>
+            <value>The report selection command.</value>
+        </member>
+        <member name="M:syncfusion.olapgriddemos.wpf.ReportInCodeViewModel.ChangeSelectedReport(System.Object)">
+            <summary>
+            Changes the selected report.
+            </summary>
+            <param name="parm">The pram.</param>
+        </member>
+        <member name="T:syncfusion.olapgriddemos.wpf.ReportInFileViewModel">
+            <summary>
+            Interaction logic for OlapGrid view.
+            </summary>
+        </member>
+        <member name="F:syncfusion.olapgriddemos.wpf.ReportInFileViewModel.ConnectionString">
+            <summary>
+            Shared connection string.
+            </summary>
+        </member>
+        <member name="M:syncfusion.olapgriddemos.wpf.ReportInFileViewModel.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:syncfusion.olapgriddemos.wpf.ReportInFileViewModel"/> class.
+            </summary>
+        </member>
+        <member name="P:syncfusion.olapgriddemos.wpf.ReportInFileViewModel.GridDataManager">
+            <summary>
+            Gets or sets the grid data manager.
+            </summary>
+            <value>The grid data manager.</value>
+        </member>
+        <member name="P:syncfusion.olapgriddemos.wpf.ReportInFileViewModel.AvailableReportNames">
+            <summary>
+            Gets the available report names.
+            </summary>
+            <value>The available report names.</value>
+        </member>
+        <member name="P:syncfusion.olapgriddemos.wpf.ReportInFileViewModel.SelectedReport">
+            <summary>
+            Gets or sets the selected report.
+            </summary>
+            <value>The selected report.</value>
+        </member>
+        <member name="P:syncfusion.olapgriddemos.wpf.ReportInFileViewModel.BrowseCommand">
+            <summary>
+            Gets or sets the browse command.
+            </summary>
+            <value>The browse command.</value>
+        </member>
+        <member name="P:syncfusion.olapgriddemos.wpf.ReportInFileViewModel.ReportPath">
+            <summary>
+            Gets or sets the report path.
+            </summary>
+            <value>The report path.</value>
+        </member>
+        <member name="M:syncfusion.olapgriddemos.wpf.ReportInFileViewModel.ManualReportLoad(System.Object)">
+            <summary>
+            Browses the report.
+            </summary>
+            <param name="parm">The parm.</param>
+        </member>
+        <member name="T:syncfusion.olapgriddemos.wpf.SerializationViewModel">
+            <summary>
+            Interaction logic for OlapGrid view.
+            </summary>
+        </member>
+        <member name="F:syncfusion.olapgriddemos.wpf.SerializationViewModel.ConnectionString">
+            <summary>
+            Shared connection string.
+            </summary>
+        </member>
+        <member name="M:syncfusion.olapgriddemos.wpf.SerializationViewModel.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:syncfusion.olapgriddemos.wpf.SerializationViewModel"/> class.
+            </summary>
+        </member>
+        <member name="P:syncfusion.olapgriddemos.wpf.SerializationViewModel.GridDataManager">
+            <summary>
+            Gets or sets the grid data manager.
+            </summary>
+            <value>The grid data manager.</value>
+        </member>
+        <member name="P:syncfusion.olapgriddemos.wpf.SerializationViewModel.GridLayouts">
+            <summary>
+            Gets the grid layouts.
+            </summary>
+            <value>The grid layouts.</value>
+        </member>
+        <member name="P:syncfusion.olapgriddemos.wpf.SerializationViewModel.ColorList">
+            <summary>
+            Gets the color list.
+            </summary>
+            <value>The color list.</value>
+        </member>
+        <member name="P:syncfusion.olapgriddemos.wpf.SerializationViewModel.ValueCellAlignments">
+            <summary>
+            Gets the value cell alignments.
+            </summary>
+            <value>The value cell alignments.</value>
+        </member>
+        <member name="P:syncfusion.olapgriddemos.wpf.SerializationViewModel.ExpanderVisibilityCommand">
+            <summary>
+            Gets or sets the expander visibility command.
+            </summary>
+            <value>The expander visibility command.</value>
+        </member>
+        <member name="M:syncfusion.olapgriddemos.wpf.SerializationViewModel.GetColors">
+            <summary>
+            Gets the colors.
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:syncfusion.olapgriddemos.wpf.SerializationViewModel.ToggleExpanderVisibility(System.Object)">
+            <summary>
+            Toggles the expander visibility.
+            </summary>
+            <param name="parm">The parameter.</param>
+        </member>
+        <member name="M:syncfusion.olapgriddemos.wpf.SerializationViewModel.OlapReport">
+            <summary>
+            Creates the OlapReport.
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="T:syncfusion.olapgriddemos.wpf.TransactionViewModel">
+            <summary>
+            Interaction logic for OlapGrid view.
+            </summary>
+        </member>
+        <member name="F:syncfusion.olapgriddemos.wpf.TransactionViewModel.ConnectionString">
+            <summary>
+            Shared connection string.
+            </summary>
+        </member>
+        <member name="M:syncfusion.olapgriddemos.wpf.TransactionViewModel.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:syncfusion.olapgriddemos.wpf.TransactionViewModel"/> class.
+            </summary>
+        </member>
+        <member name="P:syncfusion.olapgriddemos.wpf.TransactionViewModel.GridDataManager">
+            <summary>
+            Gets or sets the grid data manager.
+            </summary>
+            <value>The grid data manager.</value>
+        </member>
+        <member name="P:syncfusion.olapgriddemos.wpf.TransactionViewModel.GridItemsSource">
+            <summary>
+            Gets or sets the grid items source.
+            </summary>
+            <value>The grid items source.</value>
+        </member>
+        <member name="P:syncfusion.olapgriddemos.wpf.TransactionViewModel.HyperlinkCellCommad">
+            <summary>
+            Gets or sets the hyperlink cell command.
+            </summary>
+            <value>The hyperlink cell command.</value>
+        </member>
+        <member name="P:syncfusion.olapgriddemos.wpf.TransactionViewModel.DescriptionText">
+            <summary>
+            Gets or sets the description text.
+            </summary>
+            <value>The description text.</value>
+        </member>
+        <member name="M:syncfusion.olapgriddemos.wpf.TransactionViewModel.CreateReport">
+            <summary>
+            Creates the OlapReport.
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="T:syncfusion.olapgriddemos.wpf.Appearance">
+            <summary>
+            Interaction logic for Appearance.xaml
+            </summary>
+            <summary>
+            Appearance
+            </summary>
+        </member>
+        <member name="M:syncfusion.olapgriddemos.wpf.Appearance.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:syncfusion.olapgriddemos.wpf.CellTemplate">
+            <summary>
+            Interaction logic for CellTemplate.xaml
+            </summary>
+            <summary>
+            CellTemplate
+            </summary>
+        </member>
+        <member name="M:syncfusion.olapgriddemos.wpf.CellTemplate.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:syncfusion.olapgriddemos.wpf.ConditionalFormatting">
+            <summary>
+            Interaction logic for ConditionalFormatting.xaml
+            </summary>
+            <summary>
+            ConditionalFormatting
+            </summary>
+        </member>
+        <member name="M:syncfusion.olapgriddemos.wpf.ConditionalFormatting.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:syncfusion.olapgriddemos.wpf.FrozenHeader">
+            <summary>
+            Interaction logic for FrozenHeader.xaml
+            </summary>
+            <summary>
+            FrozenHeader
+            </summary>
+        </member>
+        <member name="M:syncfusion.olapgriddemos.wpf.FrozenHeader.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:syncfusion.olapgriddemos.wpf.GridLayout">
+            <summary>
+            Interaction logic for GridLayout.xaml
+            </summary>
+            <summary>
+            GridLayout
+            </summary>
+        </member>
+        <member name="M:syncfusion.olapgriddemos.wpf.GridLayout.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:syncfusion.olapgriddemos.wpf.HyperlinkCell">
+            <summary>
+            Interaction logic for HyperlinkCell.xaml
+            </summary>
+            <summary>
+            HyperlinkCell
+            </summary>
+        </member>
+        <member name="M:syncfusion.olapgriddemos.wpf.HyperlinkCell.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:syncfusion.olapgriddemos.wpf.DrillState">
+            <summary>
+            Interaction logic for DrillState.xaml
+            </summary>
+            <summary>
+            DrillState
+            </summary>
+        </member>
+        <member name="M:syncfusion.olapgriddemos.wpf.DrillState.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:syncfusion.olapgriddemos.wpf.DrillThrough">
+            <summary>
+            Interaction logic for DrillThrough.xaml
+            </summary>
+            <summary>
+            DrillThrough
+            </summary>
+        </member>
+        <member name="M:syncfusion.olapgriddemos.wpf.DrillThrough.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:syncfusion.olapgriddemos.wpf.DrillTypes">
+            <summary>
+            Interaction logic for DrillTypes.xaml
+            </summary>
+            <summary>
+            DrillTypes
+            </summary>
+        </member>
+        <member name="M:syncfusion.olapgriddemos.wpf.DrillTypes.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:syncfusion.olapgriddemos.wpf.MDXQuery">
+            <summary>
+            Interaction logic for MDX_Query.xaml
+            </summary>
+            <summary>
+            MDXQuery
+            </summary>
+        </member>
+        <member name="M:syncfusion.olapgriddemos.wpf.MDXQuery.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:syncfusion.olapgriddemos.wpf.ReportInFile">
+            <summary>
+            Interaction logic for ReportInFile.xaml
+            </summary>
+            <summary>
+            ReportInFile
+            </summary>
+        </member>
+        <member name="M:syncfusion.olapgriddemos.wpf.ReportInFile.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:syncfusion.olapgriddemos.wpf.ReportsInCode">
+            <summary>
+            Interaction logic for ReportsInCode.xaml
+            </summary>
+            <summary>
+            ReportsInCode
+            </summary>
+        </member>
+        <member name="M:syncfusion.olapgriddemos.wpf.ReportsInCode.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:syncfusion.olapgriddemos.wpf.XAMLConfiguration">
+            <summary>
+            Interaction logic for XAMLConfiguration.xaml
+            </summary>
+            <summary>
+            XAMLConfiguration
+            </summary>
+        </member>
+        <member name="M:syncfusion.olapgriddemos.wpf.XAMLConfiguration.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:syncfusion.olapgriddemos.wpf.XAMLConfiguration"/> class.
+            </summary>
+        </member>
+        <member name="P:syncfusion.olapgriddemos.wpf.XAMLConfiguration.ConnectionString">
+            <summary>
+            Gets or sets the connection string.
+            </summary>
+            <value>The connection string.</value>
+        </member>
+        <member name="M:syncfusion.olapgriddemos.wpf.XAMLConfiguration.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:syncfusion.olapgriddemos.wpf.ExportingGrid">
+            <summary>
+            Interaction logic for ExportingGrid.xaml
+            </summary>
+            <summary>
+            ExportingGrid
+            </summary>
+        </member>
+        <member name="M:syncfusion.olapgriddemos.wpf.ExportingGrid.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:syncfusion.olapgriddemos.wpf.OlapGridDemo">
+            <summary>
+            Interaction logic for OlapGrid.xaml
+            </summary>
+            <summary>
+            OlapGridDemo
+            </summary>
+        </member>
+        <member name="M:syncfusion.olapgriddemos.wpf.OlapGridDemo.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:syncfusion.olapgriddemos.wpf.GridPaging">
+            <summary>
+            Interaction logic for GridPaging.xaml
+            </summary>
+            <summary>
+            GridPaging
+            </summary>
+        </member>
+        <member name="M:syncfusion.olapgriddemos.wpf.GridPaging.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:syncfusion.olapgriddemos.wpf.KPI">
+            <summary>
+            Interaction logic for KPI.xaml
+            </summary>
+            <summary>
+            KPI
+            </summary>
+        </member>
+        <member name="M:syncfusion.olapgriddemos.wpf.KPI.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:syncfusion.olapgriddemos.wpf.MemberProperties">
+            <summary>
+            Interaction logic for MemberProperties.xaml
+            </summary>
+            <summary>
+            MemberProperties
+            </summary>
+        </member>
+        <member name="M:syncfusion.olapgriddemos.wpf.MemberProperties.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:syncfusion.olapgriddemos.wpf.TransactionView">
+            <summary>
+            Interaction logic for TransactionView.xaml
+            </summary>
+            <summary>
+            TransactionView
+            </summary>
+        </member>
+        <member name="M:syncfusion.olapgriddemos.wpf.TransactionView.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:syncfusion.olapgriddemos.wpf.CellSelection">
+            <summary>
+            Interaction logic for CellSelection.xaml
+            </summary>
+            <summary>
+            CellSelection
+            </summary>
+        </member>
+        <member name="M:syncfusion.olapgriddemos.wpf.CellSelection.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:syncfusion.olapgriddemos.wpf.Serialization">
+            <summary>
+            Interaction logic for Serialization.xaml
+            </summary>
+            <summary>
+            Serialization
+            </summary>
+        </member>
+        <member name="M:syncfusion.olapgriddemos.wpf.Serialization.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:syncfusion.olapgriddemos.wpfapplication.Properties.Resources">
+            <summary>
+              A strongly-typed resource class, for looking up localized strings, etc.
+            </summary>
+        </member>
+        <member name="P:syncfusion.olapgriddemos.wpfapplication.Properties.Resources.ResourceManager">
+            <summary>
+              Returns the cached ResourceManager instance used by this class.
+            </summary>
+        </member>
+        <member name="P:syncfusion.olapgriddemos.wpfapplication.Properties.Resources.Culture">
+            <summary>
+              Overrides the current thread's CurrentUICulture property for all
+              resource lookups using this strongly typed resource class.
+            </summary>
+        </member>
+        <member name="T:XamlGeneratedNamespace.GeneratedInternalTypeHelper">
+            <summary>
+            GeneratedInternalTypeHelper
+            </summary>
+        </member>
+        <member name="M:XamlGeneratedNamespace.GeneratedInternalTypeHelper.CreateInstance(System.Type,System.Globalization.CultureInfo)">
+            <summary>
+            CreateInstance
+            </summary>
+        </member>
+        <member name="M:XamlGeneratedNamespace.GeneratedInternalTypeHelper.GetPropertyValue(System.Reflection.PropertyInfo,System.Object,System.Globalization.CultureInfo)">
+            <summary>
+            GetPropertyValue
+            </summary>
+        </member>
+        <member name="M:XamlGeneratedNamespace.GeneratedInternalTypeHelper.SetPropertyValue(System.Reflection.PropertyInfo,System.Object,System.Object,System.Globalization.CultureInfo)">
+            <summary>
+            SetPropertyValue
+            </summary>
+        </member>
+        <member name="M:XamlGeneratedNamespace.GeneratedInternalTypeHelper.CreateDelegate(System.Type,System.Object,System.String)">
+            <summary>
+            CreateDelegate
+            </summary>
+        </member>
+        <member name="M:XamlGeneratedNamespace.GeneratedInternalTypeHelper.AddEventHandler(System.Reflection.EventInfo,System.Object,System.Delegate)">
+            <summary>
+            AddEventHandler
+            </summary>
+        </member>
+    </members>
+</doc>

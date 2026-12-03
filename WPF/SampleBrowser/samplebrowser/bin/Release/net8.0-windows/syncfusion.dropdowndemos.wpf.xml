@@ -1,0 +1,53 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>syncfusion.dropdowndemos.wpf</name>
+    </assembly>
+    <members>
+        <member name="T:syncfusion.dropdowndemos.wpf.DropDownDemosViewModel">
+            <summary>
+            Class represents the dropdown demo viewmodel
+            </summary>
+        </member>
+        <member name="M:syncfusion.dropdowndemos.wpf.DropDownDemosViewModel.GetDemosDetails">
+            <summary>
+            Maintains the list of products.
+            </summary>
+            <returns>Returns the list of products demos.</returns>
+        </member>
+        <member name="T:syncfusion.dropdowndemos.wpf.MultiColumnDropDownProductDemos">
+            <summary>
+            Class represents the product demos
+            </summary>
+        </member>
+        <member name="T:syncfusion.dropdowndemos.wpf.MultiColumnDropDownDemo">
+            <summary>
+            Interaction logic for MultiColumnDropDownDemo.xaml
+            </summary>
+            <summary>
+            MultiColumnDropDownDemo
+            </summary>
+        </member>
+        <member name="M:syncfusion.dropdowndemos.wpf.MultiColumnDropDownDemo.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:syncfusion.dropdowndemos.wpf.Properties.Resources">
+            <summary>
+              A strongly-typed resource class, for looking up localized strings, etc.
+            </summary>
+        </member>
+        <member name="P:syncfusion.dropdowndemos.wpf.Properties.Resources.ResourceManager">
+            <summary>
+              Returns the cached ResourceManager instance used by this class.
+            </summary>
+        </member>
+        <member name="P:syncfusion.dropdowndemos.wpf.Properties.Resources.Culture">
+            <summary>
+              Overrides the current thread's CurrentUICulture property for all
+              resource lookups using this strongly typed resource class.
+            </summary>
+        </member>
+    </members>
+</doc>

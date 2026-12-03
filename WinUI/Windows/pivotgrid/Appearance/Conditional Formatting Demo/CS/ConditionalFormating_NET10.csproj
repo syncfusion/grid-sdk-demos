@@ -1,0 +1,63 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <AssemblyName>ConditionalFormating</AssemblyName>
+    <RootNamespace>ConditionalFormating</RootNamespace>
+    <DefineConstants>NETCORE</DefineConstants>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Syncfusion.Grid.Windows">
+      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\net10.0-windows\Syncfusion.Grid.Windows.dll</HintPath>
+    </Reference>
+    <Reference Include="Syncfusion.PivotAnalysis.Base">
+      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\net10.0-windows\Syncfusion.PivotAnalysis.Base.dll</HintPath>
+    </Reference>
+    <Reference Include="Syncfusion.PivotAnalysis.Windows">
+      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\net10.0-windows\Syncfusion.PivotAnalysis.Windows.dll</HintPath>
+    </Reference>
+    <Reference Include="Syncfusion.Shared.Base">
+      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\net10.0-windows\Syncfusion.Shared.Base.dll</HintPath>
+    </Reference>
+    <Reference Include="Syncfusion.Shared.Windows">
+      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\net10.0-windows\Syncfusion.Shared.Windows.dll</HintPath>
+    </Reference>
+    <Reference Include="Syncfusion.Tools.Base">
+      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\net10.0-windows\Syncfusion.Tools.Base.dll</HintPath>
+    </Reference>
+    <Reference Include="Syncfusion.Tools.Windows">
+      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\net10.0-windows\Syncfusion.Tools.Windows.dll</HintPath>
+    </Reference>
+    <Reference Include="Syncfusion.Linq.Base">
+      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\net10.0-windows\Syncfusion.Linq.Base.dll</HintPath>
+    </Reference>
+    <Reference Include="Syncfusion.SpellChecker.Base">
+      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\net10.0-windows\Syncfusion.SpellChecker.Base.dll</HintPath>
+    </Reference>
+    <Reference Include="Syncfusion.Licensing">
+      <HintPath>$(SyncfusionInstallLocation)\precompiledassemblies\net10.0-windows\Syncfusion.Licensing.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Images\ImageList1\Image_1.png" />
+    <EmbeddedResource Include="Images\ImageList1\Image_2.png" />
+    <EmbeddedResource Include="Images\ImageList1\Image_3.png" />
+    <EmbeddedResource Include="Images\ImageList1\Image_4.png" />
+    <EmbeddedResource Include="Images\ImageList1\Image_5.png" />
+    <EmbeddedResource Include="Images\ImageList1\Image_6.png" />
+    <EmbeddedResource Include="Images\ImageList1\Image_7.png" />
+    <EmbeddedResource Include="Images\ImageList1\Image_8.png" />
+    <EmbeddedResource Include="Images\ImageList1\Image_9.png" />
+    <EmbeddedResource Include="Images\ImageList1\Image_10.png" />
+    <EmbeddedResource Include="Images\ImageList1\Image_11.png" />
+    <EmbeddedResource Include="Images\ImageList1\Image_12.png" />
+    <EmbeddedResource Include="Images\ImageList1\Image_13.png" />
+    <EmbeddedResource Include="Images\ImageList1\Image_14.png" />
+    <EmbeddedResource Include="Images\ImageList1\Image_15.png" />
+    <EmbeddedResource Include="Images\ImageList1\Image_16.png" />
+    <EmbeddedResource Include="Images\ImageList1\Image_17.png" />
+  </ItemGroup>
+</Project>

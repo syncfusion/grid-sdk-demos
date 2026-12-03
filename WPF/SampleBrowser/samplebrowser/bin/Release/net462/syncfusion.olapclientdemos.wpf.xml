@@ -1,0 +1,574 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>syncfusion.olapclientdemos.wpf</name>
+    </assembly>
+    <members>
+        <member name="T:syncfusion.olapclientdemos.wpf.AddControlWindow">
+            <summary>
+            Interaction logic for AddControlWindow.xaml
+            </summary>
+            <summary>
+            AddControlWindow
+            </summary>
+        </member>
+        <member name="M:syncfusion.olapclientdemos.wpf.AddControlWindow.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:syncfusion.olapclientdemos.wpf.BooleanToVisibilityConverter">
+            <summary>
+            Boolean to Visibility Converter.
+            </summary>
+        </member>
+        <member name="M:syncfusion.olapclientdemos.wpf.BooleanToVisibilityConverter.Convert(System.Object,System.Type,System.Object,System.Globalization.CultureInfo)">
+            <summary>
+            Converts a value from Visibility to Boolean.
+            </summary>
+            <param name="value">The value produced by the binding source.</param>
+            <param name="targetType">The type of the binding target property.</param>
+            <param name="parameter">The converter parameter to use.</param>
+            <param name="culture">The culture to use in the converter.</param>
+            <returns>
+            A converted value. If the method returns null, the valid null value is used.
+            </returns>
+        </member>
+        <member name="M:syncfusion.olapclientdemos.wpf.BooleanToVisibilityConverter.ConvertBack(System.Object,System.Type,System.Object,System.Globalization.CultureInfo)">
+            <summary>
+            Converts a value from Boolean to Visibility.
+            </summary>
+            <param name="value">The value that is produced by the binding target.</param>
+            <param name="targetType">The type to convert to.</param>
+            <param name="parameter">The converter parameter to use.</param>
+            <param name="culture">The culture to use in the converter.</param>
+            <returns>
+            A converted value. If the method returns null, the valid null value is used.
+            </returns>
+        </member>
+        <member name="P:syncfusion.olapclientdemos.wpf.Tile.Name">
+            <summary>
+            Gets or sets the tile name. It is also considered as the name of the control hosted into that tile if required for cross-reference.
+            </summary>
+        </member>
+        <member name="T:syncfusion.olapclientdemos.wpf.DrillThroughGrid">
+            <summary>
+            Interaction logic for DrillTheoughGrid.xaml
+            </summary>
+            <summary>
+            DrillThroughGrid
+            </summary>
+        </member>
+        <member name="P:syncfusion.olapclientdemos.wpf.DrillThroughGrid.IsHierarchySelectorNeeded">
+            <summary>
+            Gets or sets a boolean value to get hierarchy selector.
+            </summary>
+        </member>
+        <member name="M:syncfusion.olapclientdemos.wpf.DrillThroughGrid.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:syncfusion.olapclientdemos.wpf.NotificationHelper">
+            <summary>
+            Notifies the client a property value is changed.
+            </summary>
+        </member>
+        <member name="T:syncfusion.olapclientdemos.wpf.MDXEditor">
+            <summary>
+            Interaction logic for MDXEditor.xaml
+            </summary>
+            <summary>
+            MDXEditor
+            </summary>
+        </member>
+        <member name="M:syncfusion.olapclientdemos.wpf.MDXEditor.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="M:syncfusion.olapclientdemos.wpf.OlapDataSourceHelper.GetManager(System.String,System.String)">
+            <summary>
+            Returns the OlapDataManager for the given input OlapReport file.
+            </summary>
+            <param name="reportFileName"></param>
+            <returns></returns>
+        </member>
+        <member name="P:syncfusion.olapclientdemos.wpf.ConnectionHelper.UseConnectionName">
+            <summary>
+            Gets or sets a value indicating whether to use ConnectionName while establishing connection.
+            </summary>
+            <value><c>true</c> if [use connection name]; otherwise, <c>false</c>.</value>
+        </member>
+        <member name="P:syncfusion.olapclientdemos.wpf.ConnectionHelper.ConnectionName">
+            <summary>
+            Gets or sets the name of the connection.
+            </summary>
+            <value>The name of the connection.</value>
+        </member>
+        <member name="P:syncfusion.olapclientdemos.wpf.ConnectionHelper.ConnectionString">
+            <summary>
+            Gets or sets the connection string.
+            </summary>
+            <value>The connection string.</value>
+        </member>
+        <member name="T:syncfusion.olapclientdemos.wpf.RenameDialog">
+            <summary>
+            Interaction logic for RenameDialog.xaml
+            </summary>
+            <summary>
+            RenameDialog
+            </summary>
+        </member>
+        <member name="M:syncfusion.olapclientdemos.wpf.RenameDialog.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:syncfusion.olapclientdemos.wpf.Properties.Resources">
+            <summary>
+              A strongly-typed resource class, for looking up localized strings, etc.
+            </summary>
+        </member>
+        <member name="P:syncfusion.olapclientdemos.wpf.Properties.Resources.ResourceManager">
+            <summary>
+              Returns the cached ResourceManager instance used by this class.
+            </summary>
+        </member>
+        <member name="P:syncfusion.olapclientdemos.wpf.Properties.Resources.Culture">
+            <summary>
+              Overrides the current thread's CurrentUICulture property for all
+              resource lookups using this strongly typed resource class.
+            </summary>
+        </member>
+        <member name="T:syncfusion.olapclientdemos.wpf.AdventureWorksDashboardViewModel">
+            <summary>
+            Interaction logic for OlapClient view.
+            </summary>
+        </member>
+        <member name="F:syncfusion.olapclientdemos.wpf.AdventureWorksDashboardViewModel.ConnectionString">
+            <summary>
+            Shared connection string.
+            </summary>
+        </member>
+        <member name="M:syncfusion.olapclientdemos.wpf.AdventureWorksDashboardViewModel.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:syncfusion.olapclientdemos.wpf.AdventureWorksDashboardViewModel"/> class.
+            </summary>
+        </member>
+        <member name="M:syncfusion.olapclientdemos.wpf.AdventureWorksDashboardViewModel.SimpleDimensions">
+            <summary>
+            OlapReport for Internet Sales Analysis
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:syncfusion.olapclientdemos.wpf.AdventureWorksDashboardViewModel.ProductSalesReport">
+            <summary>
+            OlapReport based on Product Dimension and Sales Amount.
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:syncfusion.olapclientdemos.wpf.AdventureWorksDashboardViewModel.InternetGrossProfitReportonCountry">
+            <summary>
+            OlapReport based on Customer Dimension and Internet gross profit.
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:syncfusion.olapclientdemos.wpf.AdventureWorksDashboardViewModel.ReportWithKPI">
+            <summary>
+            OlapReport the with KPI Elements
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="T:syncfusion.olapclientdemos.wpf.CalculatedMembersViewModel">
+            <summary>
+            Interaction logic for OlapClient view.
+            </summary>
+        </member>
+        <member name="F:syncfusion.olapclientdemos.wpf.CalculatedMembersViewModel.ConnectionString">
+            <summary>
+            Shared connection string.
+            </summary>
+        </member>
+        <member name="M:syncfusion.olapclientdemos.wpf.CalculatedMembersViewModel.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:syncfusion.olapclientdemos.wpf.CalculatedMembersViewModel"/> class.
+            </summary>
+        </member>
+        <member name="T:syncfusion.olapclientdemos.wpf.ConfigurationViewModel">
+            <summary>
+            Interaction logic for OlapClient view.
+            </summary>
+        </member>
+        <member name="F:syncfusion.olapclientdemos.wpf.ConfigurationViewModel.ConnectionString">
+            <summary>
+            Shared connection string.
+            </summary>
+        </member>
+        <member name="M:syncfusion.olapclientdemos.wpf.ConfigurationViewModel.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:syncfusion.olapclientdemos.wpf.ConfigurationViewModel"/> class.
+            </summary>
+        </member>
+        <member name="T:syncfusion.olapclientdemos.wpf.Enum`1">
+            <summary>
+            Generic enumeration class.
+            </summary>
+            <typeparam name="T"></typeparam>
+        </member>
+        <member name="M:syncfusion.olapclientdemos.wpf.Enum`1.GetNames">
+            <summary>
+            Gets the names.
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="T:syncfusion.olapclientdemos.wpf.CubeBrowserViewModel">
+            <summary>
+            Interaction logic for OlapClient view.
+            </summary>
+        </member>
+        <member name="F:syncfusion.olapclientdemos.wpf.CubeBrowserViewModel.ConnectionString">
+            <summary>
+            Shared connection string.
+            </summary>
+        </member>
+        <member name="M:syncfusion.olapclientdemos.wpf.CubeBrowserViewModel.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:syncfusion.olapclientdemos.wpf.CubeBrowserViewModel"/> class.
+            </summary>
+        </member>
+        <member name="M:syncfusion.olapclientdemos.wpf.CubeBrowserViewModel.CheckForExistance(System.Object)">
+            <summary>
+            Check whether the given element is exist in the current report
+            </summary>
+            <param name="currentlySelectedItem"></param>
+        </member>
+        <member name="M:syncfusion.olapclientdemos.wpf.CubeBrowserViewModel.addToReport(Syncfusion.Olap.Data.AxisType,System.Object)">
+            <summary>
+            Adds the currently selected item to current report.
+            </summary>
+            <param name="axisType">Type of the axis.</param>
+            <param name="currentlySelectedItem">The currently selected item.</param>
+        </member>
+        <member name="M:syncfusion.olapclientdemos.wpf.CubeBrowserViewModel.RemoveItem(Syncfusion.Olap.Reports.Items,System.Object)">
+            <summary>
+            Removes the selected Item from the current report
+            </summary>
+            <param name="items">The items.</param>
+            <param name="selectedItem">The selected item.</param>
+        </member>
+        <member name="M:syncfusion.olapclientdemos.wpf.CubeBrowserViewModel.CheckForMeasure">
+            <summary>
+            Checks for the existence of measure in the current report
+            </summary>
+        </member>
+        <member name="T:syncfusion.olapclientdemos.wpf.CustomizationViewModel">
+            <summary>
+            Interaction logic for OlapClient view.
+            </summary>
+        </member>
+        <member name="F:syncfusion.olapclientdemos.wpf.CustomizationViewModel.ConnectionString">
+            <summary>
+            Shared connection string.
+            </summary>
+        </member>
+        <member name="M:syncfusion.olapclientdemos.wpf.CustomizationViewModel.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:syncfusion.olapclientdemos.wpf.CustomizationViewModel"/> class.
+            </summary>
+        </member>
+        <member name="T:syncfusion.olapclientdemos.wpf.DrillThroughViewModel">
+            <summary>
+            Interaction logic for OlapClient view.
+            </summary>
+        </member>
+        <member name="F:syncfusion.olapclientdemos.wpf.DrillThroughViewModel.ConnectionString">
+            <summary>
+            Shared connection string.
+            </summary>
+        </member>
+        <member name="M:syncfusion.olapclientdemos.wpf.DrillThroughViewModel.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:syncfusion.olapclientdemos.wpf.DrillThroughViewModel"/> class.
+            </summary>
+        </member>
+        <member name="T:syncfusion.olapclientdemos.wpf.GPAnalysisDashboardViewModel">
+            <summary>
+            Interaction logic for OlapClient view.
+            </summary>
+        </member>
+        <member name="F:syncfusion.olapclientdemos.wpf.GPAnalysisDashboardViewModel.ConnectionString">
+            <summary>
+            Shared connection string.
+            </summary>
+        </member>
+        <member name="M:syncfusion.olapclientdemos.wpf.GPAnalysisDashboardViewModel.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:syncfusion.olapclientdemos.wpf.GPAnalysisDashboardViewModel"/> class.
+            </summary>
+        </member>
+        <member name="M:syncfusion.olapclientdemos.wpf.GPAnalysisDashboardViewModel.ProductSalesAnalysis">
+            <summary>
+            OlapReport the with KPI Elements
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="T:syncfusion.olapclientdemos.wpf.MDXQueryViewModel">
+            <summary>
+            Interaction logic for OlapGrid view.
+            </summary>
+        </member>
+        <member name="F:syncfusion.olapclientdemos.wpf.MDXQueryViewModel.ConnectionString">
+            <summary>
+            Shared connection string.
+            </summary>
+        </member>
+        <member name="M:syncfusion.olapclientdemos.wpf.MDXQueryViewModel.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:syncfusion.olapclientdemos.wpf.MDXQueryViewModel"/> class.
+            </summary>
+        </member>
+        <member name="P:syncfusion.olapclientdemos.wpf.MDXQueryViewModel.ClientDataManager">
+            <summary>
+            Gets or sets the grid data manager.
+            </summary>
+            <value>The grid data manager.</value>
+        </member>
+        <member name="M:syncfusion.olapclientdemos.wpf.MDXQueryViewModel.ReportSelection(System.Object)">
+            <summary>
+            Toggles the report.
+            </summary>
+            <param name="param">The parameter.</param>
+        </member>
+        <member name="F:syncfusion.olapclientdemos.wpf.PagingViewModel.ConnectionString">
+            <summary>
+            Shared connection string.
+            </summary>
+        </member>
+        <member name="M:syncfusion.olapclientdemos.wpf.PagingViewModel.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:syncfusion.olapclientdemos.wpf.PagingViewModel"/> class.
+            </summary>
+        </member>
+        <member name="T:syncfusion.olapclientdemos.wpf.VirtualKPIViewModel">
+            <summary>
+            Interaction logic for OlapClient view.
+            </summary>
+        </member>
+        <member name="F:syncfusion.olapclientdemos.wpf.VirtualKPIViewModel.ConnectionString">
+            <summary>
+            Shared connection string.
+            </summary>
+        </member>
+        <member name="M:syncfusion.olapclientdemos.wpf.VirtualKPIViewModel.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:syncfusion.olapclientdemos.wpf.VirtualKPIViewModel"/> class.
+            </summary>
+        </member>
+        <member name="T:syncfusion.olapclientdemos.wpf.Customization">
+            <summary>
+            Interaction logic for Customization.xaml
+            </summary>
+            <summary>
+            Customization
+            </summary>
+        </member>
+        <member name="M:syncfusion.olapclientdemos.wpf.Customization.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:syncfusion.olapclientdemos.wpf.AdventureWorksDashboard">
+            <summary>
+            Interaction logic for AdventureWorksDashboard.xaml
+            </summary>
+            <summary>
+            AdventureWorksDashboard
+            </summary>
+        </member>
+        <member name="M:syncfusion.olapclientdemos.wpf.AdventureWorksDashboard.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:syncfusion.olapclientdemos.wpf.BIDashboard">
+            <summary>
+            Interaction logic for BIDashboard.xaml
+            </summary>
+            <summary>
+            BIDashboard
+            </summary>
+        </member>
+        <member name="M:syncfusion.olapclientdemos.wpf.BIDashboard.CreateTile(syncfusion.olapclientdemos.wpf.Tile)">
+            <summary>
+            Loads/Creates a single tile.
+            </summary>
+            <param name="tile"></param>
+        </member>
+        <member name="M:syncfusion.olapclientdemos.wpf.BIDashboard.CreateControl(syncfusion.olapclientdemos.wpf.Tile)">
+            <summary>
+            Helps to create a control for a tile.
+            </summary>
+            <param name="controlType"></param>
+            <param name="tile"></param>
+            <returns></returns>
+        </member>
+        <member name="M:syncfusion.olapclientdemos.wpf.BIDashboard.LoadAndConfigureControls(syncfusion.olapclientdemos.wpf.DashboardReport)">
+            <summary>
+            Loads entire set of tiles.
+            </summary>
+            <param name="dashboardReport"></param>
+        </member>
+        <member name="M:syncfusion.olapclientdemos.wpf.BIDashboard.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:syncfusion.olapclientdemos.wpf.CubeBrowser">
+            <summary>
+            Interaction logic for CubeBrowser.xaml
+            </summary>
+            <summary>
+            CubeBrowser
+            </summary>
+        </member>
+        <member name="M:syncfusion.olapclientdemos.wpf.CubeBrowser.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:syncfusion.olapclientdemos.wpf.GPAnalysisDashboard">
+            <summary>
+            Interaction logic for GPAnalysisDashboard.xaml
+            </summary>
+            <summary>
+            GPAnalysisDashboard
+            </summary>
+        </member>
+        <member name="M:syncfusion.olapclientdemos.wpf.GPAnalysisDashboard.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:syncfusion.olapclientdemos.wpf.Paging">
+            <summary>
+            Interaction logic for Paging.xaml
+            </summary>
+            <summary>
+            Paging
+            </summary>
+        </member>
+        <member name="M:syncfusion.olapclientdemos.wpf.Paging.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:syncfusion.olapclientdemos.wpf.CalculatedMembers">
+            <summary>
+            Interaction logic for CalculatedMembers.xaml
+            </summary>
+            <summary>
+            CalculatedMembers
+            </summary>
+        </member>
+        <member name="M:syncfusion.olapclientdemos.wpf.CalculatedMembers.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:syncfusion.olapclientdemos.wpf.CalculatedMembers"/> class.
+            </summary>
+        </member>
+        <member name="M:syncfusion.olapclientdemos.wpf.CalculatedMembers.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:syncfusion.olapclientdemos.wpf.Configuration">
+            <summary>
+            Interaction logic for Configuration.xaml
+            </summary>
+            <summary>
+            Configuration
+            </summary>
+        </member>
+        <member name="M:syncfusion.olapclientdemos.wpf.Configuration.chk_AxisElementBuilder_Click(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Triggered when checkbox state is changed.
+            </summary>
+            <param name="sender">The source of the event.</param>
+            <param name="e">The <see cref="T:System.Windows.RoutedEventArgs"/> instance containing the event data.</param>
+        </member>
+        <member name="M:syncfusion.olapclientdemos.wpf.Configuration.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:syncfusion.olapclientdemos.wpf.DrillThrough">
+            <summary>
+            Interaction logic for DrillThrough.xaml
+            </summary>
+            <summary>
+            DrillThrough
+            </summary>
+        </member>
+        <member name="M:syncfusion.olapclientdemos.wpf.DrillThrough.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:syncfusion.olapclientdemos.wpf.MDXQuery">
+            <summary>
+            Interaction logic for MDXQuery.xaml
+            </summary>
+            <summary>
+            MDXQuery
+            </summary>
+        </member>
+        <member name="M:syncfusion.olapclientdemos.wpf.MDXQuery.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:syncfusion.olapclientdemos.wpf.VirtualKPI">
+            <summary>
+            Interaction logic for VirtualKPI.xaml
+            </summary>
+            <summary>
+            VirtualKPI
+            </summary>
+        </member>
+        <member name="M:syncfusion.olapclientdemos.wpf.VirtualKPI.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:XamlGeneratedNamespace.GeneratedInternalTypeHelper">
+            <summary>
+            GeneratedInternalTypeHelper
+            </summary>
+        </member>
+        <member name="M:XamlGeneratedNamespace.GeneratedInternalTypeHelper.CreateInstance(System.Type,System.Globalization.CultureInfo)">
+            <summary>
+            CreateInstance
+            </summary>
+        </member>
+        <member name="M:XamlGeneratedNamespace.GeneratedInternalTypeHelper.GetPropertyValue(System.Reflection.PropertyInfo,System.Object,System.Globalization.CultureInfo)">
+            <summary>
+            GetPropertyValue
+            </summary>
+        </member>
+        <member name="M:XamlGeneratedNamespace.GeneratedInternalTypeHelper.SetPropertyValue(System.Reflection.PropertyInfo,System.Object,System.Object,System.Globalization.CultureInfo)">
+            <summary>
+            SetPropertyValue
+            </summary>
+        </member>
+        <member name="M:XamlGeneratedNamespace.GeneratedInternalTypeHelper.CreateDelegate(System.Type,System.Object,System.String)">
+            <summary>
+            CreateDelegate
+            </summary>
+        </member>
+        <member name="M:XamlGeneratedNamespace.GeneratedInternalTypeHelper.AddEventHandler(System.Reflection.EventInfo,System.Object,System.Delegate)">
+            <summary>
+            AddEventHandler
+            </summary>
+        </member>
+    </members>
+</doc>
