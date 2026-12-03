@@ -1,0 +1,1574 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Syncfusion.SfSmartComponents.Wpf</name>
+    </assembly>
+    <members>
+        <member name="T:Syncfusion.UI.Xaml.SmartComponents.SfAssistViewLayout">
+            <summary>
+            Hosts a main content area and an AI assist pane (SfAIAssistView), provides access to the AssistView instance for integration.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.UI.Xaml.SmartComponents.SfAssistViewLayout.closeButton">
+            <summary>
+            Represents the close button inside the control template.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.UI.Xaml.SmartComponents.SfAssistViewLayout.resetButton">
+            <summary>
+            Represents the reset button inside the control template.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.UI.Xaml.SmartComponents.SfAssistViewLayout.assistViewPresenter">
+            <summary>
+            Represents the AssistViewPresenter inside the control template.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.UI.Xaml.SmartComponents.SfAssistViewLayout.assistToggleButton">
+            <summary>
+            Represents the toggle button inside the control template.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.SfAssistViewLayout.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.UI.Xaml.SmartComponents.SfAssistViewLayout"/> class
+            and sets the default style key so the control template from Generic.xaml is applied.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.UI.Xaml.SmartComponents.SfAssistViewLayout.AssistView">
+            <summary>
+            Gets or sets the SfAIAssistView instance used by the layout for AI interactions.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.UI.Xaml.SmartComponents.SfAssistViewLayout.IsAssistViewOpen">
+            <summary>
+            Gets or sets a value indicating whether the AIAssitView panel is open.
+            </summary>
+            <value><c>true</c> to open the AIAssitView; otherwise, <c>false</c>. </value>
+        </member>
+        <member name="P:Syncfusion.UI.Xaml.SmartComponents.SfAssistViewLayout.Header">
+            <summary>
+            Gets or sets the custom header content. When set, this content is displayed instead of the default header text.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.UI.Xaml.SmartComponents.SfAssistViewLayout.HeaderTemplate">
+            <summary>
+            Gets or sets the <see cref="T:System.Windows.DataTemplate"/> used to display the value of
+            <see cref="P:Syncfusion.UI.Xaml.SmartComponents.SfAssistViewLayout.Header"/>.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.SfAssistViewLayout.OnApplyTemplate">
+            <summary>
+            Applies the control template and caches the assist toggle template child.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.UI.Xaml.SmartComponents.SfAssistViewLayout.IsAssistViewOpenProperty">
+            <summary>
+            Identifies the <see cref="P:Syncfusion.UI.Xaml.SmartComponents.SfAssistViewLayout.IsAssistViewOpen"/> dependency property.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.UI.Xaml.SmartComponents.SfAssistViewLayout.HeaderProperty">
+            <summary>
+            Identifies the <see cref="P:Syncfusion.UI.Xaml.SmartComponents.SfAssistViewLayout.Header"/> dependency property.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.UI.Xaml.SmartComponents.SfAssistViewLayout.HeaderTemplateProperty">
+            <summary>
+            Identifies the <see cref="P:Syncfusion.UI.Xaml.SmartComponents.SfAssistViewLayout.HeaderTemplate"/> dependency property.
+            </summary>
+        </member>
+        <member name="E:Syncfusion.UI.Xaml.SmartComponents.SfAssistViewLayout.AssistViewOpened">
+            <summary>
+            Occurs when the AssistView panel has opened.
+            </summary>
+        </member>
+        <member name="E:Syncfusion.UI.Xaml.SmartComponents.SfAssistViewLayout.AssistViewClosed">
+            <summary>
+            Occurs when the AssistView panel has closed.
+            </summary>
+        </member>
+        <member name="E:Syncfusion.UI.Xaml.SmartComponents.SfAssistViewLayout.ResetButtonClick">
+            <summary>
+            Occurs when the ResetButton is clicked.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.SfAssistViewLayout.OnCloseButtonClick(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Handles stop‑responding requests from the inner assist view.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.SfAssistViewLayout.OnResetButtonClick(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Handles PART_ResetButton click and raises the public ResetButtonClick event.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.SfAssistViewLayout.AssistToggleButton_Click(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Handles the assist toggle button click and resizes the assist view presenter
+            to 40% of this control's width when the control's width is valid.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.SfAssistViewLayout.RaiseOpened(System.Object)">
+            <summary>
+            Raises the non-cancelable <see cref="E:Syncfusion.UI.Xaml.SmartComponents.SfAssistViewLayout.AssistViewOpened"/> event.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.SfAssistViewLayout.RaiseClosed(System.Object)">
+            <summary>
+            Raises the non-cancelable <see cref="E:Syncfusion.UI.Xaml.SmartComponents.SfAssistViewLayout.AssistViewClosed"/> event.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.SfAssistViewLayout.Dispose">
+            <summary>
+            Releases all resources used by the control.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.SfAssistViewLayout.Dispose(System.Boolean)">
+            <summary>
+            Releases unmanaged resources and optionally managed resources.
+            </summary>
+            <param name="isDisposing">
+            True to release both managed and unmanaged resources; otherwise false.
+            </param>
+        </member>
+        <member name="T:Syncfusion.UI.Xaml.SmartComponents.SyncfusionAIExtension">
+            <summary>
+            Represent a class that manages registered AI services in WPF application.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.UI.Xaml.SmartComponents.SyncfusionAIExtension.Services">
+            <summary>
+            A collection of services for the application to compose. This is useful for adding user provided or framework provided services.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.SyncfusionAIExtension.ConfigureSyncfusionAIServices">
+            <summary>
+            Method to configure AI service.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.UI.Xaml.SmartComponents.AIServiceProvider">
+            <summary>
+            Represents the AI service provider for chat inference.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.UI.Xaml.SmartComponents.AIServiceProvider._chatClient">
+            <summary>
+            The chat client.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.AIServiceProvider.#ctor(Microsoft.Extensions.AI.IChatClient)">
+            <summary>
+            Initializes a new instance of the AIService class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.AIServiceProvider.GenerateResponseAsync(System.Collections.Generic.List{Microsoft.Extensions.AI.ChatMessage})">
+            <summary>
+            Method to get the response from AI.
+            </summary>
+            <param name="chatMessages">The list of chat message.</param>
+            <returns>Return response.</returns>
+        </member>
+        <member name="T:Syncfusion.UI.Xaml.SmartComponents.IChatInferenceService">
+            <summary>
+            Represent the chat inference service.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.IChatInferenceService.GenerateResponseAsync(System.Collections.Generic.List{Microsoft.Extensions.AI.ChatMessage})">
+            <summary>
+            Asynchronously generates a chat response based on the provided parameters.
+            </summary>
+            <param name="chatMessages">The parameters that define the chat messages.</param>
+            <returns>A task that represents the asynchronous operation, containing the AI-generated response as a string.</returns>
+        </member>
+        <member name="T:Syncfusion.UI.Xaml.SmartComponents.AIActionModels">
+            <summary>
+            Represents an AI-driven action performed on a SmartDataGrid, including sorting, grouping, and filtering operations.
+            Contains parameters and states required for describing and executing various data manipulation tasks.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.UI.Xaml.SmartComponents.AIActionModels.Action">
+            <summary>
+            Gets or sets the main action type to perform (e.g., "sort", "group", "filter").
+            </summary>
+        </member>
+        <member name="P:Syncfusion.UI.Xaml.SmartComponents.AIActionModels.ColumnName">
+            <summary>
+            Gets or sets the name of the column relevant to the action.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.UI.Xaml.SmartComponents.AIActionModels.Direction">
+            <summary>
+            Gets or sets the direction for sorting or grouping (e.g., "ascending", "descending").
+            </summary>
+        </member>
+        <member name="P:Syncfusion.UI.Xaml.SmartComponents.AIActionModels.GroupBy">
+            <summary>
+            Gets or sets the column name by which to group data.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.UI.Xaml.SmartComponents.AIActionModels.Steps">
+            <summary>
+            Gets or sets the sequence of action steps for complex or multi-step AI operations.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.UI.Xaml.SmartComponents.AIActionStep">
+            <summary>
+            Represents a step in an AI action sequence, encapsulating various parameters such as type, column, direction,
+            and filtering criteria.
+            </summary>
+            <remarks>This class is used to define a single step in a sequence of actions performed by an AI
+            system. Each step can specify a type, a column for data association, a direction for movement or orientation,
+            and filtering criteria for data processing. The filtering criteria include conditions and values that can be
+            used to refine data queries or operations.</remarks>
+        </member>
+        <member name="P:Syncfusion.UI.Xaml.SmartComponents.AIActionStep.Type">
+            <summary>
+            Gets or sets the type of the item.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.UI.Xaml.SmartComponents.AIActionStep.ColumnName">
+            <summary>
+            Gets or sets the name of the column associated with the data entry.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.UI.Xaml.SmartComponents.AIActionStep.Direction">
+            <summary>
+            Gets or sets the direction of movement or orientation.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.UI.Xaml.SmartComponents.AIActionStep.GroupBy">
+            <summary>
+            Gets or sets the property used to group items in a collection.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.UI.Xaml.SmartComponents.AIFilterPredicate">
+            <summary>
+            Represents a filter predicate applied to a specific column in a data set.
+            </summary>
+            <remarks>
+            This class is used to encapsulate the details of a filter operation, including the column to which the filter applies 
+            and the specific predicate that defines the filter criteria.
+            </remarks>
+        </member>
+        <member name="P:Syncfusion.UI.Xaml.SmartComponents.AIFilterPredicate.ColumnName">
+            <summary>
+            Gets or sets the name of the column to which the filter predicate is applied.
+            </summary>
+            <value>The name of the column.</value>
+        </member>
+        <member name="P:Syncfusion.UI.Xaml.SmartComponents.AIFilterPredicate.FilterPredicate">
+            <summary>
+            Gets or sets the filter predicate that defines the criteria for filtering the data.
+            </summary>
+            <value>The filter predicate.</value>
+        </member>
+        <member name="P:Syncfusion.UI.Xaml.SmartComponents.HighlightBackgroundFilterPredicate.ColumnName">
+            <summary>
+            Gets or sets the name of the column to which the filter predicate is applied.
+            </summary>
+            <value>The name of the column.</value>
+        </member>
+        <member name="P:Syncfusion.UI.Xaml.SmartComponents.HighlightBackgroundFilterPredicate.HighlightFilterPredicate">
+            <summary>
+            Gets or sets the filter predicate that defines the criteria for filtering the data.
+            </summary>
+            <value>The filter predicate.</value>
+        </member>
+        <member name="T:Syncfusion.UI.Xaml.SmartComponents.AIActionType">
+            <summary>
+            Defines the set of AI action categories used by the SmartDataGrid AI parsing and execution pipeline. 
+            These values assist in determining how the AI parsed user query is translated into concrete grid operations.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.UI.Xaml.SmartComponents.AIActionType.UNKNOWN">
+            <summary>
+            Indicates that the action type could not be determined or is unsupported.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.UI.Xaml.SmartComponents.AIActionType.SORT">
+            <summary>
+            Represents a sorting operation on a specific column.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.UI.Xaml.SmartComponents.AIActionType.FILTER">
+            <summary>
+            Represents a filtering operation applied to one or more columns.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.UI.Xaml.SmartComponents.AIActionType.GROUP">
+            <summary>
+            Represents grouping based on a selected column.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.UI.Xaml.SmartComponents.AIActionType.CLEAR">
+            <summary>
+            Represents a request to clear existing grid operations (sorting, filtering, grouping, or highlighting).
+            </summary>
+        </member>
+        <member name="F:Syncfusion.UI.Xaml.SmartComponents.AIActionType.HIGHLIGHTCELL">
+            <summary>
+            Represents a cell-level highlight operation.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.UI.Xaml.SmartComponents.AIActionType.HIGHLIGHTROW">
+            <summary>
+            Represents a row-level highlight operation.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.UI.Xaml.SmartComponents.AIActionType.EXPORTTOPDF">
+            <summary>
+            Represents a request to export grid data to PDF.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.UI.Xaml.SmartComponents.AIActionType.EXPORTTOEXCEL">
+            <summary>
+            Represents a request to export grid data to Excel.
+            </summary>
+        </member>
+        <!-- Badly formed XML comment ignored for member "T:Syncfusion.UI.Xaml.SmartComponents.JsonSerializationOptionsProvider" -->
+        <member name="T:Syncfusion.UI.Xaml.SmartComponents.JsonElementToObjectConverter">
+            <summary>
+            Represents a class that converts JSON tokens to .NET types and serializes values using the with their runtime type.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.JsonElementToObjectConverter.Read(System.Text.Json.Utf8JsonReader@,System.Type,System.Text.Json.JsonSerializerOptions)">
+            <summary>
+            Reads a JSON token and returns: string (or DateTime if parsable), long/double/decimal for numbers,bool for booleans, null for null, or a cloned JsonElement for objects/arrays.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.JsonElementToObjectConverter.Write(System.Text.Json.Utf8JsonWriter,System.Object,System.Text.Json.JsonSerializerOptions)">
+            <summary>
+            Writes JSON by delegating to JsonSerializer with the value's runtime type (or object for null).
+            </summary>
+        </member>
+        <member name="T:Syncfusion.UI.Xaml.SmartComponents.AIResponseParser">
+            <summary>
+            Provides the helper methods to parse AI responses (JSON) into strongly typed models usable by the Smart DataGrid action pipeline.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.AIResponseParser.TryExtractMessage(System.String,System.String@)">
+            <summary>
+            Attempts to extract a <b>message</b> from the given JSON text.
+            <para>
+            Supported shapes:
+            <list type="bullet">
+              <item><description>Raw JSON string (e.g., <c>"Hello"</c>)</description></item>
+              <item><description>Object with <c>message</c> string property (e.g., <c>{ "message":"Hello" }</c>)</description></item>
+            </list>
+            </para>
+            </summary>
+            <param name="json">Raw JSON text returned from the AI provider.</param>
+            <param name="message">When the method returns, contains the extracted message, or <see langword="null"/> if not present.</param>
+            <returns>
+            <see langword="true"/> if a message was found and extracted;otherwise <see langword="false"/>.
+            </returns>
+            <remarks>
+            This method is typically called before attempting action parsing.If it returns <see langword="true"/>, the caller can treat the AI response as a natural-language explanation and skip grid-modifying actions.
+            </remarks>
+            <example>
+            <code><![CDATA[
+            if (AIResponseParser.TryExtractMessage(json, out var msg))
+            {
+                // Show "msg" in the AssistView and skip applying actions
+            }
+            ]]></code>
+            </example>
+        </member>
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.AIResponseParser.ParseAction(System.String)">
+            <summary>
+            Attempts to parse the given JSON into a strongly typed <see cref="T:Syncfusion.UI.Xaml.SmartComponents.AIActionModels"/> instance representing a grid operation (e.g., sort, filter, group, clear, highlight).
+            </summary>
+            <param name="json">Raw JSON text returned from the AI provider.</param>
+            <returns>
+            An <see cref="T:Syncfusion.UI.Xaml.SmartComponents.AIActionModels"/> instance if the JSON matches the expected action schema;otherwise <see langword="null"/>.
+            </returns>
+            <remarks>
+            The deserializer uses <see cref="F:Syncfusion.UI.Xaml.SmartComponents.JsonSerializationOptionsProvider.Options"/> to allow case-insensitive names and trailing commas (if configured). Failures are logged and <see langword="null"/> is returned instead of throwing.
+            </remarks>
+            <example>
+            <code><![CDATA[
+            var action = AIResponseParser.ParseAction(json);
+            if (action != null)
+            {
+                // Dispatch to action executor (sort/filter/group/clear/highlight)
+            }
+            ]]></code>
+            </example>
+        </member>
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.AIResponseParser.ParseHighlightPredicates(System.String)">
+            <summary>
+            Parses highlight <b>cell</b> instructions from the given JSON and returns a list of highlight predicates to apply at the cell level.
+            </summary>
+            <param name="json">Raw JSON text returned from the the AI provider.</param>
+            <returns>
+            A non-null list of <see cref="T:Syncfusion.UI.Xaml.SmartComponents.HighlightBackgroundFilterPredicate"/> entries.The list is empty if no matching highlight instructions were found.
+            </returns>
+            <remarks>
+            This method accepts both single-action payloads where <c>action == "highlightCell"</c> and multi-step payloads where <c>steps[i].type == "highlightCell"</c>.
+            </remarks>
+        </member>
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.AIResponseParser.ParseRowHighlightPredicates(System.String)">
+            <summary>
+            Parses highlight <b>row</b> instructions from the given JSON and returns a list of highlight predicates to apply at the row level.
+            </summary>
+            <param name="json">Raw JSON text returned from the AI provider.</param>
+            <returns>
+            A non-null list of <see cref="T:Syncfusion.UI.Xaml.SmartComponents.HighlightBackgroundFilterPredicate"/> entries.The list is empty if no matching highlight instructions were found.
+            </returns>
+            <remarks>
+            This method accepts both single-action payloads where <c>action == "highlightRow"</c> and multi-step payloads where <c>steps[i].type == "highlightRow"</c>.
+            </remarks>
+        </member>
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.AIResponseParser.ParseFilterPredicates(System.String)">
+            <summary>
+            Parses <b>filter</b> instructions from the given JSON and returns a list of prepared filter predicates ready to be applied to grid columns.
+            </summary>
+            <param name="json">Raw JSON text returned from the AI provider.</param>
+            <returns>
+            A non-null list of <see cref="T:Syncfusion.UI.Xaml.SmartComponents.AIFilterPredicate"/> entries.The list is empty if no matching filter instructions were found.
+            </returns>
+            <remarks>
+            This method accepts both single-action payloads where <c>action == "filter"</c> and multi-step payloads where <c>steps[i].type == "filter"</c>.
+            </remarks>
+        </member>
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.AIResponseParser.ParsePredicates``1(System.String,System.String)">
+            <summary>
+            Parses a typed list of predicate-like items from the given JSON by matching either:
+            <list type="bullet">
+              <item><description>Top-level <c>action</c> equals <paramref name="actionName"/></description></item>
+              <item><description>Any step in <c>steps</c> where <c>type</c> equals <paramref name="actionName"/></description></item>
+            </list>
+            </summary>
+            <typeparam name="T">
+            The target predicate model to deserialize into (e.g.,
+            <see cref="T:Syncfusion.UI.Xaml.SmartComponents.AIFilterPredicate"/> or <see cref="T:Syncfusion.UI.Xaml.SmartComponents.HighlightBackgroundFilterPredicate"/>).
+            </typeparam>
+            <param name="json">Raw JSON text returned from the AI provider.</param>
+            <param name="actionName">The action name to match (e.g., <c>"filter"</c>, <c>"highlightCell"</c>, <c>"highlightRow"</c>).</param>
+            <returns>
+            A non-null list of <typeparamref name="T"/>. The list is empty if no matching objects were found or if parsing failed.
+            </returns>
+            <example>
+            <code><![CDATA[
+            // Example: gather all "filter" instructions from a multi-step payload
+            var filters = ParsePredicates<AIFilterPredicate>(json, "filter");
+            foreach (var f in filters)
+            {
+                // gridColumn.FilterPredicates.Add(f.FilterPredicate);
+            }
+            ]]></code>
+            </example>
+        </member>
+        <member name="T:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGridAIService">
+            <summary>
+            Provides AI integration services for the <see cref="T:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGrid"/> control.This service is responsible for building prompts, submitting them to the
+            configured AI inference provider, normalizing the returned response, and ensuring the output is safe to parse as JSON for action execution.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGridAIService.GetAIResponseAsync(System.String,Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGrid)">
+            <summary>
+            Sends a user query to the AI service, normalizes the returned JSON, and ensures a valid JSON payload suitable for action or message parsing.
+            </summary>
+            <param name="userQuery"> The natural-language query entered by the user that describes a desired DataGrid operation or analytical question.
+            </param>
+            <param name="sfSmartDataGrid"> The <see cref="T:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGrid"/> instance whose data context and items are used to provide contextual information to the AI service.
+            </param>
+            <returns>
+            A JSON string representing either a structured AI action or a message payload.If the AI request fails or returns no useful output, an empty string is returned.
+            </returns>
+            <remarks>
+            <para>
+            The returned JSON is guaranteed to represent the top-level JSON object produced by the AI provider, without additional whitespace, formatting, or provider-specific metadata. This normalization ensures predictable downstream parsing by <see cref="T:Syncfusion.UI.Xaml.SmartComponents.AIResponseParser"/>.
+            </para>
+            <para>
+            Any unexpected errors that occur during service invocation are logged internally and result in an empty string to the caller. No UI is shown.
+            </para>
+            </remarks>
+        </member>
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGridAIService.GetResponseFromAIService(System.String,Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGrid)">
+            <summary>
+            Invokes the configured AI inference provider by sending user and system messages.
+            </summary>
+            <param name="userQuery">The natural-language text describing the user's intent.</param>
+            <param name="sfSmartDataGrid">The DataGrid providing contextual row/column data.</param>
+            <returns>
+            A raw JSON string returned directly from the AI provider, or <see cref="F:System.String.Empty"/> if credentials are missing or the provider is unavailable.
+            </returns>
+            <remarks>
+            <para>
+            This method obtains an <see cref="T:Syncfusion.UI.Xaml.SmartComponents.IChatInferenceService"/> instance from the Syncfusion AI extension services. If the service is not configured
+            (missing API key or endpoint), the method fails gracefully and returns an empty string.
+            </para>
+            <para>
+            The returned string is not validated or parsed here; normalization and parsing occur in <see cref="M:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGridAIService.GetAIResponseAsync(System.String,Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGrid)"/> and <see cref="T:Syncfusion.UI.Xaml.SmartComponents.AIResponseParser"/>.
+            </para>
+            </remarks>
+        </member>
+        <!-- Badly formed XML comment ignored for member "M:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGridAIService.GetBoolFromAIService(System.String,System.Boolean)" -->
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGridAIService.BuildClassifierPrompt(System.String,System.Boolean)">
+            <summary>
+            Builds the AI prompt messages used to classify a user query as analytical or action-based.
+            </summary>
+            <param name="userQuery">The user input query that needs to be classified.</param>
+            <param name="enableSmartActions">
+            When <c>true</c> the original narrow classification rules are used. When <c>false</c>
+            the broader disabled-mode rules are used so that questions, information requests,
+            listings, counts and comparisons are routed to the analytical branch and only
+            explicit grid operation commands are routed to the action branch.
+            </param>
+            <returns>
+            A list of <see cref="T:Microsoft.Extensions.AI.ChatMessage"/> objects containing the system classification instructions and the user query.
+            </returns>
+            <remarks>
+            The generated prompt instructs the AI to return only <c>TRUE</c> or <c>FALSE</c> based on predefined
+            classification rules. This prompt is intended solely for intent detection and should not be reused for response generation.
+            </remarks>
+        </member>
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGridAIService.BuildEnabledModeClassifierPrompt">
+            <summary>
+            Returns the original narrow classification prompt used when <c>EnableSmartActions</c> is <c>true</c>.
+            Only the five supported aggregations (TOTAL / SUM, COUNT, MIN / MINIMUM, MAX / MAXIMUM, AVERAGE / AVG / MEAN) are routed to the analytical branch.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGridAIService.BuildDisabledModeClassifierPrompt">
+            <summary>
+            Returns the broader classification prompt used when <c>EnableSmartActions</c> is <c>false</c>.
+            Information requests, questions, listings, counts and comparisons are all routed to
+            the analytical branch so they are answered in the chat. Only explicit grid operation
+            commands (sort by, filter by, group by, highlight, export, clear, reset) are routed
+            to the action branch.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGridAIService.BuildPrompt(System.String,Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGrid)">
+            <summary>
+            Builds a complete prompt for the AI inference engine. The workflow is:
+            <list type="bullet">
+              <item><description>Step 1: ask the AI to classify the query as analytical (TRUE) or action (FALSE).</description></item>
+              <item><description>Step 2: if analytical, build an analyst prompt containing the row data and pre-computed aggregations.</description></item>
+              <item><description>Step 3: if action, build the existing Action prompt driven by the model schema only.</description></item>
+            </list>
+            </summary>
+            <param name="userQuery">The raw text of the user's query.</param>
+            <param name="sfSmartDataGrid">The grid whose ItemsSource is used for analytical aggregations and action-schema grounding.</param>
+            <returns>
+            A list of <see cref="T:Microsoft.Extensions.AI.ChatMessage"/> objects to send to the AI inference service.
+            </returns>
+            <remarks>
+            The AI classification verdict is treated as the single source of truth; this method does not re-classify the query locally beyond decoding <c>TRUE</c>/<c>FALSE</c> from the AI.
+            </remarks>
+        </member>
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGridAIService.BuildAnalyticalPromptMessages(System.String,System.Object)">
+            <summary>
+            Builds the analytical system prompt and the user-context payload containing the bound rows and the
+            pre-computed aggregations (Count, Sum, Top/Bottom values, group counts).
+            </summary>
+            <param name="userQuery">The original user query.</param>
+            <param name="itemsSource">
+            Snapshot of <see cref="!:SfSmartDataGrid.ItemsSource"/> captured on the grid's owning UI thread by
+            <see cref="M:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGridAIService.BuildPrompt(System.String,Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGrid)"/>. Passing the snapshot as an <see cref="T:System.Object"/> allows the helper to run
+            from any thread without re-reading a <see cref="T:System.Windows.DependencyObject"/>.
+            </param>
+        </member>
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGridAIService.BuildActionPromptMessages(System.String,System.Object)">
+            <summary>
+            Builds the action prompt messages. The action system prompt, schema serialization, and JSON shapes
+            are all preserved verbatim from the previous Action-only implementation.
+            </summary>
+            <param name="userQuery">The user query.</param>
+            <param name="itemsSource">
+            Snapshot of <see cref="!:SfSmartDataGrid.ItemsSource"/> captured on the grid's owning UI thread by
+            <see cref="M:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGridAIService.BuildPrompt(System.String,Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGrid)"/>. Passing the snapshot as an <see cref="T:System.Object"/> allows the helper to run
+            from any thread without re-reading a <see cref="T:System.Windows.DependencyObject"/>.
+            </param>
+        </member>
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGridAIService.ComputeAggregations(System.Collections.Generic.List{System.Collections.Generic.Dictionary{System.String,System.Object}})">
+            <summary>
+            Computes numeric aggregations for each column and per group sums across string columns.
+            Results include Sum, Count, Min, Max, and Average per numeric column, plus
+            grouped sums keyed as "&lt;NumCol&gt;_Sum_by_&lt;GroupCol&gt;".
+            </summary>
+            <param name="rows">A list of normalised row dictionaries where values may be strings, numbers, or booleans.</param>
+            <remarks>
+            <para>
+            These pre computed totals are injected into the AI prompt for analytical/question responses,
+            ensuring the model does not perform arithmetic on raw rows. See
+            <see cref="M:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGridAIService.BuildPrompt(System.String,Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGrid)"/> for how the results are incorporated under
+            "Pre computed Aggregations".
+            </para>
+            </remarks>
+            <returns>
+            A dictionary containing per column aggregations and per group sums. Returns an empty dictionary
+            when <paramref name="rows"/> is null or contains no data.
+            </returns>
+        </member>
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGridAIService.ShowCredentialAlertAsync">
+            <summary>
+            Displays a modal alert informing the user that the required Azure/OpenAI credentials (API key or endpoint) are missing or invalid.
+            </summary>
+            <remarks>
+            This method uses <see cref="M:System.Windows.MessageBox.Show(System.String,System.String,System.Windows.MessageBoxButton,System.Windows.MessageBoxImage)"/> to display an authentication error.
+            </remarks>
+        </member>
+        <member name="T:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGrid">
+            <summary>
+            AI request/response plumbing for <see cref="T:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGrid"/>.
+            </summary>
+            <summary>
+            AssistView-related UI wiring and event handlers for <see cref="T:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGrid"/>.
+            </summary>
+             <summary>
+             Represents an enhanced <see cref="T:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGrid"/> that integrates an AI Assist panel,
+             such as <see cref="T:Syncfusion.UI.Xaml.SmartComponents.SfAssistViewLayout"/>.  
+             This control enables users to ask questions, perform actions such as sorting, filtering,
+             grouping, highlighting, and clearing, and receive AI‑generated responses directly within the grid experience.
+             <example>
+             The following example shows how to use SfSmartDataGrid with an initial prompt,
+             suggested prompts, default highlight color, and smart actions enabled.
+             # [XAML](#tab/tabid-1)
+             <code lang="XAML">
+             <![CDATA[
+             <sync:SfSmartDataGrid x:Name="smartGrid"
+                                   ItemsSource="{Binding Orders}"
+                                   EnableSmartActions="True"
+                                   Prompt="Show the top 5 orders by total amount"
+                                   HighlightBrush="#20B3261E"
+                                   CurrentUser="{Binding CurrentAuthor}"
+                                   Suggestions="{Binding GridSuggestions}"/>
+             ]]></code>
+             <code lang="C#">
+             <![CDATA[
+             ]]></code>
+             <code><![CDATA[
+             // Configure an AI chat client at the application level to enable AI suggestions.
+             // If not configured, the control falls back to the UserPhrases list for offline suggestions.
+            
+             string azureApiKey = "<MENTION-YOUR-KEY>";
+             Uri azureEndPoint = new Uri("<MENTION-YOUR-URL>");
+             string deploymentName = "gpt-4o";
+            
+             // Create Azure OpenAI chat client (example)
+             AzureOpenAIClient azureClient = new AzureOpenAIClient(azureEndPoint, new ApiKeyCredential(azureApiKey));
+             IChatClient azureChatClient = azureClient.GetChatClient(deploymentName).AsIChatClient();
+            
+             // Register the client with Syncfusion AI services used by the editor
+             SyncfusionAIExtension.Services.AddSingleton<IChatClient>(azureChatClient);
+             SyncfusionAIExtension.ConfigureSyncfusionAIServices();
+             ]]></code>
+            
+             ***
+             </example>
+             <remarks>
+             Features
+             - Smart actions: When <see cref="P:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGrid.EnableSmartActions"/> is true, parsed actions like sort, group, filter,
+               highlight, and clear are applied directly to the grid.
+             - Initial prompt: <see cref="P:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGrid.Prompt"/> is posted to the Assist View when the grid loads.
+             - Suggested prompts: Provide common prompts via <see cref="P:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGrid.Suggestions"/> to help users get started quickly.
+             - Highlight color: <see cref="P:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGrid.HighlightBrush"/> is used as the default fallback for highlight actions.
+             - Message author: <see cref="P:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGrid.CurrentUser"/> identifies the user in Assist View conversations.
+             </remarks>
+             </summary>
+        </member>
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGrid.RequestAIAsync(System.String)">
+            <summary>
+            Sends the user query to the AI service in a serialized and validated manner, parses the returned response, and applies any resulting action 
+            when <see cref="P:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGrid.EnableSmartActions"/> is set to <c>true</c>. This method also posts the AI-generated message back to the <see cref="T:Syncfusion.UI.Xaml.Chat.SfAIAssistView"/>.
+            </summary>
+            <param name="userQuery">The text query entered by the user in the <see cref="T:Syncfusion.UI.Xaml.Chat.SfAIAssistView"/>.</param>
+        </member>
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGrid.CancelAI">
+            <summary>
+            Cancels the in-flight AI request, if any. Safe to call multiple times.
+            </summary>
+        </member>
+        <member name="E:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGrid.AssistViewRequest">
+            <summary>
+            Occurs when a user prompt is about to be sent to the AI service from the <see cref="T:Syncfusion.UI.Xaml.Chat.SfAIAssistView"/>.
+            Set <see cref="P:System.ComponentModel.CancelEventArgs.Cancel"/> to <c>true</c> to cancel the request.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGrid.WireSmartAssistViewEvents">
+            <summary>
+            Wires AssistView events and the chat message collection listener.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGrid.UnWireSmartAssistViewEvents">
+            <summary>
+            Unwires AssistView events and chat collection listener.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGrid.OnAssistViewLoaded(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Handles AssistView loaded event and triggers default prompt execution if available.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGrid.OnChatsCollectionChanged(System.Object,System.Collections.Specialized.NotifyCollectionChangedEventArgs)">
+            <summary>
+            Handles changes in the chat message collection and triggers AI request when user posts a message.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGrid.OnAssistViewStopResponding(System.Object,System.EventArgs)">
+            <summary>
+            Handles stop‑responding requests from the inner assist view.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGrid.OnAssistViewPromptRequest(System.Object,Syncfusion.UI.Xaml.Chat.PromptRequestEventArgs)">
+            <summary>
+            Handles user prompt requests and adds messages to the chat collection.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGrid.OnAssistViewSuggestionSelected(System.Object,Syncfusion.UI.Xaml.Chat.SuggestionClickedEventArgs)">
+            <summary>
+            Handles suggestion click events and adds the selected suggestion to chat.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGrid.OnAssistViewResponseToolbarItemClicked(System.Object,Syncfusion.UI.Xaml.Chat.ResponseToolbarItemClickedEventArgs)">
+            <summary>
+            Handles toolbar item click events in the response section.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGrid.ResponseToolbarItemClickedAsync(Syncfusion.UI.Xaml.Chat.ResponseToolbarItemClickedEventArgs)">
+            <summary>
+            Executes the logic associated with the response toolbar item click.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGrid.RegenerateResponse(Syncfusion.UI.Xaml.Chat.ResponseToolbarItemClickedEventArgs)">
+            <summary>
+            Regenerates the AI response for the selected message, replacing the original entry.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGrid.ExecutePrompt(System.String)">
+            <summary>
+            Requests a response from the <see cref="T:Syncfusion.UI.Xaml.Chat.SfAIAssistView"/> using the specified user text. This method is intended for scenarios where a programmatic trigger is required.
+            </summary>
+            <param name="prompt">The prompt to send to the <see cref="T:Syncfusion.UI.Xaml.Chat.SfAIAssistView"/>.</param>
+        </member>
+        <member name="F:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGrid._aiCts">
+            <summary>
+            Cancellation token source used to cancel in-flight AI requests.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGrid._isDisposed">
+            <summary>
+            Indicates whether the control has been disposed.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGrid._jsonResponse">
+            <summary>
+            Stores the last AI JSON response used when applying grid operations.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGrid._aiLock">
+            <summary>
+            Semaphore used to serialize access to AI request logic.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGrid.queryAction">
+            <summary>
+            Holds the most recently parsed AI action model for application to the grid.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGrid._assistViewLayout">
+            <summary>
+            Holds the internal reference to the smart AssistView host (template part).
+            </summary>
+        </member>
+        <member name="F:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGrid._isSuggestionSelected">
+            <summary>
+            Indicates whether the current message was triggered from a suggestion click.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGrid._messages">
+            <summary>
+            Backing collection for messages shown in the assist view.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGrid.Prompt">
+            <summary>
+            Gets or sets the default prompt that will be posted to the AssistView when it first loads.
+            </summary>
+            <remarks>
+            If this property is set before the AssistView loads, the grid will automatically call <see cref="M:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGrid.ExecutePrompt(System.String)" />.
+            </remarks>
+        </member>
+        <member name="P:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGrid.EnableSmartActions">
+            <summary>
+            Gets or sets a value indicating whether AI-parsed actions (sort, filter, group, highlight, clear) should be applied to the grid.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGrid.HighlightBrush">
+            <summary>
+            Gets or sets the default highlight color used when highlight actions do not specify a color.
+            </summary>
+            <remarks>
+            When a highlight action omits a color, this brush is used as the fallback.
+            </remarks>
+        </member>
+        <member name="P:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGrid.Suggestions">
+            <summary>
+            Gets or sets the suggested prompts displayed in the assist view.These suggestions help users trigger frequently-used operations quickly.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGrid.CurrentUser">
+            <summary>
+            Gets or sets the user identity associated with messages posted in this assist view.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGrid.AIIcon">
+            <summary>
+            Gets or sets the DataTemplate for the AIIcon.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGrid.Messages">
+            <summary>
+            Gets or sets the collection of chat messages displayed in the assist view.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGrid.PromptProperty">
+            <summary>
+            Identifies the <see cref="P:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGrid.Prompt"/> dependency property.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGrid.EnableSmartActionsProperty">
+            <summary>
+            Identifies the <see cref="P:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGrid.EnableSmartActions"/> dependency property.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGrid.HighlightBrushProperty">
+            <summary>
+            Identifies the <see cref="P:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGrid.HighlightBrush"/> dependency property.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGrid.SuggestionsProperty">
+            <summary>
+            Identifies the SuggestedPrompts dependency property.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGrid.CurrentUserProperty">
+            <summary>
+            Identifies the current user dependency property.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGrid.#cctor">
+            <summary>
+            Initializes static members of the <see cref="T:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGrid"/> class and overrides the default style key.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGrid.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGrid"/>.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGrid.OnPreviewKeyDown(System.Windows.Input.KeyEventArgs)">
+            <summary>
+            Handles <see cref="E:System.Windows.UIElement.PreviewKeyDown"/> before it is processed.
+            If the AssistView is open, the event remains unhandled so the popup can receive keyboard input.
+            Otherwise, the base implementation is invoked.
+            </summary>
+            <param name="e">Key event arguments.</param>
+            <remarks>
+            This prevents the grid from intercepting keys that are intended for the AssistView editor when the panel is open.
+            </remarks>
+        </member>
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGrid.OnApplyTemplate">
+            <summary>
+            Builds the visual tree for the SfSmartDataGrid when a new template is applied.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGrid.ResponseText">
+            <summary>
+            Builds a user-friendly response string that describes the most recent action applied to the grid.
+            </summary>
+            <returns> Returns<see cref = "F:System.String.Empty" /> if no applicable response is available.</returns>
+        </member>
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGrid.OnInternalError(System.Exception)">
+            <summary>
+            Internal error logging hook (DEBUG only by default).
+            </summary>
+        </member>
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGrid.ApplyAction">
+            <summary>
+            Applies either a single action or a multi-step action sequence based on the value of
+            <see cref="P:Syncfusion.UI.Xaml.SmartComponents.AIActionModels.Action"/> (for example, a "multi" action versus a singular action).
+            </summary>
+        </member>
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGrid.ApplyMultiAction(Syncfusion.UI.Xaml.SmartComponents.AIActionModels)">
+            <summary>
+            Applies a sequence of actions (sort, group, filter, highlight) to the grid in a single operation.
+            </summary>
+            <param name="action">The AI action containing the ordered steps to apply.</param>
+        </member>
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGrid.ApplySingleAction">
+            <summary>
+            Applies a single parsed action to the grid. If no action is present, shows a friendly message.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGrid.ApplyAIActionToDataGrid(Syncfusion.UI.Xaml.SmartComponents.AIActionModels)">
+            <summary>
+            Applies the given action to the grid (sort, group, filter, clear, highlight).For unsupported actions, a friendly message box is shown.
+            </summary>
+            <param name="queryAction">The parsed AI action.</param>
+        </member>
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGrid.Dispose(System.Boolean)">
+            <summary>
+            Releases the resources used by the SfSmartDataGrid.
+            Ensures event handlers, bindings, and styles are cleaned to avoid memory leaks.
+            </summary>
+            <param name="disposing">True if called from Dispose; false if from finalizer.</param>
+        </member>
+        <member name="T:Syncfusion.UI.Xaml.SmartComponents.AssistViewRequestEventArgs">
+            <summary>
+            Provides data for an AssistView request initiated within the <see cref="T:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGrid"/>.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.UI.Xaml.SmartComponents.AssistViewRequestEventArgs.Prompt">
+            <summary>
+            Gets the prompt text that triggered the request.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.UI.Xaml.SmartComponents.PredicateCache">
+            <summary>
+            Minimal, thread-safe predicate cache to avoid recompiling expression lambdas per cell.
+            Keyed by element type + mapping name + serialized rules.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.UI.Xaml.SmartComponents.MinimalAccessor">
+            <summary>
+            Minimal accessor that returns a column's value as object for any ItemsSource item,
+            supporting POCOs, DataRow/DataRowView, IDictionary, ICustomTypeDescriptor, and nested paths (A.B.C).
+            Implemented as runtime reflection/descriptors for maximum compatibility across all supported collections.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.UI.Xaml.SmartComponents.FallbackCompare">
+            <summary>
+            Centralized comparison helper for the fallback path.
+            Handles nulls, strings (with case/culture and Contains/StartsWith/EndsWith), and IComparable types.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.UI.Xaml.SmartComponents.PredicateBuilder">
+            <summary>
+            Shared predicate construction helper to avoid duplicated logic in Cell/Row converters.
+            Builds a combined Expression for the provided mapping and rule set, or null when no predicate applies.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGridHelper">
+            <summary>
+            Provides helper methods for applying, clearing, and resetting SmartDataGrid operations such as highlighting, filtering, sorting, and grouping, based on AI responses.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGridHelper.RowHighlightPredicateCollection">
+            <summary>
+            Holds the collection of highlight predicates used to evaluate row background styling.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGridHelper.CellHighlightPredicateCollection">
+            <summary>
+            Holds the collection of highlight predicates used to evaluate cell background styling.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGridHelper.ApplyCellStyle(Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGrid,System.String)">
+            <summary>
+            Applies a cell background style (per-column) based on parsed AI highlight predicates
+            when the response indicates a cell-highlight operation (i.e., contains <c>"highlightCell"</c>).
+            </summary>
+            <param name="smartDataGrid">The target <see cref="T:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGrid"/> instance.</param>
+            <param name="jsonResponse">The AI response payload used to derive highlight predicates.</param>
+            <remarks>
+            This method clears any previous cell highlight predicates and applies a <see cref="!:GridCell.BackgroundProperty"/>
+            binding that uses <see cref="T:Syncfusion.UI.Xaml.SmartComponents.CellBackgroundConverter"/> to evaluate the highlight state.
+            Only the first resolved column is styled; subsequent calls can change the target column.
+            </remarks>
+        </member>
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGridHelper.ApplyRowStyle(Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGrid,System.String)">
+            <summary>
+            Applies a row background style based on parsed AI row‑highlight predicates
+            when the response indicates a row-highlight operation (i.e., contains <c>"highlightRow"</c>).
+            </summary>
+            <param name="smartDataGrid">The target <see cref="T:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGrid"/> instance.</param>
+            <param name="jsonResponse">The AI response payload used to derive row highlight predicates.</param>
+            <remarks>
+            This method clears any previous row highlight predicates and sets a <see cref="T:Syncfusion.UI.Xaml.Grid.VirtualizingCellsControl"/>
+            style that binds <see cref="!:VirtualizingCellsControl.BackgroundProperty"/> through <see cref="T:Syncfusion.UI.Xaml.SmartComponents.RowBackgroundConverter"/>.
+            </remarks>
+        </member>
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGridHelper.PerformFiltering(Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGrid,System.String)">
+            <summary>
+            Applies filtering to one or more columns using predicates parsed from an AI response
+            when the response indicates a filter operation (i.e., contains <c>"filter"</c>).
+            </summary>
+            <param name="smartDataGrid">The target <see cref="T:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGrid"/> instance.</param>
+            <param name="_jsonResponse">The AI response payload used to derive filter predicates.</param>
+            <remarks>
+            Each parsed predicate is mapped to its target column by <see cref="!:GridColumn.MappingName"/> and
+            appended to <see cref="P:Syncfusion.UI.Xaml.Grid.GridColumn.FilterPredicates"/>. Any errors during application are surfaced
+            via a message box.
+            </remarks>
+        </member>
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGridHelper.PerformExcelExporting(Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGrid,System.String)">
+            <summary>
+            Exports the current data displayed in the <see cref="T:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGrid"/> to an Excel file
+            when the AI response contains the "exporttoexcel" action command.
+            </summary>
+            <param name="smartDataGrid">The target <see cref="T:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGrid"/> instance.</param>
+            <param name="jsonResponse">The AI response payload used to derive filter predicates.</param>
+            <remarks>
+            This method validates the grid instance, its view, and the response content before performing the export. 
+            The exported workbook is generated in Excel 2016 format and saved using the <c>SaveExcelFile</c> method.
+            </remarks>
+        </member>
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGridHelper.PerformPDFExporting(Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGrid,System.String)">
+            <summary>
+            Exports the data in the <see cref="T:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGrid"/> to a PDF file
+            when the AI response contains the "exporttopdf" action command.
+            </summary>
+            <param name="smartDataGrid">The target <see cref="T:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGrid"/> instance.</param>
+            <param name="jsonResponse">The AI response payload used to derive filter predicates.</param>
+            <remarks>
+            This method validates the grid instance and response content before performing the export. 
+            The generated PDF document is saved using the <c>SavePDFFile</c> method and disposed after the save operation completes.
+            </remarks>
+        </member>
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGridHelper.SaveExcelFile(Syncfusion.XlsIO.IWorkbook)">
+            <summary>
+            Saves the specified Excel workbook to a user-selected file location and optionally
+            opens the saved workbook using the default spreadsheet application.
+            </summary>
+            <param name="workbook">The <see cref="T:Syncfusion.XlsIO.IWorkbook"/> instance to be saved.</param>
+        </member>
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGridHelper.SavePDFFile(Syncfusion.Pdf.PdfDocument)">
+            <summary>
+            Saves the specified PDF document to a user-selected file location and optionally
+            opens the saved PDF file using the default PDF viewer.
+            </summary>
+            <param name="document">The <see cref="T:Syncfusion.Pdf.PdfDocument"/> instance to be saved.</param>
+        </member>
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGridHelper.ClearRowStyle(Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGrid)">
+            <summary>
+            Clears any row background style applied to <see cref="T:Syncfusion.UI.Xaml.Grid.VirtualizingCellsControl"/> within the grid.
+            </summary>
+            <param name="smartDataGrid">The target <see cref="T:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGrid"/> instance.</param>
+        </member>
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGridHelper.ClearAllCellStyles(Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGrid)">
+            <summary>
+            Clears all column-level cell styles that may have been applied for cell highlighting.
+            </summary>
+            <param name="smartDataGrid">The target <see cref="T:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGrid"/> instance.</param>
+        </member>
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGridHelper.ResetOperations(Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGrid)">
+            <summary>
+            Clears sort, group, and filter operations, and removes any row or cell highlight styles.
+            </summary>
+            <param name="smartDataGrid">The target <see cref="T:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGrid"/> instance.</param>
+        </member>
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGridHelper.ClearOperation(Syncfusion.UI.Xaml.SmartComponents.AIActionModels,Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGrid)">
+            <summary>
+            Clears specific operations on the grid based on the requested operation in
+            <see cref="T:Syncfusion.UI.Xaml.SmartComponents.AIActionModels"/> (for example, sort, group, filter, highlight cell/row, or all).
+            </summary>
+            <param name="aIAction">The action model that specifies which operation to clear.</param>
+            <param name="smartDataGrid">The target <see cref="T:Syncfusion.UI.Xaml.SmartComponents.SfSmartDataGrid"/> instance.</param>
+            <remarks>
+            Supported operation values (case-insensitive): <c>SORT</c>, <c>GROUP</c>, <c>FILTER</c>,
+            <c>HIGHLIGHTCELL</c>, <c>HIGHLIGHTROW</c>, <c>ALL</c>, and <c>HIGHLIGHT</c>/<c>HIGHLIGHTS</c>/<c>HIGHLIGHTING</c>.
+            </remarks>
+        </member>
+        <member name="T:Syncfusion.UI.Xaml.SmartComponents.SmartTextEditorInference">
+            <summary>
+            Represent the smart text area inference class.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.SmartTextEditorInference.GetInsertionSuggestionAsync(Syncfusion.UI.Xaml.SmartComponents.IChatInferenceService,System.String,System.Collections.Generic.List{System.String},System.String)">
+            <summary>
+            Method to return the proper suggestion text from response.
+            </summary>
+            <param name="inference">The inference.</param>
+            <param name="userRole">The user role.</param>
+            <param name="userPhrases">The user phrases.</param>
+            <param name="textBefore">The text.</param>
+            <returns>Return response.</returns>
+        </member>
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.SmartTextEditorInference.BuildPrompt(System.String,System.Collections.Generic.List{System.String},System.String)">
+            <summary>
+            Method to build the prompt.
+            </summary>
+            <param name="userRole">The user role.</param>
+            <param name="userPhrases">The user phrases.</param>
+            <param name="textBefore">The text.</param>
+            <returns>Return prompt.</returns>
+        </member>
+        <member name="T:Syncfusion.UI.Xaml.SmartComponents.SuggestionDisplayMode">
+            <summary>
+            Defines the display mode options for suggestions in the smart text editor.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.UI.Xaml.SmartComponents.SuggestionDisplayMode.Inline">
+            <summary>
+            Display the suggestion inline.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.UI.Xaml.SmartComponents.SuggestionDisplayMode.Popup">
+            <summary>
+            Display the suggestion popup.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.UI.Xaml.SmartComponents.SmartTextEditorHelper">
+            <summary>
+            Provides helper methods used by the SfSmartTextEditor for building suggestion text.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.UI.Xaml.SmartComponents.SmartTextEditorHelper.SentenceDelimiters">
+            <summary>
+            Characters treated as sentence or phrase boundaries when deriving completion seeds.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.SmartTextEditorHelper.ExtractCompletionSeed(System.String)">
+            <summary>
+            Extracts the completion seed (text after the most recent sentence/phrase delimiter) from the current text.
+            </summary>
+            <param name="currentText">The full text currently entered by the user.</param>
+            <returns>
+            The seed substring that appears after the last delimiter; returns an empty string if no seed exists
+            </returns>
+        </member>
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.SmartTextEditorHelper.BuildUserPhraseSuggestion(System.String,System.String,System.Collections.Generic.IList{System.String})">
+            <summary>
+            Builds a suggestion string from the provided user phrases based on the current input text.
+            </summary>
+            <param name="currentText">The current text entered by the user.</param>
+            <param name="completionSeed">The trailing token (after the last delimiter) used to match phrases.</param>
+            <param name="userPhrases">A list of user-defined phrases used to generate suggestions.</param>
+            <returns>
+            A suggestion string derived from the first phrase that starts with the current text (case-insensitive),
+            or <c>null</c> if no suitable phrase is found or inputs are invalid.
+            </returns>
+        </member>
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.SmartTextEditorHelper.IsCaretAtEnd(System.String,System.Int32)">
+            <summary>
+            Returns true if the caret is positioned at the end of the current text.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.SmartTextEditorHelper.GetSuffixIfStartsWith(System.String,System.String)">
+            <summary>
+            If candidate starts with currentText (case-insensitive), returns the suffix to suggest; otherwise null.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.UI.Xaml.SmartComponents.SfSmartTextEditor">
+             <summary>
+             Represents a text editor that provides inline or popup auto-suggestions while typing.
+             Suggestions can be sourced from predefined user phrases or from an AI inference service,
+             and can be accepted by pressing Tab or Right arrow.    
+             <example>
+             The following example shows how to use SfSmartTextEditor with a placeholder, inline suggestions,
+             user-provided phrases for offline suggestions, and a command that triggers on every text change.
+             # [XAML](#tab/tabid-1)
+             <code lang="XAML">
+             <![CDATA[
+             <sync:SfSmartTextEditor x:Name="smartTextArea"
+                                     Placeholder="Please enter"
+                                     SuggestionDisplayMode="Inline"
+                                     UserRole="Support engineer responding to customer tickets"
+                                     UserPhrases="{Binding SuggestionPhrases}"
+                                     TextChangedCommand="{Binding OnEditorTextChanged}"/>
+             ]]></code>
+             <code lang="C#">
+             <![CDATA[
+             public class MainViewModel
+             {
+                 // Predefined phrases used for offline suggestions
+                 public List<string> SuggestionPhrases { get; } = new List<string>
+                 {
+                     "Hello! How can I help you?",
+                     "Thanks for reaching out.",
+                     "Could you share more details?",
+                     "We’re checking this for you.",
+                     "Please try restarting the app."
+                 };
+            
+                 // Invoked on every text change
+                 public ICommand OnEditorTextChanged { get; }
+            
+                 public MainViewModel()
+                 {
+                     OnEditorTextChanged = new RelayCommand(() =>
+                     {
+                         // Handle text change, analytics, logging, etc.
+                     });
+                 }
+             }
+             ]]></code>
+             <code><![CDATA[
+             // Configure an AI chat client at the application level to enable AI suggestions.
+             // If not configured, the control falls back to the UserPhrases list for offline suggestions.
+            
+             string azureApiKey = "<MENTION-YOUR-KEY>";
+             Uri azureEndPoint = new Uri("<MENTION-YOUR-URL>");
+             string deploymentName = "gpt-4o";
+            
+             // Create Azure OpenAI chat client (example)
+             AzureOpenAIClient azureClient = new AzureOpenAIClient(azureEndPoint, new ApiKeyCredential(azureApiKey));
+             IChatClient azureChatClient = azureClient.GetChatClient(deploymentName).AsIChatClient();
+            
+             // Register the client with Syncfusion AI services used by the editor
+             SyncfusionAIExtension.Services.AddSingleton<IChatClient>(azureChatClient);
+             SyncfusionAIExtension.ConfigureSyncfusionAIServices();
+             ]]></code>
+            
+             ***
+             </example>
+             <remarks>
+             Features
+             - Inline or popup suggestions: Controlled by <see cref="P:Syncfusion.UI.Xaml.SmartComponents.SfSmartTextEditor.SuggestionDisplayMode"/>.
+             - Offline suggestions: Uses <see cref="P:Syncfusion.UI.Xaml.SmartComponents.SfSmartTextEditor.UserPhrases"/> to suggest completions that start with the current input.
+             - AI-powered suggestions: If an AI chat client is configured at the app level, the editor requests suggestions asynchronously.
+             - Accepting suggestions: Press Tab or Right arrow to append the current suggestion to the editor text.
+             - Placeholder: Shown when the editor is empty and not focused; controlled by <see cref="P:Syncfusion.UI.Xaml.SmartComponents.SfSmartTextEditor.Placeholder"/>.
+             - Debounced fetching: The editor waits briefly after typing before fetching suggestions to avoid excessive calls.
+             - Command on text change: <see cref="P:Syncfusion.UI.Xaml.SmartComponents.SfSmartTextEditor.TextChangedCommand"/> executes each time text changes, allowing MVVM-friendly handling.
+            
+             Behavior summary
+             - If the caret is at the end of the text, the editor tries to show a suggestion.
+             - If AI is configured and returns a suggestion, it is displayed; otherwise, the editor falls back to the best match from <see cref="P:Syncfusion.UI.Xaml.SmartComponents.SfSmartTextEditor.UserPhrases"/>.
+             - In Inline mode, the suggestion appears as ghost text following the current caret; in Popup mode, it appears near the caret.
+             - Suggestions clear when the editor loses focus or text changes.
+             </remarks>
+             </summary>
+        </member>
+        <member name="F:Syncfusion.UI.Xaml.SmartComponents.SfSmartTextEditor.busyIndicator">
+            <summary>
+            Represents the visual busy indicator displayed during AI operations.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.UI.Xaml.SmartComponents.SfSmartTextEditor.suggestionPopup">
+            <summary>
+            Provides the UI component responsible for displaying suggestions to the user.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.UI.Xaml.SmartComponents.SfSmartTextEditor.busyIndicatorPanel">
+            <summary>
+            Represents the panel containing the busy indicator UI.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.UI.Xaml.SmartComponents.SfSmartTextEditor.telemetryInfo">
+            <summary>
+            Provides telemetry tracking and diagnostics for the TextBoxExt control.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.SfSmartTextEditor.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.UI.Xaml.SmartComponents.SfSmartTextEditor"/> class.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.UI.Xaml.SmartComponents.SfSmartTextEditor.Placeholder">
+            <summary>
+            Gets or sets the placeholder text displayed when the editor is empty and not focused.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.UI.Xaml.SmartComponents.SfSmartTextEditor.SuggestionText">
+            <summary>
+            Gets the current suggestion text provided by the AI service.
+            This may be shown inline or in a popup depending on <see cref="P:Syncfusion.UI.Xaml.SmartComponents.SfSmartTextEditor.SuggestionDisplayMode"/>.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.UI.Xaml.SmartComponents.SfSmartTextEditor.SuggestionDisplayMode">
+            <summary>
+            Gets or sets the display mode for suggestions (inline or popup).
+            </summary>
+        </member>
+        <member name="P:Syncfusion.UI.Xaml.SmartComponents.SfSmartTextEditor.PlaceholderStyle">
+            <summary>
+            Gets or sets a <see cref="T:System.Windows.Style"/> applied to the placeholder element
+            in the control template.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.UI.Xaml.SmartComponents.SfSmartTextEditor.SuggestionInlineStyle">
+            <summary>
+            Gets or sets the style applied to the inline suggestion text displayed
+            inside the <see cref="T:Syncfusion.UI.Xaml.SmartComponents.SfSmartTextEditor"/> control.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.UI.Xaml.SmartComponents.SfSmartTextEditor.SuggestionPopupStyle">
+            <summary>
+            Gets or sets a <see cref="T:System.Windows.Style"/> applied to the suggestion popup in the control template.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.UI.Xaml.SmartComponents.SfSmartTextEditor.UserRole">
+            <summary>
+            Gets or sets the role of the user interacting with the control.
+            This value is sent to the AI service to contextualize suggestions.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.UI.Xaml.SmartComponents.SfSmartTextEditor.UserPhrases">
+            <summary>
+            Gets or sets a list of user-specific phrases to guide suggestion generation.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.UI.Xaml.SmartComponents.SfSmartTextEditor.TextChangedCommand">
+            <summary>
+            Gets or sets the command that is executed whenever the editor's text changes.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.UI.Xaml.SmartComponents.SfSmartTextEditor.PlaceholderProperty">
+            <summary>
+            Identifies the <see cref="P:Syncfusion.UI.Xaml.SmartComponents.SfSmartTextEditor.Placeholder"/> dependency property.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.UI.Xaml.SmartComponents.SfSmartTextEditor.SuggestionTextProperty">
+            <summary>
+            Identifies the <see cref="P:Syncfusion.UI.Xaml.SmartComponents.SfSmartTextEditor.SuggestionText"/> dependency property.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.UI.Xaml.SmartComponents.SfSmartTextEditor.SuggestionDisplayModeProperty">
+            <summary>
+            Identifies the <see cref="P:Syncfusion.UI.Xaml.SmartComponents.SfSmartTextEditor.SuggestionDisplayMode"/> dependency property.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.UI.Xaml.SmartComponents.SfSmartTextEditor.SuggestionInlineStyleProperty">
+            <summary>
+            Identifies the <see cref="P:Syncfusion.UI.Xaml.SmartComponents.SfSmartTextEditor.SuggestionInlineStyle"/> dependency property.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.UI.Xaml.SmartComponents.SfSmartTextEditor.SuggestionPopupStyleProperty">
+            <summary>
+            Identifies the <see cref="P:Syncfusion.UI.Xaml.SmartComponents.SfSmartTextEditor.SuggestionPopupStyle"/> dependency property.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.UI.Xaml.SmartComponents.SfSmartTextEditor.PlaceholderStyleProperty">
+            <summary>
+            Identifies the <see cref="P:Syncfusion.UI.Xaml.SmartComponents.SfSmartTextEditor.PlaceholderStyle"/> dependency property.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.UI.Xaml.SmartComponents.SfSmartTextEditor.UserRoleProperty">
+            <summary>
+            Identifies the <see cref="P:Syncfusion.UI.Xaml.SmartComponents.SfSmartTextEditor.UserRole"/> dependency property.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.UI.Xaml.SmartComponents.SfSmartTextEditor.UserPhrasesProperty">
+            <summary>
+            Identifies the <see cref="P:Syncfusion.UI.Xaml.SmartComponents.SfSmartTextEditor.UserPhrases"/> dependency property.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.UI.Xaml.SmartComponents.SfSmartTextEditor.TextChangedCommandProperty">
+            <summary>
+            Identifies the <see cref="P:Syncfusion.UI.Xaml.SmartComponents.SfSmartTextEditor.TextChangedCommand"/> dependency property.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.SfSmartTextEditor.OnApplyTemplate">
+            <summary>
+            Applies the control template and wires up template parts and event handlers.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.SfSmartTextEditor.UpdateIndicatorSizes">
+            <summary>
+            Updates the sizes of the busy indicator components based on current font size.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.SfSmartTextEditor.CanOfferSuggestion">
+            <summary>
+            Determines whether a suggestion can be offered at the current caret position.
+            Suggestions are only shown at the end of the text.
+            </summary>
+            <returns>True if a suggestion can be offered; otherwise, false.</returns>
+        </member>
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.SfSmartTextEditor.FetchSuggestion">
+            <summary>
+            Fetches an AI suggestion if allowed and updates the inline suggestion display.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.SfSmartTextEditor.ShowSuggestionLoadingIndicator">
+            <summary>
+            Updates the visibility of inline and popup suggestion loading indicators while an AI suggestion is being fetched.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.SfSmartTextEditor.TriggerSuggestionsAsync(System.DateTime)">
+            <summary>
+            Triggers suggestion retrieval after a debounce interval.
+            If text changes during the wait, the request is canceled.
+            </summary>
+            <param name="changeTime">The timestamp of the text change that initiated this request.</param>
+        </member>
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.SfSmartTextEditor.GetResponseFromAIService">
+            <summary>
+            Requests an AI suggestion from the configured inference service.
+            Discards the result if the text changed during the request lifecycle.
+            </summary>
+            <returns>The suggestion string or an empty string if none is available.</returns>
+        </member>
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.SfSmartTextEditor.UpdatePlaceholderVisibility">
+            <summary>
+            Validates visibility of the placeholder based on current text and focus state.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.SfSmartTextEditor.UpdateSuggestionVisibility">
+            <summary>
+            Updates the visibility of inline and popup suggestion presentations.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.SfSmartTextEditor.UpdateInlineSuggestionText">
+            <summary>
+            Updates the inline suggestion text displayed within the associated TextBlock.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.SfSmartTextEditor.UpdatePopupPosition">
+            <summary>
+            Updates the popup's position so it appears near the caret while keeping it within the parent window.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.SfSmartTextEditor.RefreshPopupPosition">
+            <summary>
+            Applies a tiny offset to the popup to force layout/position refresh in the UI.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.SfSmartTextEditor.GetContentHost(System.Windows.Controls.TextBox)">
+            <summary>
+            Returns the internal content host element of the given TextBox template (PART_ContentHost) if present.
+            </summary>
+            <param name="tb">TextBox whose template content host to locate.</param>
+            <returns>The content host FrameworkElement or null when not found.</returns>
+        </member>
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.SfSmartTextEditor.MeasurePopup">
+            <summary>
+            Measures the popup child and returns its desired size (width and height).
+            </summary>
+            <returns>The measured Size of the popup content, or Size(0,0) if no measurable child exists.</returns>
+        </member>
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.SfSmartTextEditor.GetWindowClientRectOnScreen">
+            <summary>
+            Returns the parent window's client rectangle in screen coordinates.
+            </summary>
+            <returns>The window client Rect in screen coordinates.</returns>
+        </member>
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.SfSmartTextEditor.HookEvents">
+            <summary>
+            Method to hook events.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.SfSmartTextEditor.ExecuteTextChangedCommand">
+            <summary>
+            Executes the <see cref="P:Syncfusion.UI.Xaml.SmartComponents.SfSmartTextEditor.TextChangedCommand"/> if it is set and can be executed.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.SfSmartTextEditor.OnControlLoaded(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Handles the control loaded event to attach window state change handlers.
+            </summary>
+            <param name="sender">The event source.</param>
+            <param name="e">The routed event args.</param>
+        </member>
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.SfSmartTextEditor.SizeOrLocationChanged(System.Object,System.EventArgs)">
+            <summary>
+            Handles size or location change events from the control or its parent window.
+            Triggers a popup position update so suggestion popup stays aligned to the caret.
+            </summary>
+            <param name="sender">Event source (control or window).</param>
+            <param name="e">Event arguments.</param>
+        </member>
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.SfSmartTextEditor.OnWindowStateChanged(System.Object,System.EventArgs)">
+            <summary>
+            Handles window state changes to close the popup when window is minimized.
+            </summary>
+            <param name="sender">The event source.</param>
+            <param name="e">The event args.</param>
+        </member>
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.SfSmartTextEditor.SfSmartTextEditor_TextChanged(System.Object,System.Windows.Controls.TextChangedEventArgs)">
+            <summary>
+            Handles text changed events to manage placeholder visibility,
+            resets any existing suggestion, and triggers retrieval of a new suggestion.
+            </summary>
+            <param name="sender">The event source.</param>
+            <param name="e">Text changed event args.</param>
+        </member>
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.SfSmartTextEditor.SfSmartTextEditor_PreviewKeyDown(System.Object,System.Windows.Input.KeyEventArgs)">
+            <summary>
+            Handles key interactions to accept suggestions via Tab or Right arrow keys.
+            </summary>
+            <param name="sender">The event source.</param>
+            <param name="e">The key event args.</param>
+        </member>
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.SfSmartTextEditor.SfSmartTextEditor_GotFocus(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Handles focus events to validate placeholder visibility when focus changes.
+            </summary>
+            <param name="sender">The event source.</param>
+            <param name="e">The routed event args.</param>
+        </member>
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.SfSmartTextEditor.SfSmartTextEditor_LostFocus(System.Object,System.Windows.RoutedEventArgs)">
+            <summary>
+            Handles the LostFocus event to update UI state when the editor loses focus.
+            Updates placeholder visibility and hides suggestions as needed.
+            </summary>
+            <param name="sender">The event source.</param>
+            <param name="e">The routed event args.</param>
+        </member>
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.SfSmartTextEditor.OnPopupAcceptClicked(System.Object,System.Windows.Input.MouseButtonEventArgs)">
+            <summary>
+            Handles click inside the suggestion popup to accept the suggestion and append it to the editor text.
+            </summary>
+            <param name="sender">The event source.</param>
+            <param name="e">The mouse button event arguments.</param>
+        </member>
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.SfSmartTextEditor.OnSuggestionTextChanged(System.Windows.DependencyObject,System.Windows.DependencyPropertyChangedEventArgs)">
+            <summary>
+            Handles changes to the <see cref="P:Syncfusion.UI.Xaml.SmartComponents.SfSmartTextEditor.SuggestionText"/> dependency property to refresh suggestion visibility.
+            </summary>
+            <param name="d">The dependency object instance.</param>
+            <param name="e">Change event args.</param>
+        </member>
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.SfSmartTextEditor.OnModeChanged(System.Windows.DependencyObject,System.Windows.DependencyPropertyChangedEventArgs)">
+            <summary>
+            Handles changes to the <see cref="P:Syncfusion.UI.Xaml.SmartComponents.SfSmartTextEditor.SuggestionDisplayMode"/> property to refresh suggestion visibility.
+            </summary>
+            <param name="d">The dependency object instance.</param>
+            <param name="e">Change event args.</param>
+        </member>
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.SfSmartTextEditor.Dispose">
+            <summary>
+            Releases all resources used by the control.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.SfSmartTextEditor.Dispose(System.Boolean)">
+            <summary>
+            Releases unmanaged resources and optionally managed resources.
+            </summary>
+            <param name="isDisposing">
+            True to release both managed and unmanaged resources; otherwise false.
+            </param>
+        </member>
+        <member name="T:Syncfusion.UI.Xaml.SmartComponents.SuggestionPopup">
+            <summary>
+            Represents the content displayed inside the suggestion popup.
+            This control is used to show the suggestion text with a custom template.
+            </summary>
+        </member>
+        <member name="M:Syncfusion.UI.Xaml.SmartComponents.SuggestionPopup.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Syncfusion.UI.Xaml.SmartComponents.SuggestionPopup"/> class
+            and sets the default style key.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.UI.Xaml.SmartComponents.SuggestionPopup.SuggestionText">
+            <summary>
+            Gets or sets the suggestion text displayed inside the popup.
+            </summary>
+        </member>
+        <member name="F:Syncfusion.UI.Xaml.SmartComponents.SuggestionPopup.SuggestionTextProperty">
+            <summary>
+            Identifies the <see cref="P:Syncfusion.UI.Xaml.SmartComponents.SuggestionPopup.SuggestionText"/> dependency property.
+            </summary>
+        </member>
+        <member name="T:Syncfusion.SfSmartComponents.Wpf.Properties.Resources">
+            <summary>
+              A strongly-typed resource class, for looking up localized strings, etc.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.SfSmartComponents.Wpf.Properties.Resources.ResourceManager">
+            <summary>
+              Returns the cached ResourceManager instance used by this class.
+            </summary>
+        </member>
+        <member name="P:Syncfusion.SfSmartComponents.Wpf.Properties.Resources.Culture">
+            <summary>
+              Overrides the current thread's CurrentUICulture property for all
+              resource lookups using this strongly typed resource class.
+            </summary>
+        </member>
+    </members>
+</doc>

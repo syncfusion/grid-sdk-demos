@@ -1,0 +1,1378 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v11.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v11.0": {
+      "syncfusion.samplebrowser.wpf.gridsdk/1.0.0": {
+        "dependencies": {
+          "Azure.AI.OpenAI": "2.1.0",
+          "MdXaml": "1.27.0",
+          "Microsoft.Extensions.AI.Abstractions": "10.3.0",
+          "Microsoft.Extensions.AI.OpenAI": "10.3.0",
+          "Microsoft.Extensions.DependencyInjection": "10.0.3",
+          "Microsoft.Xaml.Behaviors.Wpf": "1.1.19",
+          "Newtonsoft.Json": "13.0.3",
+          "System.Linq.Dynamic.Core": "1.6.0.1",
+          "syncfusion.datagriddemos.wpf": "1.0.0",
+          "syncfusion.demoscommon.wpf": "1.0.0",
+          "syncfusion.dropdowndemos.wpf": "1.0.0",
+          "syncfusion.expenseanalysis.wpf": "1.0.0",
+          "syncfusion.gridcontroldemos.wpf": "1.0.0",
+          "syncfusion.patientmonitor.wpf": "1.0.0",
+          "syncfusion.pivotgriddemos.wpf": "1.0.0",
+          "syncfusion.smartdatagriddemos.wpf": "1.0.0",
+          "syncfusion.stockanalysisdemo.wpf": "1.0.0",
+          "syncfusion.treegriddemos.wpf": "1.0.0",
+          "syncfusion.weatheranalysis.wpf": "1.0.0",
+          "Syncfusion.Compression.Base": "35.2.12.0",
+          "Syncfusion.Data.Wpf": "35.2.12.0",
+          "syncfusion.datagriddemos.wpf.Reference": "1.0.0.0",
+          "syncfusion.demoscommon.wpf.Reference": "0.0.0.0",
+          "Syncfusion.DocIO.Base": "35.2.12.0",
+          "syncfusion.dropdowndemos.wpf.Reference": "1.0.0.0",
+          "syncfusion.expenseanalysis.wpf.Reference": "1.0.0.0",
+          "Syncfusion.Grid.WPF": "35.2.12.0",
+          "Syncfusion.GridCommon.WPF": "35.2.12.0",
+          "syncfusion.gridcontroldemos.wpf.Reference": "1.0.0.0",
+          "Syncfusion.GridConverter.WPF": "35.2.12.0",
+          "Syncfusion.Licensing": "35.2.12.0",
+          "Syncfusion.Linq.Base": "35.2.12.0",
+          "Syncfusion.Markdown": "35.2.12.0",
+          "Syncfusion.OfficeChart.Base": "35.2.12.0",
+          "syncfusion.patientmonitor.wpf.Reference": "1.0.0.0",
+          "Syncfusion.Pdf.Base": "35.2.12.0",
+          "Syncfusion.PdfViewer.WPF": "35.2.12.0",
+          "Syncfusion.PivotAnalysis.Base": "35.2.12.0",
+          "Syncfusion.PivotAnalysis.Wpf": "35.2.12.0",
+          "Syncfusion.PivotGridConverter.Wpf": "35.2.12.0",
+          "syncfusion.pivotgriddemos.wpf.Reference": "1.0.0.0",
+          "Syncfusion.SfBusyIndicator.WPF": "35.2.12.0",
+          "Syncfusion.SfChart.WPF": "35.2.12.0",
+          "Syncfusion.SfChat.Wpf": "35.2.12.0",
+          "Syncfusion.SfGrid.Wpf": "35.2.12.0",
+          "Syncfusion.SfGridCommon.WPF": "35.2.12.0",
+          "Syncfusion.SfGridConverter.WPF": "35.2.12.0",
+          "Syncfusion.SfInput.WPF": "35.2.12.0",
+          "Syncfusion.SfNavigationDrawer.WPF": "35.2.12.0",
+          "Syncfusion.SfProgressBar.WPF": "35.2.12.0",
+          "Syncfusion.SfSkinManager.WPF": "35.2.12.0",
+          "Syncfusion.SfSmartComponents.WPF": "35.2.12.0",
+          "Syncfusion.Shared.WPF.Classic": "35.2.12.0",
+          "Syncfusion.Shared.WPF": "35.2.12.0",
+          "syncfusion.smartdatagriddemos.wpf.Reference": "1.0.0.0",
+          "syncfusion.stockanalysisdemo.wpf.Reference": "1.0.0.0",
+          "Syncfusion.Telemetry": "35.2.12.0",
+          "Syncfusion.Themes.FluentDark.WPF": "35.2.12.0",
+          "Syncfusion.Themes.FluentLight.WPF": "35.2.12.0",
+          "Syncfusion.Themes.Material3Dark.WPF": "35.2.12.0",
+          "Syncfusion.Themes.Material3Light.WPF": "35.2.12.0",
+          "Syncfusion.Themes.MaterialDark.WPF": "35.2.12.0",
+          "Syncfusion.Themes.MaterialDarkBlue.WPF": "35.2.12.0",
+          "Syncfusion.Themes.MaterialLight.WPF": "35.2.12.0",
+          "Syncfusion.Themes.MaterialLightBlue.WPF": "35.2.12.0",
+          "Syncfusion.Themes.Office2019Black.WPF": "35.2.12.0",
+          "Syncfusion.Themes.Office2019Colorful.WPF": "35.2.12.0",
+          "Syncfusion.Themes.Office2019DarkGray.WPF": "35.2.12.0",
+          "Syncfusion.Themes.Office2019HighContrast.WPF": "35.2.12.0",
+          "Syncfusion.Themes.Office2019HighContrastWhite.WPF": "35.2.12.0",
+          "Syncfusion.Themes.Office2019White.WPF": "35.2.12.0",
+          "Syncfusion.Themes.SystemTheme.WPF": "35.2.12.0",
+          "Syncfusion.Themes.Windows11Dark.WPF": "35.2.12.0",
+          "Syncfusion.Themes.Windows11Light.WPF": "35.2.12.0",
+          "Syncfusion.Tools.WPF.Classic": "35.2.12.0",
+          "Syncfusion.Tools.WPF": "35.2.12.0",
+          "syncfusion.treegriddemos.wpf.Reference": "1.0.0.0",
+          "syncfusion.weatheranalysis.wpf.Reference": "1.0.0.0",
+          "Syncfusion.XlsIO.Base": "35.2.12.0"
+        },
+        "runtime": {
+          "syncfusion.samplebrowser.wpf.gridsdk.dll": {}
+        }
+      },
+      "AvalonEdit/6.3.0.90": {
+        "runtime": {
+          "lib/net7.0-windows7.0/ICSharpCode.AvalonEdit.dll": {
+            "assemblyVersion": "6.3.0.90",
+            "fileVersion": "6.3.0.90",
+            "localPath": "ICSharpCode.AvalonEdit.dll"
+          }
+        }
+      },
+      "Azure.AI.OpenAI/2.1.0": {
+        "dependencies": {
+          "Azure.Core": "1.44.1",
+          "OpenAI": "2.8.0"
+        },
+        "runtime": {
+          "lib/netstandard2.0/Azure.AI.OpenAI.dll": {
+            "assemblyVersion": "2.1.0.0",
+            "fileVersion": "2.100.24.60605",
+            "localPath": "Azure.AI.OpenAI.dll"
+          }
+        }
+      },
+      "Azure.Core/1.44.1": {
+        "dependencies": {
+          "Microsoft.Bcl.AsyncInterfaces": "6.0.0",
+          "System.ClientModel": "1.8.1",
+          "System.Memory.Data": "8.0.1"
+        },
+        "runtime": {
+          "lib/net6.0/Azure.Core.dll": {
+            "assemblyVersion": "1.44.1.0",
+            "fileVersion": "1.4400.124.50905",
+            "localPath": "Azure.Core.dll"
+          }
+        }
+      },
+      "MdXaml/1.27.0": {
+        "dependencies": {
+          "AvalonEdit": "6.3.0.90",
+          "MdXaml.Plugins": "1.27.0"
+        },
+        "runtime": {
+          "lib/net6.0-windows7.0/MdXaml.dll": {
+            "assemblyVersion": "1.27.0.0",
+            "fileVersion": "1.27.0.0",
+            "localPath": "MdXaml.dll"
+          }
+        }
+      },
+      "MdXaml.Plugins/1.27.0": {
+        "runtime": {
+          "lib/net6.0-windows7.0/MdXaml.Plugins.dll": {
+            "assemblyVersion": "1.27.0.0",
+            "fileVersion": "1.27.0.0",
+            "localPath": "MdXaml.Plugins.dll"
+          }
+        }
+      },
+      "Microsoft.Bcl.AsyncInterfaces/6.0.0": {
+        "runtime": {
+          "lib/netstandard2.1/Microsoft.Bcl.AsyncInterfaces.dll": {
+            "assemblyVersion": "6.0.0.0",
+            "fileVersion": "6.0.21.52210",
+            "localPath": "Microsoft.Bcl.AsyncInterfaces.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.AI.Abstractions/10.3.0": {
+        "runtime": {
+          "lib/net10.0/Microsoft.Extensions.AI.Abstractions.dll": {
+            "assemblyVersion": "10.3.0.0",
+            "fileVersion": "10.300.26.10911",
+            "localPath": "Microsoft.Extensions.AI.Abstractions.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.AI.OpenAI/10.3.0": {
+        "dependencies": {
+          "Microsoft.Extensions.AI.Abstractions": "10.3.0",
+          "OpenAI": "2.8.0"
+        },
+        "runtime": {
+          "lib/net10.0/Microsoft.Extensions.AI.OpenAI.dll": {
+            "assemblyVersion": "10.3.0.0",
+            "fileVersion": "10.300.26.10911",
+            "localPath": "Microsoft.Extensions.AI.OpenAI.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.DependencyInjection/10.0.3": {
+        "runtime": {
+          "lib/net10.0/Microsoft.Extensions.DependencyInjection.dll": {
+            "assemblyVersion": "10.0.0.0",
+            "fileVersion": "10.0.326.7603",
+            "localPath": "Microsoft.Extensions.DependencyInjection.dll"
+          }
+        }
+      },
+      "Microsoft.Xaml.Behaviors.Wpf/1.1.19": {
+        "runtime": {
+          "lib/netcoreapp3.0/Microsoft.Xaml.Behaviors.dll": {
+            "assemblyVersion": "1.1.0.0",
+            "fileVersion": "1.1.19.35512",
+            "localPath": "Microsoft.Xaml.Behaviors.dll"
+          }
+        }
+      },
+      "Newtonsoft.Json/13.0.3": {
+        "runtime": {
+          "lib/net6.0/Newtonsoft.Json.dll": {
+            "assemblyVersion": "13.0.0.0",
+            "fileVersion": "13.0.3.27908",
+            "localPath": "Newtonsoft.Json.dll"
+          }
+        }
+      },
+      "OpenAI/2.8.0": {
+        "dependencies": {
+          "System.ClientModel": "1.8.1"
+        },
+        "runtime": {
+          "lib/net8.0/OpenAI.dll": {
+            "assemblyVersion": "2.8.0.0",
+            "fileVersion": "2.8.0.0",
+            "localPath": "OpenAI.dll"
+          }
+        }
+      },
+      "System.ClientModel/1.8.1": {
+        "dependencies": {
+          "System.Memory.Data": "8.0.1"
+        },
+        "runtime": {
+          "lib/net9.0/System.ClientModel.dll": {
+            "assemblyVersion": "1.8.1.0",
+            "fileVersion": "1.800.125.56003",
+            "localPath": "System.ClientModel.dll"
+          }
+        }
+      },
+      "System.Linq.Dynamic.Core/1.6.0.1": {
+        "runtime": {
+          "lib/net9.0/System.Linq.Dynamic.Core.dll": {
+            "assemblyVersion": "1.6.0.1",
+            "fileVersion": "1.6.0.1",
+            "localPath": "System.Linq.Dynamic.Core.dll"
+          }
+        }
+      },
+      "System.Memory.Data/8.0.1": {
+        "runtime": {
+          "lib/net8.0/System.Memory.Data.dll": {
+            "assemblyVersion": "8.0.0.1",
+            "fileVersion": "8.0.1024.46610",
+            "localPath": "System.Memory.Data.dll"
+          }
+        }
+      },
+      "syncfusion.datagriddemos.wpf/1.0.0": {
+        "dependencies": {
+          "Azure.AI.OpenAI": "2.1.0",
+          "Microsoft.Extensions.AI.OpenAI": "10.3.0",
+          "Microsoft.Xaml.Behaviors.Wpf": "1.1.19",
+          "Newtonsoft.Json": "13.0.3",
+          "System.Linq.Dynamic.Core": "1.6.0.1",
+          "syncfusion.demoscommon.wpf": "1.0.0"
+        },
+        "runtime": {
+          "syncfusion.datagriddemos.wpf.dll": {
+            "fileVersion": "0.0.0.0"
+          }
+        },
+        "resources": {
+          "de-DE/syncfusion.datagriddemos.wpf.resources.dll": {
+            "locale": "de-DE"
+          }
+        }
+      },
+      "syncfusion.demoscommon.wpf/1.0.0": {
+        "dependencies": {
+          "Azure.AI.OpenAI": "2.1.0",
+          "MdXaml": "1.27.0",
+          "Microsoft.Extensions.AI.OpenAI": "10.3.0",
+          "Microsoft.Xaml.Behaviors.Wpf": "1.1.19"
+        },
+        "runtime": {
+          "syncfusion.demoscommon.wpf.dll": {
+            "fileVersion": "0.0.0.0"
+          }
+        }
+      },
+      "syncfusion.dropdowndemos.wpf/1.0.0": {
+        "dependencies": {
+          "Microsoft.Xaml.Behaviors.Wpf": "1.1.19",
+          "syncfusion.demoscommon.wpf": "1.0.0"
+        },
+        "runtime": {
+          "syncfusion.dropdowndemos.wpf.dll": {
+            "fileVersion": "0.0.0.0"
+          }
+        }
+      },
+      "syncfusion.expenseanalysis.wpf/1.0.0": {
+        "dependencies": {
+          "Microsoft.Xaml.Behaviors.Wpf": "1.1.19"
+        },
+        "runtime": {
+          "syncfusion.expenseanalysis.wpf.dll": {
+            "fileVersion": "0.0.0.0"
+          }
+        }
+      },
+      "syncfusion.gridcontroldemos.wpf/1.0.0": {
+        "dependencies": {
+          "Microsoft.Xaml.Behaviors.Wpf": "1.1.19",
+          "syncfusion.demoscommon.wpf": "1.0.0"
+        },
+        "runtime": {
+          "syncfusion.gridcontroldemos.wpf.dll": {
+            "fileVersion": "0.0.0.0"
+          }
+        }
+      },
+      "syncfusion.patientmonitor.wpf/1.0.0": {
+        "dependencies": {
+          "Microsoft.Xaml.Behaviors.Wpf": "1.1.19"
+        },
+        "runtime": {
+          "syncfusion.patientmonitor.wpf.dll": {
+            "fileVersion": "0.0.0.0"
+          }
+        }
+      },
+      "syncfusion.pivotgriddemos.wpf/1.0.0": {
+        "dependencies": {
+          "Microsoft.Xaml.Behaviors.Wpf": "1.1.19",
+          "syncfusion.demoscommon.wpf": "1.0.0"
+        },
+        "runtime": {
+          "syncfusion.pivotgriddemos.wpf.dll": {
+            "fileVersion": "0.0.0.0"
+          }
+        }
+      },
+      "syncfusion.smartdatagriddemos.wpf/1.0.0": {
+        "dependencies": {
+          "Azure.AI.OpenAI": "2.1.0",
+          "Microsoft.Extensions.AI.Abstractions": "10.3.0",
+          "Microsoft.Extensions.AI.OpenAI": "10.3.0",
+          "Microsoft.Extensions.DependencyInjection": "10.0.3",
+          "syncfusion.demoscommon.wpf": "1.0.0"
+        },
+        "runtime": {
+          "syncfusion.smartdatagriddemos.wpf.dll": {
+            "fileVersion": "0.0.0.0"
+          }
+        }
+      },
+      "syncfusion.stockanalysisdemo.wpf/1.0.0": {
+        "dependencies": {
+          "Microsoft.Xaml.Behaviors.Wpf": "1.1.19"
+        },
+        "runtime": {
+          "syncfusion.stockanalysisdemo.wpf.dll": {
+            "fileVersion": "0.0.0.0"
+          }
+        }
+      },
+      "syncfusion.treegriddemos.wpf/1.0.0": {
+        "dependencies": {
+          "Microsoft.Xaml.Behaviors.Wpf": "1.1.19",
+          "syncfusion.demoscommon.wpf": "1.0.0"
+        },
+        "runtime": {
+          "syncfusion.treegriddemos.wpf.dll": {
+            "fileVersion": "0.0.0.0"
+          }
+        }
+      },
+      "syncfusion.weatheranalysis.wpf/1.0.0": {
+        "dependencies": {
+          "Microsoft.Xaml.Behaviors.Wpf": "1.1.19",
+          "Newtonsoft.Json": "13.0.3"
+        },
+        "runtime": {
+          "syncfusion.weatheranalysis.wpf.dll": {
+            "fileVersion": "0.0.0.0"
+          }
+        }
+      },
+      "Syncfusion.Compression.Base/35.2.12.0": {
+        "runtime": {
+          "Syncfusion.Compression.Base.dll": {
+            "assemblyVersion": "35.2.12.0",
+            "fileVersion": "35.2.12.0"
+          }
+        }
+      },
+      "Syncfusion.Data.Wpf/35.2.12.0": {
+        "runtime": {
+          "Syncfusion.Data.Wpf.dll": {
+            "assemblyVersion": "35.2.12.0",
+            "fileVersion": "35.2.12.0"
+          }
+        }
+      },
+      "syncfusion.datagriddemos.wpf.Reference/1.0.0.0": {
+        "runtime": {
+          "syncfusion.datagriddemos.wpf.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        },
+        "resources": {
+          "de-DE/syncfusion.datagriddemos.wpf.resources.dll": {
+            "locale": "de-DE"
+          }
+        }
+      },
+      "syncfusion.demoscommon.wpf.Reference/0.0.0.0": {
+        "runtime": {
+          "syncfusion.demoscommon.wpf.dll": {
+            "assemblyVersion": "0.0.0.0",
+            "fileVersion": "0.0.0.0"
+          }
+        }
+      },
+      "Syncfusion.DocIO.Base/35.2.12.0": {
+        "runtime": {
+          "Syncfusion.DocIO.Base.dll": {
+            "assemblyVersion": "35.2.12.0",
+            "fileVersion": "35.2.12.0"
+          }
+        }
+      },
+      "syncfusion.dropdowndemos.wpf.Reference/1.0.0.0": {
+        "runtime": {
+          "syncfusion.dropdowndemos.wpf.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "syncfusion.expenseanalysis.wpf.Reference/1.0.0.0": {
+        "runtime": {
+          "syncfusion.expenseanalysis.wpf.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Syncfusion.Grid.WPF/35.2.12.0": {
+        "runtime": {
+          "Syncfusion.Grid.WPF.dll": {
+            "assemblyVersion": "35.2.12.0",
+            "fileVersion": "35.2.12.0"
+          }
+        }
+      },
+      "Syncfusion.GridCommon.WPF/35.2.12.0": {
+        "runtime": {
+          "Syncfusion.GridCommon.WPF.dll": {
+            "assemblyVersion": "35.2.12.0",
+            "fileVersion": "35.2.12.0"
+          }
+        }
+      },
+      "syncfusion.gridcontroldemos.wpf.Reference/1.0.0.0": {
+        "runtime": {
+          "syncfusion.gridcontroldemos.wpf.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Syncfusion.GridConverter.WPF/35.2.12.0": {
+        "runtime": {
+          "Syncfusion.GridConverter.WPF.dll": {
+            "assemblyVersion": "35.2.12.0",
+            "fileVersion": "35.2.12.0"
+          }
+        }
+      },
+      "Syncfusion.Licensing/35.2.12.0": {
+        "runtime": {
+          "Syncfusion.Licensing.dll": {
+            "assemblyVersion": "35.2.12.0",
+            "fileVersion": "35.2.12.0"
+          }
+        }
+      },
+      "Syncfusion.Linq.Base/35.2.12.0": {
+        "runtime": {
+          "Syncfusion.Linq.Base.dll": {
+            "assemblyVersion": "35.2.12.0",
+            "fileVersion": "35.2.12.0"
+          }
+        }
+      },
+      "Syncfusion.Markdown/35.2.12.0": {
+        "runtime": {
+          "Syncfusion.Markdown.dll": {
+            "assemblyVersion": "35.2.12.0",
+            "fileVersion": "35.2.12.0"
+          }
+        }
+      },
+      "Syncfusion.OfficeChart.Base/35.2.12.0": {
+        "runtime": {
+          "Syncfusion.OfficeChart.Base.dll": {
+            "assemblyVersion": "35.2.12.0",
+            "fileVersion": "35.2.12.0"
+          }
+        }
+      },
+      "syncfusion.patientmonitor.wpf.Reference/1.0.0.0": {
+        "runtime": {
+          "syncfusion.patientmonitor.wpf.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Syncfusion.Pdf.Base/35.2.12.0": {
+        "runtime": {
+          "Syncfusion.Pdf.Base.dll": {
+            "assemblyVersion": "35.2.12.0",
+            "fileVersion": "35.2.12.0"
+          }
+        }
+      },
+      "Syncfusion.PdfViewer.WPF/35.2.12.0": {
+        "runtime": {
+          "Syncfusion.PdfViewer.WPF.dll": {
+            "assemblyVersion": "35.2.12.0",
+            "fileVersion": "35.2.12.0"
+          }
+        }
+      },
+      "Syncfusion.PivotAnalysis.Base/35.2.12.0": {
+        "runtime": {
+          "Syncfusion.PivotAnalysis.Base.dll": {
+            "assemblyVersion": "35.2.12.0",
+            "fileVersion": "35.2.12.0"
+          }
+        }
+      },
+      "Syncfusion.PivotAnalysis.Wpf/35.2.12.0": {
+        "runtime": {
+          "Syncfusion.PivotAnalysis.Wpf.dll": {
+            "assemblyVersion": "35.2.12.0",
+            "fileVersion": "35.2.12.0"
+          }
+        }
+      },
+      "Syncfusion.PivotGridConverter.Wpf/35.2.12.0": {
+        "runtime": {
+          "Syncfusion.PivotGridConverter.Wpf.dll": {
+            "assemblyVersion": "35.2.12.0",
+            "fileVersion": "35.2.12.0"
+          }
+        }
+      },
+      "syncfusion.pivotgriddemos.wpf.Reference/1.0.0.0": {
+        "runtime": {
+          "syncfusion.pivotgriddemos.wpf.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Syncfusion.SfBusyIndicator.WPF/35.2.12.0": {
+        "runtime": {
+          "Syncfusion.SfBusyIndicator.WPF.dll": {
+            "assemblyVersion": "35.2.12.0",
+            "fileVersion": "35.2.12.0"
+          }
+        }
+      },
+      "Syncfusion.SfChart.WPF/35.2.12.0": {
+        "runtime": {
+          "Syncfusion.SfChart.WPF.dll": {
+            "assemblyVersion": "35.2.12.0",
+            "fileVersion": "35.2.12.0"
+          }
+        }
+      },
+      "Syncfusion.SfChat.Wpf/35.2.12.0": {
+        "runtime": {
+          "Syncfusion.SfChat.Wpf.dll": {
+            "assemblyVersion": "35.2.12.0",
+            "fileVersion": "35.2.12.0"
+          }
+        }
+      },
+      "Syncfusion.SfGrid.Wpf/35.2.12.0": {
+        "runtime": {
+          "Syncfusion.SfGrid.Wpf.dll": {
+            "assemblyVersion": "35.2.12.0",
+            "fileVersion": "35.2.12.0"
+          }
+        }
+      },
+      "Syncfusion.SfGridCommon.WPF/35.2.12.0": {
+        "runtime": {
+          "Syncfusion.SfGridCommon.WPF.dll": {
+            "assemblyVersion": "35.2.12.0",
+            "fileVersion": "35.2.12.0"
+          }
+        }
+      },
+      "Syncfusion.SfGridConverter.WPF/35.2.12.0": {
+        "runtime": {
+          "Syncfusion.SfGridConverter.WPF.dll": {
+            "assemblyVersion": "35.2.12.0",
+            "fileVersion": "35.2.12.0"
+          }
+        }
+      },
+      "Syncfusion.SfInput.WPF/35.2.12.0": {
+        "runtime": {
+          "Syncfusion.SfInput.WPF.dll": {
+            "assemblyVersion": "35.2.12.0",
+            "fileVersion": "35.2.12.0"
+          }
+        }
+      },
+      "Syncfusion.SfNavigationDrawer.WPF/35.2.12.0": {
+        "runtime": {
+          "Syncfusion.SfNavigationDrawer.WPF.dll": {
+            "assemblyVersion": "35.2.12.0",
+            "fileVersion": "35.2.12.0"
+          }
+        }
+      },
+      "Syncfusion.SfProgressBar.WPF/35.2.12.0": {
+        "runtime": {
+          "Syncfusion.SfProgressBar.WPF.dll": {
+            "assemblyVersion": "35.2.12.0",
+            "fileVersion": "35.2.12.0"
+          }
+        }
+      },
+      "Syncfusion.SfSkinManager.WPF/35.2.12.0": {
+        "runtime": {
+          "Syncfusion.SfSkinManager.WPF.dll": {
+            "assemblyVersion": "35.2.12.0",
+            "fileVersion": "35.2.12.0"
+          }
+        }
+      },
+      "Syncfusion.SfSmartComponents.WPF/35.2.12.0": {
+        "runtime": {
+          "Syncfusion.SfSmartComponents.WPF.dll": {
+            "assemblyVersion": "35.2.12.0",
+            "fileVersion": "35.2.12.0"
+          }
+        }
+      },
+      "Syncfusion.Shared.WPF.Classic/35.2.12.0": {
+        "runtime": {
+          "Syncfusion.Shared.WPF.Classic.dll": {
+            "assemblyVersion": "35.2.12.0",
+            "fileVersion": "35.2.12.0"
+          }
+        }
+      },
+      "Syncfusion.Shared.WPF/35.2.12.0": {
+        "runtime": {
+          "Syncfusion.Shared.WPF.dll": {
+            "assemblyVersion": "35.2.12.0",
+            "fileVersion": "35.2.12.0"
+          }
+        }
+      },
+      "syncfusion.smartdatagriddemos.wpf.Reference/1.0.0.0": {
+        "runtime": {
+          "syncfusion.smartdatagriddemos.wpf.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "syncfusion.stockanalysisdemo.wpf.Reference/1.0.0.0": {
+        "runtime": {
+          "syncfusion.stockanalysisdemo.wpf.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Syncfusion.Telemetry/35.2.12.0": {
+        "runtime": {
+          "Syncfusion.Telemetry.dll": {
+            "assemblyVersion": "35.2.12.0",
+            "fileVersion": "35.2.12.0"
+          }
+        }
+      },
+      "Syncfusion.Themes.FluentDark.WPF/35.2.12.0": {
+        "runtime": {
+          "Syncfusion.Themes.FluentDark.WPF.dll": {
+            "assemblyVersion": "35.2.12.0",
+            "fileVersion": "35.2.12.0"
+          }
+        }
+      },
+      "Syncfusion.Themes.FluentLight.WPF/35.2.12.0": {
+        "runtime": {
+          "Syncfusion.Themes.FluentLight.WPF.dll": {
+            "assemblyVersion": "35.2.12.0",
+            "fileVersion": "35.2.12.0"
+          }
+        }
+      },
+      "Syncfusion.Themes.Material3Dark.WPF/35.2.12.0": {
+        "runtime": {
+          "Syncfusion.Themes.Material3Dark.WPF.dll": {
+            "assemblyVersion": "35.2.12.0",
+            "fileVersion": "35.2.12.0"
+          }
+        }
+      },
+      "Syncfusion.Themes.Material3Light.WPF/35.2.12.0": {
+        "runtime": {
+          "Syncfusion.Themes.Material3Light.WPF.dll": {
+            "assemblyVersion": "35.2.12.0",
+            "fileVersion": "35.2.12.0"
+          }
+        }
+      },
+      "Syncfusion.Themes.MaterialDark.WPF/35.2.12.0": {
+        "runtime": {
+          "Syncfusion.Themes.MaterialDark.WPF.dll": {
+            "assemblyVersion": "35.2.12.0",
+            "fileVersion": "35.2.12.0"
+          }
+        }
+      },
+      "Syncfusion.Themes.MaterialDarkBlue.WPF/35.2.12.0": {
+        "runtime": {
+          "Syncfusion.Themes.MaterialDarkBlue.WPF.dll": {
+            "assemblyVersion": "35.2.12.0",
+            "fileVersion": "35.2.12.0"
+          }
+        }
+      },
+      "Syncfusion.Themes.MaterialLight.WPF/35.2.12.0": {
+        "runtime": {
+          "Syncfusion.Themes.MaterialLight.WPF.dll": {
+            "assemblyVersion": "35.2.12.0",
+            "fileVersion": "35.2.12.0"
+          }
+        }
+      },
+      "Syncfusion.Themes.MaterialLightBlue.WPF/35.2.12.0": {
+        "runtime": {
+          "Syncfusion.Themes.MaterialLightBlue.WPF.dll": {
+            "assemblyVersion": "35.2.12.0",
+            "fileVersion": "35.2.12.0"
+          }
+        }
+      },
+      "Syncfusion.Themes.Office2019Black.WPF/35.2.12.0": {
+        "runtime": {
+          "Syncfusion.Themes.Office2019Black.WPF.dll": {
+            "assemblyVersion": "35.2.12.0",
+            "fileVersion": "35.2.12.0"
+          }
+        }
+      },
+      "Syncfusion.Themes.Office2019Colorful.WPF/35.2.12.0": {
+        "runtime": {
+          "Syncfusion.Themes.Office2019Colorful.WPF.dll": {
+            "assemblyVersion": "35.2.12.0",
+            "fileVersion": "35.2.12.0"
+          }
+        }
+      },
+      "Syncfusion.Themes.Office2019DarkGray.WPF/35.2.12.0": {
+        "runtime": {
+          "Syncfusion.Themes.Office2019DarkGray.WPF.dll": {
+            "assemblyVersion": "35.2.12.0",
+            "fileVersion": "35.2.12.0"
+          }
+        }
+      },
+      "Syncfusion.Themes.Office2019HighContrast.WPF/35.2.12.0": {
+        "runtime": {
+          "Syncfusion.Themes.Office2019HighContrast.WPF.dll": {
+            "assemblyVersion": "35.2.12.0",
+            "fileVersion": "35.2.12.0"
+          }
+        }
+      },
+      "Syncfusion.Themes.Office2019HighContrastWhite.WPF/35.2.12.0": {
+        "runtime": {
+          "Syncfusion.Themes.Office2019HighContrastWhite.WPF.dll": {
+            "assemblyVersion": "35.2.12.0",
+            "fileVersion": "35.2.12.0"
+          }
+        }
+      },
+      "Syncfusion.Themes.Office2019White.WPF/35.2.12.0": {
+        "runtime": {
+          "Syncfusion.Themes.Office2019White.WPF.dll": {
+            "assemblyVersion": "35.2.12.0",
+            "fileVersion": "35.2.12.0"
+          }
+        }
+      },
+      "Syncfusion.Themes.SystemTheme.WPF/35.2.12.0": {
+        "runtime": {
+          "Syncfusion.Themes.SystemTheme.WPF.dll": {
+            "assemblyVersion": "35.2.12.0",
+            "fileVersion": "35.2.12.0"
+          }
+        }
+      },
+      "Syncfusion.Themes.Windows11Dark.WPF/35.2.12.0": {
+        "runtime": {
+          "Syncfusion.Themes.Windows11Dark.WPF.dll": {
+            "assemblyVersion": "35.2.12.0",
+            "fileVersion": "35.2.12.0"
+          }
+        }
+      },
+      "Syncfusion.Themes.Windows11Light.WPF/35.2.12.0": {
+        "runtime": {
+          "Syncfusion.Themes.Windows11Light.WPF.dll": {
+            "assemblyVersion": "35.2.12.0",
+            "fileVersion": "35.2.12.0"
+          }
+        }
+      },
+      "Syncfusion.Tools.WPF.Classic/35.2.12.0": {
+        "runtime": {
+          "Syncfusion.Tools.WPF.Classic.dll": {
+            "assemblyVersion": "35.2.12.0",
+            "fileVersion": "35.2.12.0"
+          }
+        }
+      },
+      "Syncfusion.Tools.WPF/35.2.12.0": {
+        "runtime": {
+          "Syncfusion.Tools.WPF.dll": {
+            "assemblyVersion": "35.2.12.0",
+            "fileVersion": "35.2.12.0"
+          }
+        }
+      },
+      "syncfusion.treegriddemos.wpf.Reference/1.0.0.0": {
+        "runtime": {
+          "syncfusion.treegriddemos.wpf.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "syncfusion.weatheranalysis.wpf.Reference/1.0.0.0": {
+        "runtime": {
+          "syncfusion.weatheranalysis.wpf.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Syncfusion.XlsIO.Base/35.2.12.0": {
+        "runtime": {
+          "Syncfusion.XlsIO.Base.dll": {
+            "assemblyVersion": "35.2.12.0",
+            "fileVersion": "35.2.12.0"
+          }
+        }
+      },
+      "Syncfusion.SfGauge.WPF/35.2.12.0": {
+        "runtime": {
+          "Syncfusion.SfGauge.WPF.dll": {
+            "assemblyVersion": "35.2.12.0",
+            "fileVersion": "35.2.12.0"
+          }
+        }
+      },
+      "Syncfusion.SfMaps.WPF/35.2.12.0": {
+        "runtime": {
+          "Syncfusion.SfMaps.WPF.dll": {
+            "assemblyVersion": "35.2.12.0",
+            "fileVersion": "35.2.12.0"
+          }
+        }
+      },
+      "Syncfusion.PdfToImageConverter.Base/35.2.12.0": {
+        "runtime": {
+          "Syncfusion.PdfToImageConverter.Base.dll": {
+            "assemblyVersion": "35.2.12.0",
+            "fileVersion": "35.2.12.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "syncfusion.samplebrowser.wpf.gridsdk/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "AvalonEdit/6.3.0.90": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-WVTb5MxwGqKdeasd3nG5udlV4t6OpvkFanziwI133K0/QJ5FvZmfzRQgpAjGTJhQfIA8GP7AzKQ3sTY9JOFk8Q==",
+      "path": "avalonedit/6.3.0.90",
+      "hashPath": "avalonedit.6.3.0.90.nupkg.sha512"
+    },
+    "Azure.AI.OpenAI/2.1.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-doixr3tcsIcdzbzF9NxKt+6U0NKj6aPeOCPYONPsWjyf3gxVndVJAdjPcVdqeR/3vcRHXRgGnGlv+iXx5jMA4g==",
+      "path": "azure.ai.openai/2.1.0",
+      "hashPath": "azure.ai.openai.2.1.0.nupkg.sha512"
+    },
+    "Azure.Core/1.44.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-YyznXLQZCregzHvioip07/BkzjuWNXogJEVz9T5W6TwjNr17ax41YGzYMptlo2G10oLCuVPoyva62y0SIRDixg==",
+      "path": "azure.core/1.44.1",
+      "hashPath": "azure.core.1.44.1.nupkg.sha512"
+    },
+    "MdXaml/1.27.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-VWhqhCeKVkJe8vkPmXuGZlRX01WDrTugOLeUvJn18jH/8DrGGVBvtgIlJoELHD2f1DiEWqF3lxxjV55vnzE7Tg==",
+      "path": "mdxaml/1.27.0",
+      "hashPath": "mdxaml.1.27.0.nupkg.sha512"
+    },
+    "MdXaml.Plugins/1.27.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-We7LtBdoukRg9mqTfa1f5n8z/GQPMKBRj3URk9DiMuqzIHkW1lTgK5njVPSScxsRt4YzW22423tSnLWNm2MJKg==",
+      "path": "mdxaml.plugins/1.27.0",
+      "hashPath": "mdxaml.plugins.1.27.0.nupkg.sha512"
+    },
+    "Microsoft.Bcl.AsyncInterfaces/6.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-UcSjPsst+DfAdJGVDsu346FX0ci0ah+lw3WRtn18NUwEqRt70HaOQ7lI72vy3+1LxtqI3T5GWwV39rQSrCzAeg==",
+      "path": "microsoft.bcl.asyncinterfaces/6.0.0",
+      "hashPath": "microsoft.bcl.asyncinterfaces.6.0.0.nupkg.sha512"
+    },
+    "Microsoft.Extensions.AI.Abstractions/10.3.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-hDjDvUERvUH3HBMs2MDusOcGJBjAHOG5pJIU2x/HZEa4e1UthNKt89cwMi3B+ogJo6skki1XFjfgGN3ksnVqvQ==",
+      "path": "microsoft.extensions.ai.abstractions/10.3.0",
+      "hashPath": "microsoft.extensions.ai.abstractions.10.3.0.nupkg.sha512"
+    },
+    "Microsoft.Extensions.AI.OpenAI/10.3.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-+TAHAJy2+m5zazGLuwz6PbcMu6EmhxR+LmRhmz8+O3BBnfuGWVJOBGDeKAaSvIQDzKFYCLOrE4ZH0IbdLHVlKw==",
+      "path": "microsoft.extensions.ai.openai/10.3.0",
+      "hashPath": "microsoft.extensions.ai.openai.10.3.0.nupkg.sha512"
+    },
+    "Microsoft.Extensions.DependencyInjection/10.0.3": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-2DLOmC0EkB2smVK8lPP1PIKEgL1arE3CMp9XSIQB/Y7ev5nnnyuM/PizKJ6QfLD08QCYoopSC9SFdbYglDomYg==",
+      "path": "microsoft.extensions.dependencyinjection/10.0.3",
+      "hashPath": "microsoft.extensions.dependencyinjection.10.0.3.nupkg.sha512"
+    },
+    "Microsoft.Xaml.Behaviors.Wpf/1.1.19": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-5sPWkbqImc2t1aQwIfJcKsUo7tOg1Tr8+6xVzZJB56Nzt4u9NlpcLofgdX/aRYpPKdWDA3U23Akw1KQzU5e82g==",
+      "path": "microsoft.xaml.behaviors.wpf/1.1.19",
+      "hashPath": "microsoft.xaml.behaviors.wpf.1.1.19.nupkg.sha512"
+    },
+    "Newtonsoft.Json/13.0.3": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-HrC5BXdl00IP9zeV+0Z848QWPAoCr9P3bDEZguI+gkLcBKAOxix/tLEAAHC+UvDNPv4a2d18lOReHMOagPa+zQ==",
+      "path": "newtonsoft.json/13.0.3",
+      "hashPath": "newtonsoft.json.13.0.3.nupkg.sha512"
+    },
+    "OpenAI/2.8.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-KcYpZ9IhuxFD2hGAJlL5vABtkr00CjeJU0SY8CjZQyzvzkzLop8jhdX3iDvteVJg6e3y4TEiY+Kti4gDJAagnA==",
+      "path": "openai/2.8.0",
+      "hashPath": "openai.2.8.0.nupkg.sha512"
+    },
+    "System.ClientModel/1.8.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-4oUQgw/vaO4FBOk3YsH40hbrjxRED1l95rRLvTMtHXfQxapXya9IfPpm/KgwValFFtYTfYGFOs/qzGmGyexicQ==",
+      "path": "system.clientmodel/1.8.1",
+      "hashPath": "system.clientmodel.1.8.1.nupkg.sha512"
+    },
+    "System.Linq.Dynamic.Core/1.6.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-u1ome4HL3OS5lq2QbxIAmHv+i5uewSf2hqosGr8O5FjkseqSx4Fmt1Pn+8fjyex7/rQOOYrXk+iTkxxEgSc9yA==",
+      "path": "system.linq.dynamic.core/1.6.0.1",
+      "hashPath": "system.linq.dynamic.core.1.6.0.1.nupkg.sha512"
+    },
+    "System.Memory.Data/8.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-BVYuec3jV23EMRDeR7Dr1/qhx7369dZzJ9IWy2xylvb4YfXsrUxspWc4UWYid/tj4zZK58uGZqn2WQiaDMhmAg==",
+      "path": "system.memory.data/8.0.1",
+      "hashPath": "system.memory.data.8.0.1.nupkg.sha512"
+    },
+    "syncfusion.datagriddemos.wpf/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "syncfusion.demoscommon.wpf/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "syncfusion.dropdowndemos.wpf/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "syncfusion.expenseanalysis.wpf/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "syncfusion.gridcontroldemos.wpf/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "syncfusion.patientmonitor.wpf/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "syncfusion.pivotgriddemos.wpf/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "syncfusion.smartdatagriddemos.wpf/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "syncfusion.stockanalysisdemo.wpf/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "syncfusion.treegriddemos.wpf/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "syncfusion.weatheranalysis.wpf/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Syncfusion.Compression.Base/35.2.12.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Syncfusion.Data.Wpf/35.2.12.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "syncfusion.datagriddemos.wpf.Reference/1.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "syncfusion.demoscommon.wpf.Reference/0.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Syncfusion.DocIO.Base/35.2.12.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "syncfusion.dropdowndemos.wpf.Reference/1.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "syncfusion.expenseanalysis.wpf.Reference/1.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Syncfusion.Grid.WPF/35.2.12.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Syncfusion.GridCommon.WPF/35.2.12.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "syncfusion.gridcontroldemos.wpf.Reference/1.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Syncfusion.GridConverter.WPF/35.2.12.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Syncfusion.Licensing/35.2.12.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Syncfusion.Linq.Base/35.2.12.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Syncfusion.Markdown/35.2.12.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Syncfusion.OfficeChart.Base/35.2.12.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "syncfusion.patientmonitor.wpf.Reference/1.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Syncfusion.Pdf.Base/35.2.12.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Syncfusion.PdfViewer.WPF/35.2.12.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Syncfusion.PivotAnalysis.Base/35.2.12.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Syncfusion.PivotAnalysis.Wpf/35.2.12.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Syncfusion.PivotGridConverter.Wpf/35.2.12.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "syncfusion.pivotgriddemos.wpf.Reference/1.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Syncfusion.SfBusyIndicator.WPF/35.2.12.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Syncfusion.SfChart.WPF/35.2.12.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Syncfusion.SfChat.Wpf/35.2.12.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Syncfusion.SfGrid.Wpf/35.2.12.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Syncfusion.SfGridCommon.WPF/35.2.12.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Syncfusion.SfGridConverter.WPF/35.2.12.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Syncfusion.SfInput.WPF/35.2.12.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Syncfusion.SfNavigationDrawer.WPF/35.2.12.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Syncfusion.SfProgressBar.WPF/35.2.12.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Syncfusion.SfSkinManager.WPF/35.2.12.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Syncfusion.SfSmartComponents.WPF/35.2.12.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Syncfusion.Shared.WPF.Classic/35.2.12.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Syncfusion.Shared.WPF/35.2.12.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "syncfusion.smartdatagriddemos.wpf.Reference/1.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "syncfusion.stockanalysisdemo.wpf.Reference/1.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Syncfusion.Telemetry/35.2.12.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Syncfusion.Themes.FluentDark.WPF/35.2.12.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Syncfusion.Themes.FluentLight.WPF/35.2.12.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Syncfusion.Themes.Material3Dark.WPF/35.2.12.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Syncfusion.Themes.Material3Light.WPF/35.2.12.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Syncfusion.Themes.MaterialDark.WPF/35.2.12.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Syncfusion.Themes.MaterialDarkBlue.WPF/35.2.12.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Syncfusion.Themes.MaterialLight.WPF/35.2.12.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Syncfusion.Themes.MaterialLightBlue.WPF/35.2.12.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Syncfusion.Themes.Office2019Black.WPF/35.2.12.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Syncfusion.Themes.Office2019Colorful.WPF/35.2.12.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Syncfusion.Themes.Office2019DarkGray.WPF/35.2.12.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Syncfusion.Themes.Office2019HighContrast.WPF/35.2.12.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Syncfusion.Themes.Office2019HighContrastWhite.WPF/35.2.12.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Syncfusion.Themes.Office2019White.WPF/35.2.12.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Syncfusion.Themes.SystemTheme.WPF/35.2.12.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Syncfusion.Themes.Windows11Dark.WPF/35.2.12.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Syncfusion.Themes.Windows11Light.WPF/35.2.12.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Syncfusion.Tools.WPF.Classic/35.2.12.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Syncfusion.Tools.WPF/35.2.12.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "syncfusion.treegriddemos.wpf.Reference/1.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "syncfusion.weatheranalysis.wpf.Reference/1.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Syncfusion.XlsIO.Base/35.2.12.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Syncfusion.SfGauge.WPF/35.2.12.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Syncfusion.SfMaps.WPF/35.2.12.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Syncfusion.PdfToImageConverter.Base/35.2.12.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
