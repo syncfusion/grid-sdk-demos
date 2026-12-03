@@ -1,1 +1,0 @@
-window.syncfusionLicenseKey = 'NAsnBzUROFJ8W252S0diV1NEdFhfXWJUflFmRWNTf156dFVNYlxTQnddQl5iSn5bdUVrW39Ze3dQ';
