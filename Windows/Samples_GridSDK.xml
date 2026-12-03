@@ -1,0 +1,346 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Products>
+
+<!--Region showcase-->
+<ShowcaseSample Name="Expense Analysis" SourcePath="showcase\Expense Analysis Demo\CS" RowSpan="1" ImagePath="showcase\ExpenseDetails.png" IsNETCoreSupported="True"/>
+<ShowcaseSample Name="Outlook" SourcePath="showcase\Outlook Demo\CS" RowSpan="1" ImagePath="showcase\OutlookDemo.png" IsNETCoreSupported="True"/>
+<ShowcaseSample Name="Patient Monitor" SourcePath="showcase\PatientMonitoringDemo\CS" RowSpan="2" ImagePath="showcase\patientmonitor.png" IsNETCoreSupported="True"/>
+<ShowcaseSample Name="PivotGrid" SourcePath="showcase\Pivot Customization Demo\CS" RowSpan="1" ImagePath="showcase\PivotCustomization.png" IsNETCoreSupported="True"/>
+<ShowcaseSample Name="Trader Grid" SourcePath="showcase\Grouping Trader Grid Test Demo\CS" RowSpan="1" ImagePath="showcase\TraderGridTestDemo.png" IsNETCoreSupported="True"/>
+<ShowcaseSample Name="Weather Analysis" SourcePath="showcase\Weather Analysis Demo\CS" RowSpan="2" ImagePath="showcase\weather.png" IsNETCoreSupported="True"/>
+<!--End of Region showcase-->
+
+  
+  <!--Region Grids-->
+  
+<Product Name="DataGrid" Category="Grids" EnableSecondLevel="True">
+    <Sample Name="Getting Started" Category ="Getting Started" SourcePath="datagrid\Getting Started" IsNETCoreSupported="True" ImagePath="datagrid\Getting Started\Images\GettingStarted.png" />
+    <Sample Name="Data Binding" Category ="Data Binding" SourcePath="datagrid\DataBinding" IsNETCoreSupported="True" ImagePath="datagrid\DataBinding\Images\DataBinding.png" />
+    <Sample Name="Sorting" Category ="Data Representation" SourcePath="datagrid\Sorting" IsNETCoreSupported="True" ImagePath="datagrid\Sorting\Images\Sorting.png" />
+    <Sample Name="Grouping" Category ="Data Representation" SourcePath="datagrid\Grouping\Grouping" IsNETCoreSupported="True" ImagePath="datagrid\Grouping\Grouping\Images\Grouping.png" />
+    <Sample Name="Summaries" Category ="Data Representation" SourcePath="datagrid\Summaries\Summaries" IsNETCoreSupported="True" ImagePath="datagrid\Summaries\Summaries\Images\Summaries.png" />
+    <Sample Name="Custom Grouping" Category ="Data Representation" SourcePath="datagrid\Grouping\Custom Grouping" IsNETCoreSupported="True" ImagePath="datagrid\Grouping\Custom Grouping\Images\CustomGrouping.png" />
+    <Sample Name="Interval Grouping" Category ="Data Representation" SourcePath="datagrid\Interval Grouping" IsNETCoreSupported="True" ImagePath="datagrid\Interval Grouping\Images\Interval Grouping.png" />	
+    <Sample Name="Custom Summaries" Category ="Data Representation" SourcePath="datagrid\Summaries\Custom Summaries" IsNETCoreSupported="True" ImagePath="datagrid\Summaries\Custom Summaries\Images\CustomSummaries.png" />
+    <Sample Name="Filtering" Category ="Filtering" SourcePath="datagrid\Filtering\Filtering" IsNETCoreSupported="True" ImagePath="datagrid\Filtering\Filtering\Images\Filtering.png" />
+    <Sample Name="Advanced Filtering" Category ="Filtering" SourcePath="datagrid\Filtering\AdvancedFiltering" IsNETCoreSupported="True" ImagePath="datagrid\Filtering\AdvancedFiltering\Images\AdvancedFiltering.png" />
+    <Sample Name="Filter Row" Category ="Filtering" SourcePath="datagrid\Filtering\FilterRow" ImagePath="datagrid\Filtering\FilterRow\Images\FilterRow.png"/>
+    <Sample Name="Custom Filter Row" Category ="Filtering" SourcePath="datagrid\Filtering\CustomFilterRow" ImagePath="datagrid\Filtering\FilterRow\Images\CustomFilterRow.png"/>
+    <Sample Name="Search" Category ="Filtering" SourcePath="datagrid\Search" IsNETCoreSupported="True" ImagePath="datagrid\Search\Images\Search.png" />
+    <Sample Name="Editing" Category ="Editing" SourcePath="datagrid\Editing" IsNETCoreSupported="True" ImagePath="datagrid\Editing\Images\Editing.png" />
+    <Sample Name="Add New Row" Category ="Editing" SourcePath="datagrid\AddNewRow" IsNETCoreSupported="True" ImagePath="datagrid\AddNewRow\Images\AddNewRow.png" />
+    <Sample Name="Clipboard Operations" Category ="Editing" SourcePath="datagrid\Clipboard Operations" IsNETCoreSupported="True" ImagePath="datagrid\Sorting\Images\Sorting.png" />
+    <Sample Name="Master-DetailsView" Category ="Master-Detail" SourcePath="datagrid\DetailsView" IsNETCoreSupported="True" ImagePath="datagrid\DetailsView\Images\DetailsView.png"/>
+    <Sample Name="DataTable Binding" Category ="Master-Detail" SourcePath="datagrid\DetailsViewDataTableBinding" ImagePath="datagrid\DetailsViewDataTableBinding\Images\DetailsViewDataTableBinding.png"/>
+    <Sample Name="Stacked Headers" Category ="Master-Detail" SourcePath="datagrid\DetailsViewStackedHeaderRows" IsNETCoreSupported="True" ImagePath="datagrid\DetailsViewDataTableBinding\Images\DetailsViewStackedHeaderRows.png"/>
+    <Sample Name="Column Types" Category ="Master-Detail" SourcePath="datagrid\DetailsViewColumnTypes" ImagePath="datagrid\DetailsViewColumnTypes\Images\DetailsViewColumnTypes.png"/>
+    <Sample Name="Conditional Formatting" Category ="Master-Detail" SourcePath="datagrid\DetailsViewConditionalFormatting" IsNETCoreSupported="True" ImagePath="datagrid\DetailsViewConditionalFormatting\Images\DetailsViewConditionalFormatting.png"/>
+    <Sample Name="Excel Exporting" Category ="Master-Detail" SourcePath="datagrid\DetailsViewExcelExporting" IsNETCoreSupported="True" ImagePath="datagrid\DetailsViewExcelExporting\Images\DetailsViewExcelExporting.png"/>
+    <Sample Name="Pdf Exporting" Category ="Master-Detail" SourcePath="datagrid\DetailsViewPDFExporting" IsNETCoreSupported="True" ImagePath="datagrid\DetailsViewPDFExporting\Images\DetailsViewPDFExporting.png"/>
+    <Sample Name="Stacked Header Rows" Category ="Rows" SourcePath="datagrid\Stacked Header Rows" IsNETCoreSupported="True" ImagePath="datagrid\Grouping\Stacked Header Rows\Images\StackedHeaderRows.png" />	
+    <Sample Name="Auto RowHeight" Category ="Rows" SourcePath="datagrid\RowHeightCustomization" ImagePath="datagrid\RowHeightCustomization\Images\RowHeightCustomization.png" />
+    <Sample Name="Unbound Rows" Category ="Rows" SourcePath="datagrid\UnboundRows" IsNETCoreSupported="True" ImagePath="datagrid\Filtering\UnboundRows\Images\UnboundRows.png" />
+    <Sample Name="Column Types" Category ="Columns" SourcePath="datagrid\Column Types" IsNETCoreSupported="True" ImagePath="datagrid\Summaries\Column Types\Images\ColumnTypes.png" />
+    <Sample Name="ComboBox Column" Category ="Columns" SourcePath="datagrid\ComboBoxColumn" IsNETCoreSupported="True" ImagePath="datagrid\ComboBoxColumn\Images\ComboBoxColumn.png"/>
+    <Sample Name="Column Sizing" Category ="Columns" SourcePath="datagrid\Column Sizing" IsNETCoreSupported="True" ImagePath="datagrid\Grouping\Column Sizing\Images\ColumnSizing.png" />
+    <Sample Name="Unbound Columns" Category ="Columns" SourcePath="datagrid\Unbound Columns" IsNETCoreSupported="True" ImagePath="datagrid\Unbound Columns\Images\UnboundColumns.png" />
+    <Sample Name="Cell Merge" Category ="Merging" SourcePath="datagrid\Merging\CellMerge" IsNETCoreSupported="True" ImagePath="datagrid\Merging\CellMerge\Images\CellMerging.png"/>
+    <Sample Name="Auto Cell Merge" Category ="Merging" SourcePath="datagrid\Merging\AutoCellMerge" ImagePath="datagrid\Merging\CellMerge\Images\AutoCellMerging.png"/>		
+    <Sample Name="Data Validation" Category ="Data Validation" SourcePath="datagrid\DataValidation" IsNETCoreSupported="True" ImagePath="datagrid\DataValidation\Images\DataValidation.png" />
+    <Sample Name="Row Selection" Category ="Selection" SourcePath="datagrid\Selection" IsNETCoreSupported="True" ImagePath="datagrid\Selection\Images\Selection.png" />
+    <Sample Name="Cell Selection" Category ="Selection" SourcePath="datagrid\Cell Selection" IsNETCoreSupported="True" ImagePath="datagrid\Cell Selection\Images\CellSelection.png"/>
+    <Sample Name="CheckBox Selector Column" Category ="Selection" SourcePath="datagrid\CheckBoxSelectionColumn" IsNETCoreSupported="True" ImagePath="datagrid\CheckBoxSelectionColumn\Images\CheckBoxSelectorColumnDemo.png"/>
+    <Sample Name="Real Time Updates" Category ="Performance" SourcePath="datagrid\Real Time Updates" IsNETCoreSupported="True" ImagePath="datagrid\Grouping\Grouping\Images\Grouping.png" />
+    <Sample Name="Trader Grid" Category ="Performance" SourcePath="datagrid\Trader Grid" IsNETCoreSupported="True" ImagePath="datagrid\Grouping\Custom Grouping\Images\CustomGrouping.png" />	
+    <Sample Name="Data Virtualization" Category ="Performance" SourcePath="datagrid\Data Virtualization" IsNETCoreSupported="True" ImagePath="datagrid\Data Virtualization\Images\DataVirtualization.png" />	
+    <Sample Name="Paging" Category ="Paging" SourcePath="datagrid\Paging\Paging" IsNETCoreSupported="True" ImagePath="datagrid\Paging\Paging\Images\Paging.png" />		
+    <Sample Name="On-Demand Paging" Category ="Paging" SourcePath="datagrid\Paging\OnDemandPaging" IsNETCoreSupported="True" ImagePath="datagrid\Paging\OnDemandPaging\Images\OnDemandPaging.png" />
+    <Sample Name="Freeze Panes" Category ="Rows" SourcePath="datagrid\Freeze Panes" IsNETCoreSupported="True" ImagePath="datagrid\Sorting\Images\Sorting.png" />
+    <Sample Name="Context Menu" Category ="Interactive Features" SourcePath="datagrid\ContextMenu" IsNETCoreSupported="True" ImagePath="datagrid\Summaries\Custom Summaries\Images\ContextMenu.png" />
+    <Sample Name="Column Chooser" Category ="Interactive Features" SourcePath="datagrid\ColumnChooser" IsNETCoreSupported="True" ImagePath="datagrid\ColumnChooser\Images\ColumnChooser.png" />	
+    <Sample Name="ToolTip" Category ="Interactive Features" SourcePath="datagrid\ToolTip" IsNETCoreSupported="True" ImagePath="datagrid\Filtering\AdvancedFiltering\Images\AdvancedFiltering.png" />
+    <Sample Name="Alternate Row Style" Category ="Appearance" SourcePath="datagrid\Alternate Row Style" IsNETCoreSupported="True" ImagePath="datagrid\Alternate Row Style\Images\Alternate Row Style.png"  />
+    <Sample Name="Column Styling" Category ="Appearance" SourcePath="datagrid\Styling" IsNETCoreSupported="True" ImagePath="datagrid\Styling\Images\Custom Styling.png" />
+    <Sample Name="Conditional Row Style" Category ="Appearance" SourcePath="datagrid\Conditional Row Style" IsNETCoreSupported="True" ImagePath="datagrid\Conditional Row Style\Images\Conditional Row Style.png"  />
+    <Sample Name="Conditional Cell Style" Category ="Appearance" SourcePath="datagrid\Conditional Cell Style" IsNETCoreSupported="True" ImagePath="datagrid\Conditional Cell Style\Images\Conditional Cell Style.png"  />
+    <Sample Name="Themes" Category ="Appearance" SourcePath="datagrid\Themes" IsNETCoreSupported="True" ImagePath="datagrid\Themes\Images\visualstyles.png"/>
+    <Sample Name="Custom Validation" Category ="Data Validation" SourcePath="datagrid\Custom Validation" IsNETCoreSupported="True" ImagePath="datagrid\Custom Validation\Images\CustomValidation.png"  />
+    <Sample Name="Preview Rows" Category ="Preview Rows" SourcePath="datagrid\PreviewRows" IsNETCoreSupported="True" ImagePath="datagrid\PreviewRows\Images\PreviewRows.png"/>	
+    <Sample Name="Scroll Performance" Category ="Performance" SourcePath="datagrid\Scroll Performance" IsNETCoreSupported="True" ImagePath="datagrid\Scroll Performance\Images\ScrollPerfomance.png"  />
+    <Sample Name="Serialization" Category ="Serialization" SourcePath="datagrid\Serialization" ImagePath="datagrid\Serialization\Images\Serialization.png"  />
+    <Sample Name="Pdf Exporting" Category ="Exporting" SourcePath="datagrid\Pdf Exporting" ImagePath="datagrid\Pdf Exporting\Images\PdfExporting.png"  />
+    <Sample Name="Excel Exporting" Category ="Exporting" SourcePath="datagrid\Excel Exporting" ImagePath="datagrid\Excel Exporting\Images\ExcelExporting.png"  />
+    <Sample Name="Printing" Category ="Printing" SourcePath="datagrid\Printing" ImagePath="datagrid\Localization\Images\Printing.png"  />
+    <Sample Name="Localization" Category ="Localization" SourcePath="datagrid\Localization" IsNETCoreSupported="True" ImagePath="datagrid\Localization\Images\Localization.png"  />
+    <Sample Name="Right-to-Left" Category ="Localization" SourcePath="datagrid\RightToLeft" ImagePath="datagrid\Localization\Images\RightToLeft.png"  />
+	<Sample Name="Drag And Drop" Category ="Drag And Drop" SourcePath="datagrid\Drag And Drop" IsNETCoreSupported="True" ImagePath="datagrid\Drag And Drop\Images\DragAndDrop.png"  />
+  </Product>
+  
+  <Product Name="Grid Control" Category="Grids" EnableSecondLevel="True">
+    <Sample Name="Grid Pad" Category ="Product Showcase" SourcePath="gridcontrol\Product Showcase\Grid Pad Demo" ImagePath="gridcontrol\Product Showcase\Grid Pad Demo\Images\GridPadDemo.png"/>
+    <Sample Name="Grid Folder Browser" Category ="Product Showcase" SourcePath="gridcontrol\Product Showcase\Grid Folder Browser Demo" ImagePath="gridcontrol\Product Showcase\Grid Folder Browser Demo\Images\GridFolderBrowserDemo.png"/>
+    <Sample Name="Pivot Grid" Category ="Product Showcase" SourcePath="gridcontrol\Product Showcase\Pivot Grid Demo" ImagePath="gridcontrol\Product Showcase\Pivot Grid Demo\Images\PivotGridDemo.png"/>
+
+    <Sample Name="Trader Grid Test" Category ="Performance" SourcePath="gridcontrol\Performance\Trader Grid Test Demo" ImagePath="gridcontrol\Performance\Trader Grid Test Demo\Images\TraderGridTestDemo.png" IsNETCoreSupported="True"/>
+    <Sample Name="Refresh Grid" Category ="Performance" SourcePath="gridcontrol\Performance\Refresh Grid Demo" ImagePath="gridcontrol\Performance\Refresh Grid Demo\Images\RefreshGridDemo.png" IsNETCoreSupported="False"/>
+    <Sample Name="QueryCellInfo Optimization" Category ="Performance" SourcePath="gridcontrol\Performance\QueryCellInfo Optimization Demo" ImagePath="gridcontrol\Performance\QueryCellInfo Optimization Demo\Images\QueryCellInfoOptimizationDemo.png" IsNETCoreSupported="True"/>
+
+    <Sample Name="Editor Cell" Category ="Cell Types" SourcePath="gridcontrol\Cell Types\Editor Cell Demo" ImagePath="gridcontrol\Cell Types\Editor Cell Demo\Images\EditorCellDemo.png" IsNETCoreSupported="True"/>
+    <Sample Name="Drop Down Cell" Category ="Cell Types" SourcePath="gridcontrol\Cell Types\Drop Down Cell Demo" ImagePath="gridcontrol\Cell Types\Drop Down Cell Demo\Images\DropDownCellDemo.png" IsNETCoreSupported="True"/>
+    <Sample Name="Content Cell" Category ="Cell Types" SourcePath="gridcontrol\Cell Types\Content Cell Demo" ImagePath="gridcontrol\Cell Types\Content Cell Demo\Images\ContentCellDemo.png" IsNETCoreSupported="True"/>
+    <Sample Name="Interactive Cell" Category ="Cell Types" SourcePath="gridcontrol\Cell Types\Interactive Cell Demo" ImagePath="gridcontrol\Cell Types\Interactive Cell Demo\Images\InteractiveCellDemo.png" IsNETCoreSupported="True"/>
+    <Sample Name="Web Browser Cell" Category ="Cell Types" SourcePath="gridcontrol\Cell Types\Web Browser Cell Demo" ImagePath="gridcontrol\Cell Types\Web Browser Cell Demo\Images\WebBrowserCellDemo.png" IsNETCoreSupported="False"/>
+    <Sample Name="Event Logger" Category ="Cell Types" SourcePath="gridcontrol\Cell Types\Event Logger Demo" ImagePath="gridcontrol\Cell Types\Event Logger Demo\Images\EventLoggerDemo.png" IsNETCoreSupported="False"/>
+
+    <Sample Name="Getting Started" Category ="Custom Cell Types" SourcePath="gridcontrol\Custom Cell Types\Getting Started" ImagePath="gridcontrol\Custom Cell Types\Getting Started\Images\GettingStarted.png" IsNETCoreSupported="True"/>
+    <Sample Name="Editor Cell" Category ="Custom Cell Types" SourcePath="gridcontrol\Custom Cell Types\Editor Cell Demo" ImagePath="gridcontrol\Custom Cell Types\Editor Cell Demo\Images\EditorCellDemo.png" IsNETCoreSupported="True"/>
+    <Sample Name="Interactive Cell" Category ="Custom Cell Types" SourcePath="gridcontrol\Custom Cell Types\Interactive Cell Demo" ImagePath="gridcontrol\Custom Cell Types\Interactive Cell Demo\Images\InteractiveCellDemo.png"/>
+    <Sample Name="Drop Down Cell" Category ="Custom Cell Types" SourcePath="gridcontrol\Custom Cell Types\Drop Down Cell Demo" ImagePath="gridcontrol\Custom Cell Types\Drop Down Cell Demo\Images\DropDownCellDemo.png" IsNETCoreSupported="True"/>
+    
+    <Sample Name="Getting Started" Category ="Virtual Grid" SourcePath="gridcontrol\Virtual Grid\Getting Started" ImagePath="gridcontrol\Virtual Grid\Getting Started\Images\GettingStarted.png" IsNETCoreSupported="True"/>
+    <Sample Name="Virtual Grid" Category ="Virtual Grid" SourcePath="gridcontrol\Virtual Grid\Virtual Grid Demo" ImagePath="gridcontrol\Virtual Grid\Virtual Grid Demo\Images\VirtualGridDemo.png" IsNETCoreSupported="True"/>
+    <Sample Name="Virtual Tree Grid" Category ="Virtual Grid" SourcePath="gridcontrol\Virtual Grid\Virtual Tree Grid Demo" ImagePath="gridcontrol\Virtual Grid\Virtual Tree Grid Demo\Images\VirtualTreeGridDemo.png" IsNETCoreSupported="False"/>
+    <Sample Name="Grid Population" Category ="Virtual Grid" SourcePath="gridcontrol\Virtual Grid\Grid Population Demo" ImagePath="gridcontrol\Virtual Grid\Grid Population Demo\Images\GridPopulationDemo.png" IsNETCoreSupported="True"/>
+
+    <Sample Name="Visual Styles" Category ="Appearance" SourcePath="gridcontrol\Appearance\Visual Styles Demo" ImagePath="gridcontrol\Appearance\Visual Styles Demo\Images\VisualStylesDemo.png" IsNETCoreSupported="True"/>
+    <Sample Name="Text Format" Category ="Appearance" SourcePath="gridcontrol\Appearance\Text Format Demo" ImagePath="gridcontrol\Appearance\Text Format Demo\Images\TextFormatDemo.png" IsNETCoreSupported="True"/>
+    <Sample Name="GridStyle" Category ="Appearance" SourcePath="gridcontrol\Appearance\GridStyle Demo" ImagePath="gridcontrol\Appearance\GridStyle Demo\Images\GridStyleDemo.png" IsNETCoreSupported="True"/>
+    <Sample Name="SkinManager" Category ="Appearance" SourcePath="gridcontrol\Appearance\SkinManager Demo" ImagePath="gridcontrol\Appearance\SkinManager Demo\Images\SkinManagerDemo.png" IsNETCoreSupported="True"/>
+    <Sample Name="Cell Customization" Category ="Appearance" SourcePath="gridcontrol\Appearance\Cell Customization Demo" ImagePath="gridcontrol\Appearance\Cell Customization Demo\Images\CellCustomizationDemo.png" IsNETCoreSupported="True"/>
+    <Sample Name="Properties" Category ="Appearance" SourcePath="gridcontrol\Appearance\Properties Demo" ImagePath="gridcontrol\Appearance\Properties Demo\Images\PropertiesDemo.png" IsNETCoreSupported="True"/>
+
+    <Sample Name="Cell Tip" Category ="ToolTip" SourcePath="gridcontrol\ToolTip\Cell Tip Demo" ImagePath="gridcontrol\ToolTip\Cell Tip Demo\Images\CellTipDemo.png" IsNETCoreSupported="True"/>
+    <Sample Name="Cell Comment Tip" Category ="ToolTip" SourcePath="gridcontrol\ToolTip\Cell Comment Tip Demo" ImagePath="gridcontrol\ToolTip\Cell Comment Tip Demo\Images\CellCommentTipDemo.png" IsNETCoreSupported="True"/>
+    
+    <Sample Name="Format Cells" Category ="Dynamic Formatting" SourcePath="gridcontrol\Dynamic Formatting\Format Cells Demo" ImagePath="gridcontrol\Dynamic Formatting\Format Cells Demo\Images\FormatCellsDemo.png" IsNETCoreSupported="True"/>
+    <Sample Name="Virtual Merge Cell" Category ="Dynamic Formatting" SourcePath="gridcontrol\Dynamic Formatting\Virtual Merge Cell Demo" ImagePath="gridcontrol\Dynamic Formatting\Virtual Merge Cell Demo\Images\VirtualMergeCellDemo.png" IsNETCoreSupported="True"/>
+
+    <Sample Name="Multiple Views" Category ="Grid Layout" SourcePath="gridcontrol\Grid Layout\Multiple Views Demo" ImagePath="gridcontrol\Grid Layout\Multiple Views Demo\Images\MultipleViewsDemo.png" IsNETCoreSupported="True"/>
+    <Sample Name="Resize To Fit" Category ="Grid Layout" SourcePath="gridcontrol\Grid Layout\Resize To Fit Demo" ImagePath="gridcontrol\Grid Layout\Resize To Fit Demo\Images\ResizeToFitDemo.png" IsNETCoreSupported="True"/>
+    <Sample Name="Selection Mode" Category ="Grid Layout" SourcePath="gridcontrol\Grid Layout\Selection Mode Demo" ImagePath="gridcontrol\Grid Layout\Selection Mode Demo\Images\SelectionModeDemo.png"/>
+    <Sample Name="Error Provider" Category ="Grid Layout" SourcePath="gridcontrol\Grid Layout\Error Provider Demo" ImagePath="gridcontrol\Grid Layout\Error Provider Demo\Images\ErrorProviderDemo.png" IsNETCoreSupported="True"/>
+    <Sample Name="Custom Cell Autosizing" Category ="Grid Layout" SourcePath="gridcontrol\Grid Layout\Custom Cell Autosizing Demo" ImagePath="gridcontrol\Grid Layout\Custom Cell Autosizing Demo\Images\CustomCellAutosizingDemo.png" IsNETCoreSupported="True"/>
+    <Sample Name="Sorting" Category ="Grid Layout" SourcePath="gridcontrol\Grid Layout\Sorting Demo" ImagePath="gridcontrol\Grid Layout\Sorting Demo\Images\SortingDemo.png" IsNETCoreSupported="True"/>
+    
+    <Sample Name="Formula Grid" Category ="Formula Support" SourcePath="gridcontrol\Formula Support\Formula Grid Demo" ImagePath="gridcontrol\Formula Support\Formula Grid Demo\Images\FormulaGridDemo.png" IsNETCoreSupported="False"/>
+    <Sample Name="Formula Range Selection" Category ="Formula Support" SourcePath="gridcontrol\Formula Support\Formula Range Selection Demo" ImagePath="gridcontrol\Formula Support\Formula Range Selection Demo\Images\FormulaRangeSelectionDemo.png" IsNETCoreSupported="True"/>
+    <Sample Name="Cross-Reference" Category ="Formula Support" SourcePath="gridcontrol\Formula Support\Cross-Reference Demo" ImagePath="gridcontrol\Formula Support\Cross-Reference Demo\Images\Cross-ReferenceDemo.png" IsNETCoreSupported="True"/>
+    <Sample Name="Named Range" Category ="Formula Support" SourcePath="gridcontrol\Formula Support\Named Range Demo" ImagePath="gridcontrol\Formula Support\Named Range Demo\Images\NamedRangeDemo.png"/>
+    <Sample Name="Retirement Simulation" Category ="Formula Support" SourcePath="gridcontrol\Formula Support\Retirement Simulation Demo" ImagePath="gridcontrol\Formula Support\Retirement Simulation Demo\Images\RetirementSimulationDemo.png" IsNETCoreSupported="False"/>
+
+    <Sample Name="Mark Header" Category ="MS Excel-Style Features" SourcePath="gridcontrol\MS Excel-Style Features\Mark Header Demo" ImagePath="gridcontrol\MS Excel-Style Features\Mark Header Demo\Images\MarkHeaderDemo.png"/>
+    <Sample Name="Workbook" Category ="MS Excel-Style Features" SourcePath="gridcontrol\MS Excel-Style Features\Workbook Demo" ImagePath="gridcontrol\MS Excel-Style Features\Workbook Demo\Images\WorkbookDemo.png" IsNETCoreSupported="True"/>
+    <Sample Name="Freeze Pane" Category ="MS Excel-Style Features" SourcePath="gridcontrol\MS Excel-Style Features\Freeze Pane Demo" ImagePath="gridcontrol\MS Excel-Style Features\Freeze Pane Demo\Images\FreezePaneDemo.png" IsNETCoreSupported="True"/>
+    <Sample Name="Selection Marker" Category ="MS Excel-Style Features" SourcePath="gridcontrol\MS Excel-Style Features\Selection Marker Demo" ImagePath="gridcontrol\MS Excel-Style Features\Selection Marker Demo\Images\SelectionMarkerDemo.png" IsNETCoreSupported="True"/>
+    <Sample Name="Hide Rows and Columns" Category ="MS Excel-Style Features" SourcePath="gridcontrol\MS Excel-Style Features\Hide Rows and Columns Demo" ImagePath="gridcontrol\MS Excel-Style Features\Hide Rows and Columns Demo\Images\HideRowsandColumnsDemo.png" IsNETCoreSupported="True"/>
+    <Sample Name="Split Pane" Category ="MS Excel-Style Features" SourcePath="gridcontrol\MS Excel-Style Features\Split Pane" ImagePath="gridcontrol\MS Excel-Style Features\Split Pane\Images\SplitterPane.png" IsNETCoreSupported="True"/>
+
+    <Sample Name="Copy-Paste" Category ="Editing" SourcePath="gridcontrol\Editing\Copy-Paste Demo" ImagePath="gridcontrol\Editing\Copy-Paste Demo\Images\Copy-PasteDemo.png" IsNETCoreSupported="False"/>
+    <Sample Name="Find-Replace" Category ="Editing" SourcePath="gridcontrol\Editing\Find-Replace Demo" ImagePath="gridcontrol\Editing\Find-Replace Demo\Images\Find-ReplaceDemo.png"/>
+    <Sample Name="Undo-Redo" Category ="Editing" SourcePath="gridcontrol\Editing\Undo-Redo Demo" ImagePath="gridcontrol\Editing\Undo-Redo Demo\Images\Undo-RedoDemo.png" IsNETCoreSupported="True"/>
+      
+    <Sample Name="Drag Column Header" Category ="Drag-and-Drop Support" SourcePath="gridcontrol\Drag-and-Drop Support\Drag Column Header Demo" ImagePath="gridcontrol\Drag-and-Drop Support\Drag Column Header Demo\Images\DragColumnHeaderDemo.png" IsNETCoreSupported="True"/>
+    <Sample Name="OLE Drag-and-Drop" Category ="Drag-and-Drop Support" SourcePath="gridcontrol\Drag-and-Drop Support\OLE Drag-and-Drop Demo" ImagePath="gridcontrol\Drag-and-Drop Support\OLE Drag-and-Drop Demo\Images\OLEDrag-and-DropDemo.png" IsNETCoreSupported="True"/>
+
+    <Sample Name="Print Grid" Category ="Printing" SourcePath="gridcontrol\Printing\Print Grid Demo" ImagePath="gridcontrol\Printing\Print Grid Demo\Images\PrintGridDemo.png" IsNETCoreSupported="True"/>
+    <Sample Name="Print To Fit" Category ="Printing" SourcePath="gridcontrol\Printing\Print To Fit Demo" ImagePath="gridcontrol\Printing\Print To Fit Demo\Images\PrintToFitDemo.png" IsNETCoreSupported="True"/>
+    <Sample Name="Print Page Layout" Category ="Printing" SourcePath="gridcontrol\Printing\Print Page Layout Demo" ImagePath="gridcontrol\Printing\Print Page Layout Demo\Images\PrintPageLayoutDemo.png" IsNETCoreSupported="True"/>
+    <Sample Name="Multi-Grid Printing" Category ="Printing" SourcePath="gridcontrol\Printing\Multi-Grid Printing" ImagePath="gridcontrol\Printing\Multi-Grid Printing\Images\Multi-GridPrinting.png"/>
+
+    <Sample Name="Serialization" Category ="Serialization" SourcePath="gridcontrol\Serialization\Serialization Demo" ImagePath="gridcontrol\Serialization\Serialization Demo\Images\SerializationDemo.png"/>
+    
+    <Sample Name="Localization" Category ="Localization" SourcePath="gridcontrol\Localization Samples\Localization Demo" ImagePath="gridcontrol\Localization Samples\Localization Demo\Images\LocalizationDemo.png"/>
+
+    <Sample Name="Virtual Importing" Category ="Importing" SourcePath="gridcontrol\Importing\Virtual Importing" ImagePath="gridcontrol\Importing\Virtual Importing\Images\Virtual_Import.png"/>
+
+    <Sample Name="Exporting" Category ="Exporting" SourcePath="gridcontrol\Exporting\Exporting Demo" ImagePath="gridcontrol\Exporting\Exporting Demo\Images\ExportingDemo.png" IsNETCoreSupported="True"/>
+
+    <Sample Name="Zooming" Category ="Zoom and Scroll" SourcePath="gridcontrol\Zoom and Scroll\Zooming Demo" ImagePath="gridcontrol\Zoom and Scroll\Zooming Demo\Images\ZoomingDemo.png" IsNETCoreSupported="True"/>
+    <Sample Name="ScrollBar" Category ="Zoom and Scroll" SourcePath="gridcontrol\Zoom and Scroll\ScrollBar Demo" ImagePath="gridcontrol\Zoom and Scroll\ScrollBar Demo\Images\ScrollBarDemo.png" IsNETCoreSupported="True"/>
+  </Product>
+
+  <Product Name="GridGroupingControl" Category="Grids" EnableSecondLevel="True">
+    <Sample Name="LINQ Group-By" Category ="Product Showcase" SourcePath="gridgroupingcontrol\Product Showcase\LINQ Group-By Demo" ImagePath="gridgroupingcontrol\Product Showcase\LINQ Group-By Demo\Images\LINQGroup-ByDemo.png"/>
+    <Sample Name="LINQ To SQL" Category ="Product Showcase" SourcePath="gridgroupingcontrol\Product Showcase\LINQ To SQL Demo" ImagePath="gridgroupingcontrol\Product Showcase\LINQ To SQL Demo\Images\LINQToSQLDemo.png"/>
+    
+    <Sample Name="Real-Time Update" Category ="Performance" SourcePath="gridgroupingcontrol\Performance\Real-Time Update Demo" ImagePath="gridgroupingcontrol\Performance\Real-Time Update Demo\Images\Real-TimeUpdateDemo.png"/>
+    <Sample Name="Engine Optimization" Category ="Performance" SourcePath="gridgroupingcontrol\Performance\Engine Optimization Demo" ImagePath="gridgroupingcontrol\Performance\Engine Optimization Demo\Images\EngineOptimizationDemo.png"/>
+    <Sample Name="Grouping Performance" Category ="Performance" SourcePath="gridgroupingcontrol\Performance\Grouping Performance Demo" ImagePath="gridgroupingcontrol\Performance\Grouping Performance Demo\Images\GroupingPerformanceDemo.png" IsNETCoreSupported="True"/>
+    <Sample Name="Market Simulation" Category ="Performance" SourcePath="gridgroupingcontrol\Performance\Market Simulation Demo" ImagePath="gridgroupingcontrol\Performance\Market Simulation Demo\Images\MarketSimulationDemo.png" IsNETCoreSupported="True"/>
+    <Sample Name="Manual Total Summary" Category ="Performance" SourcePath="gridgroupingcontrol\Performance\Manual Total Summary Demo" ImagePath="gridgroupingcontrol\Performance\Manual Total Summary Demo\Images\ManualTotalSummaryDemo.png"/>
+    
+    <Sample Name="Getting Started" Category ="Getting Started" SourcePath="gridgroupingcontrol\Getting Started\Getting Started Demo" ImagePath="gridgroupingcontrol\Getting Started\Getting Started Demo\Images\VSDemo.png"/>
+    <Sample Name="Synchronization" Category ="Getting Started" SourcePath="gridgroupingcontrol\Getting Started\Synchronization Demo" ImagePath="gridgroupingcontrol\Getting Started\Synchronization Demo\Images\SynchronizationDemo.png"/>
+    <Sample Name="Data Binding" Category ="Getting Started" SourcePath="gridgroupingcontrol\Getting Started\Data Binding Demo" ImagePath="gridgroupingcontrol\Getting Started\Data Binding Demo\Images\DataBindingDemo.png"/>
+    <Sample Name="Record Binding" Category ="Getting Started" SourcePath="gridgroupingcontrol\Getting Started\Record Binding Demo" ImagePath="gridgroupingcontrol\Getting Started\Record Binding Demo\Images\RecordBindingDemo.png" IsNETCoreSupported="True"/>
+        
+    <Sample Name="Strong-Typed Collection" Category ="Data Sources" SourcePath="gridgroupingcontrol\Data Sources\Strong-Typed Collection Demo" ImagePath="gridgroupingcontrol\Data Sources\Strong-Typed Collection Demo\Images\Strong-TypedCollectionDemo.png" IsNETCoreSupported="True"/>
+    <Sample Name="Nested Child-Collection" Category ="Data Sources" SourcePath="gridgroupingcontrol\Data Sources\Nested Child-Collection Demo" ImagePath="gridgroupingcontrol\Data Sources\Nested Child-Collection Demo\Images\NestedChild-CollectionDemo.png" IsNETCoreSupported="True"/>
+    <Sample Name="Dynamic Object Binding" Category ="Data Sources" SourcePath="gridgroupingcontrol\Data Sources\Dynamic Object Binding Demo" ImagePath="gridgroupingcontrol\Data Sources\Dynamic Object Binding Demo\Images\DynamicObjectBindingDemo.png" IsNETCoreSupported="True"/>
+    
+    <Sample Name="Related Master Details" Category ="Relation And Hierarchy" SourcePath="gridgroupingcontrol\Relation And Hierarchy\Related Master Details Demo" ImagePath="gridgroupingcontrol\Relation And Hierarchy\Related Master Details Demo\Images\RelatedMasterDetailsDemo.png" IsNETCoreSupported="True"/>	
+    <Sample Name="Master Detail Form" Category ="Relation And Hierarchy" SourcePath="gridgroupingcontrol\Relation And Hierarchy\Master Detail Form Demo" ImagePath="gridgroupingcontrol\Relation And Hierarchy\Master Detail Form Demo\Images\MasterDetailFormDemo.png" IsNETCoreSupported="True"/>
+    <Sample Name="Foreign-Key Reference" Category ="Relation And Hierarchy" SourcePath="gridgroupingcontrol\Relation And Hierarchy\Foreign-Key Reference Demo" ImagePath="gridgroupingcontrol\Relation And Hierarchy\Foreign-Key Reference Demo\Images\Foreign-KeyReferenceDemo.png" IsNETCoreSupported="True"/>
+    <Sample Name="List Item Reference" Category ="Relation And Hierarchy" SourcePath="gridgroupingcontrol\Relation And Hierarchy\List Item Reference Demo" ImagePath="gridgroupingcontrol\Relation And Hierarchy\List Item Reference Demo\Images\ListItemReferenceDemo.png" IsNETCoreSupported="True"/>
+    <Sample Name="Uniform Child List" Category ="Relation And Hierarchy" SourcePath="gridgroupingcontrol\Relation And Hierarchy\Uniform Child List Demo" ImagePath="gridgroupingcontrol\Relation And Hierarchy\Uniform Child List Demo\Images\UniformChildListDemo.png" IsNETCoreSupported="True"/>
+    <Sample Name="Self Referential Grid" Category ="Relation And Hierarchy" SourcePath="gridgroupingcontrol\Relation And Hierarchy\Self Referential Grid Demo" ImagePath="gridgroupingcontrol\Relation And Hierarchy\Self Referential Grid Demo\Images\SelfReferentialGridDemo.png"/>
+    <Sample Name="Hierarchy" Category ="Relation And Hierarchy" SourcePath="gridgroupingcontrol\Relation And Hierarchy\Hierarchy Demo" ImagePath="gridgroupingcontrol\Relation And Hierarchy\Hierarchy Demo\Images\HierarchyDemo.png"/>
+    <Sample Name="Hierarchy View" Category ="Relation And Hierarchy" SourcePath="gridgroupingcontrol\Relation And Hierarchy\Hierarchy View Demo" ImagePath="gridgroupingcontrol\Relation And Hierarchy\Hierarchy View Demo\Images\HierarchyViewDemo.png"/>
+    <Sample Name="Entity Framework" Category ="Relation And Hierarchy" SourcePath="gridgroupingcontrol\Relation And Hierarchy\Entity Framework Demo" ImagePath="gridgroupingcontrol\Relation And Hierarchy\Entity Framework Demo\Images\EntityFrameworkDemo.png"/>
+    <Sample Name="Employee Territory Order" Category ="Relation And Hierarchy" SourcePath="gridgroupingcontrol\Relation And Hierarchy\Employee Territory Order Demo" ImagePath="gridgroupingcontrol\Relation And Hierarchy\Employee Territory Order Demo\Images\EmployeeTerritoryOrderDemo.png"/>	
+      
+    <Sample Name="Grouping" Category ="Grouping"  SourcePath="gridgroupingcontrol\Grouping\Grouping Demo" ImagePath="gridgroupingcontrol\Grouping\Grouping Demo\Images\GroupingDemo.png"/>	
+    <Sample Name="Multi Column Grouping" Category ="Grouping" SourcePath="gridgroupingcontrol\Grouping\Multi Column Grouping Demo" ImagePath="gridgroupingcontrol\Grouping\Multi Column Grouping Demo\Images\MultiColumnGroupingDemo.png"/>
+    <Sample Name="Product Ratings" Category ="Grouping" SourcePath="gridgroupingcontrol\Grouping\Product Ratings Demo" ImagePath="gridgroupingcontrol\Grouping\Product Ratings Demo\Images\ProductRatingsDemo.png"/>
+    <Sample Name="Grouping Events" Category ="Grouping" SourcePath="gridgroupingcontrol\Grouping\Grouping Events Demo" ImagePath="gridgroupingcontrol\Grouping\Grouping Events Demo\Images\GroupingEventsDemo.png"/>
+    
+    <Sample Name="Sorting" Category ="Sorting" SourcePath="gridgroupingcontrol\Sorting\Sorting Demo" ImagePath="gridgroupingcontrol\Sorting\Sorting Demo\Images\SortingDemo.png"/>
+    <Sample Name="Multi Column Sorting" Category ="Sorting" SourcePath="gridgroupingcontrol\Sorting\Multi Column Sorting Demo" ImagePath="gridgroupingcontrol\Sorting\Multi Column Sorting Demo\Images\MultiColumnSortingDemo.png"/>
+    <Sample Name="Sort By Display Member" Category ="Sorting" SourcePath="gridgroupingcontrol\Sorting\Sort By Display Member Demo" ImagePath="gridgroupingcontrol\Sorting\Sort By Display Member Demo\Images\SortByDisplayMemberDemo.png" IsNETCoreSupported="True"/>
+    
+    <Sample Name="Getting Started" Category ="Summaries" SourcePath="gridgroupingcontrol\Summaries\Getting Started" ImagePath="gridgroupingcontrol\Summaries\Getting Started\Images\GettingStarted.png"/>	
+    <Sample Name="Nested-Table and Group Summary" Category ="Summaries" SourcePath="gridgroupingcontrol\Summaries\Nested-Table and Group Summary Demo" ImagePath="gridgroupingcontrol\Summaries\Nested-Table and Group Summary Demo\Images\Nested-TableandGroupSummaryDemo.png"/>
+    <Sample Name="Custom Summary" Category ="Summaries" SourcePath="gridgroupingcontrol\Summaries\Custom Summary Demo" ImagePath="gridgroupingcontrol\Summaries\Custom Summary Demo\Images\CustomSummaryDemo.png"/>
+    <Sample Name="Weighted Summary" Category ="Summaries" SourcePath="gridgroupingcontrol\Summaries\Weighted Summary Demo" ImagePath="gridgroupingcontrol\Summaries\Weighted Summary Demo\Images\WeightedSummaryDemo.png" IsNETCoreSupported="True"/>
+    <Sample Name="Caption Summary" Category ="Summaries" SourcePath="gridgroupingcontrol\Summaries\Caption Summary Demo" ImagePath="gridgroupingcontrol\Summaries\Caption Summary Demo\Images\CaptionSummaryDemo.png"/>
+    <Sample Name="Sort by Summary" Category ="Summaries" SourcePath="gridgroupingcontrol\Summaries\Sort by Summary Demo" ImagePath="gridgroupingcontrol\Summaries\Sort by Summary Demo\Images\SortbySummaryDemo.png"/>
+    
+    <Sample Name="Getting Started" Category ="Filters and Expressions" SourcePath="gridgroupingcontrol\Filters and Expressions\Getting Started" ImagePath="gridgroupingcontrol\Filters and Expressions\Getting Started\Images\GettingStarted.png"/>	
+    <Sample Name="Filter Bar" Category ="Filters and Expressions" SourcePath="gridgroupingcontrol\Filters and Expressions\Filter Bar Demo" ImagePath="gridgroupingcontrol\Filters and Expressions\Filter Bar Demo\Images\FilterBarDemo.png"/>
+    <Sample Name="MS Excel-Style Filter" Category ="Filters and Expressions" SourcePath="gridgroupingcontrol\Filters and Expressions\Optimized Excel Filter Demo" ImagePath="gridgroupingcontrol\Filters and Expressions\Optimized Excel Filter Demo\Images\OptimizedExcelFilterDemo.png" IsNETCoreSupported="True"/>
+    <Sample Name="Dynamic Filter" Category ="Filters and Expressions" SourcePath="gridgroupingcontrol\Filters and Expressions\Dynamic Filter Demo" ImagePath="gridgroupingcontrol\Filters and Expressions\Dynamic Filter Demo\Images\DynamicFilterDemo.png"/>
+    <Sample Name="Filter By DisplayMember" Category ="Filters and Expressions" SourcePath="gridgroupingcontrol\Filters and Expressions\Filter By DisplayMember Demo" ImagePath="gridgroupingcontrol\Filters and Expressions\Filter By DisplayMember Demo\Images\FilterByDisplayMemberDemo.png" IsNETCoreSupported="True"/>
+    <Sample Name="Expression Field" Category ="Filters and Expressions" SourcePath="gridgroupingcontrol\Filters and Expressions\Expression Field Demo" ImagePath="gridgroupingcontrol\Filters and Expressions\Expression Field Demo\Images\ExpressionFieldDemo.png"/>
+    
+      <Sample Name ="Editing" Category ="Editing" SourcePath="gridgroupingcontrol\Editing\Editing Demo" ImagePath ="gridgroupingcontrol\Editing\Editing Demo\Images\EditDemo.png" />
+
+    <Sample Name="Record Range Selection" Category ="Selection" SourcePath="gridgroupingcontrol\Selection\Record Range Selection Demo" ImagePath="gridgroupingcontrol\Selection\Record Range Selection Demo\Images\RecordRangeSelectionDemo.png"/>	
+    <Sample Name="Cell Range Selection" Category ="Selection" SourcePath="gridgroupingcontrol\Selection\Cell Range Selection Demo" ImagePath="gridgroupingcontrol\Selection\Cell Range Selection Demo\Images\CellRangeSelectionDemo.png"/>
+    
+    <Sample Name="Table Style" Category ="Styling and Formatting" SourcePath="gridgroupingcontrol\Styling and Formatting\Table Style Demo" ImagePath="gridgroupingcontrol\Styling and Formatting\Table Style Demo\Images\TableStyleDemo.png"/>	
+    <Sample Name="Column Styles" Category ="Styling and Formatting" SourcePath="gridgroupingcontrol\Styling and Formatting\Column Style Demo" ImagePath="gridgroupingcontrol\Styling and Formatting\Column Style Demo\Images\ColumnStyleDemo.png"/>	
+    <Sample Name="Group Style" Category ="Styling and Formatting" SourcePath="gridgroupingcontrol\Styling and Formatting\Group Style Demo" ImagePath="gridgroupingcontrol\Styling and Formatting\Group Style Demo\Images\GroupStyleDemo.png"/>
+    <Sample Name="Record Style" Category ="Styling and Formatting" SourcePath="gridgroupingcontrol\Styling and Formatting\Record Style Demo" ImagePath="gridgroupingcontrol\Styling and Formatting\Record Style Demo\Images\RecordStyleDemo.png"/>
+    <Sample Name="Visual Styles" Category ="Styling and Formatting" SourcePath="gridgroupingcontrol\Styling and Formatting\Skin Customization Demo" ImagePath="gridgroupingcontrol\Styling and Formatting\Skin Customization Demo\Images\SkinCustomizationDemo.png"/>	
+    <Sample Name="Conditional Formatting" Category ="Styling and Formatting" SourcePath="gridgroupingcontrol\Styling and Formatting\Conditional Formatting Demo" ImagePath="gridgroupingcontrol\Styling and Formatting\Conditional Formatting Demo\Images\ConditionalFormattingDemo.png"/>
+    <Sample Name="Conditional Data Bars" Category ="Styling and Formatting" SourcePath="gridgroupingcontrol\Styling and Formatting\Conditional Data Bars" ImagePath="gridgroupingcontrol\Styling and Formatting\Conditional Data Bars\Images\DataBars.png"/>
+    <Sample Name="Dynamic Formatting" Category ="Styling and Formatting" SourcePath="gridgroupingcontrol\Styling and Formatting\Dynamic Formatting Demo" ImagePath="gridgroupingcontrol\Styling and Formatting\Dynamic Formatting Demo\Images\DynamicFormattingDemo.png"/>
+    <Sample Name="Cell Formatting" Category ="Styling and Formatting" SourcePath="gridgroupingcontrol\Styling and Formatting\Cell Formatting Demo" ImagePath="gridgroupingcontrol\Styling and Formatting\Cell Formatting Demo\Images\CellFormattingDemo.png" IsNETCoreSupported="True"/>
+    <Sample Name="Table Indent Formatting" Category ="Styling and Formatting" SourcePath="gridgroupingcontrol\Styling and Formatting\Table Indent Formatting Demo" ImagePath="gridgroupingcontrol\Styling and Formatting\Table Indent Formatting Demo\Images\TableIndentFormattingDemo.png"  IsNETCoreSupported="True"/>
+    <Sample Name="Custom Cell Range" Category ="Styling and Formatting" SourcePath="gridgroupingcontrol\Styling and Formatting\Custom Cell Range Demo" ImagePath="gridgroupingcontrol\Styling and Formatting\Custom Cell Range Demo\Images\CustomCellRangeDemo.png"/>
+    <Sample Name="Error Provider" Category ="Styling and Formatting" SourcePath="gridgroupingcontrol\Styling and Formatting\Error Provider Demo" ImagePath="gridgroupingcontrol\Styling and Formatting\Error Provider Demo\Images\ErrorProviderDemo.png" IsNETCoreSupported="True"/>
+      
+    <Sample Name="Cell Comment Tip" Category ="Comment Tip" SourcePath="gridgroupingcontrol\Comment Tip\Cell Comment Tip" ImagePath="gridgroupingcontrol\Comment Tip\Cell Comment Tip\Images\Excel-LikeCellCommentTipDemo.png"/>
+        
+    <Sample Name="Custom Cell Type" Category ="Customization" SourcePath="gridgroupingcontrol\Customization\Custom Cell Type Demo" ImagePath="gridgroupingcontrol\Customization\Custom Cell Type Demo\Images\CustomCellTypeDemo.png"/>
+    <Sample Name="Custom Field Type" Category ="Customization" SourcePath="gridgroupingcontrol\Customization\Custom Field Type Demo" ImagePath="gridgroupingcontrol\Customization\Custom Field Type Demo\Images\CustomFieldTypeDemo.png" IsNETCoreSupported="True"/>
+
+    <Sample Name="Table Options" Category ="Grouping Grid Options" SourcePath="gridgroupingcontrol\Grouping Grid Options\Table Options Demo" ImagePath="gridgroupingcontrol\Grouping Grid Options\Table Options Demo\Images\TableOptionsDemo.png"/>
+    <Sample Name="Top-Level Group Options" Category ="Grouping Grid Options" SourcePath="gridgroupingcontrol\Grouping Grid Options\Top-Level-Group Options Demo" ImagePath="gridgroupingcontrol\Grouping Grid Options\Top-Level-Group Options Demo\Images\Top-Level-GroupOptionsDemo.png"/>
+    <Sample Name="Child-Group Options" Category ="Grouping Grid Options" SourcePath="gridgroupingcontrol\Grouping Grid Options\Child-Group Options Demo" ImagePath="gridgroupingcontrol\Grouping Grid Options\Child-Group Options Demo\Images\Child-GroupOptionsDemo.png"/>
+    <Sample Name="Nested-Table Group Options" Category ="Grouping Grid Options" SourcePath="gridgroupingcontrol\Grouping Grid Options\Nested-Table Group Options Demo" ImagePath="gridgroupingcontrol\Grouping Grid Options\Nested-Table Group Options Demo\Images\Nested-TableGroupOptionsDemo.png"/>
+    
+    <Sample Name="Group Customization" Category ="Layout Customization" SourcePath="gridgroupingcontrol\Layout Customization\Group Customization Demo" ImagePath="gridgroupingcontrol\Layout Customization\Group Customization Demo\Images\GroupCustomizationDemo.png"/>
+    <Sample Name="Stacked Headers" Category ="Layout Customization" SourcePath="gridgroupingcontrol\Layout Customization\Stacked Headers Demo" ImagePath="gridgroupingcontrol\Layout Customization\Stacked Headers Demo\Images\StackedHeadersDemo.png"/>
+    <Sample Name="Field Chooser" Category ="Layout Customization" SourcePath="gridgroupingcontrol\Layout Customization\Field Chooser Demo" ImagePath="gridgroupingcontrol\Layout Customization\Field Chooser Demo\Images\FieldChooserDemo.png"/>
+    <Sample Name="Record Customization" Category ="Layout Customization" SourcePath="gridgroupingcontrol\Layout Customization\Record Customization Demo" ImagePath="gridgroupingcontrol\Layout Customization\Record Customization Demo\Images\RecordCustomizationDemo.png"/>
+    <Sample Name="Frozen Column" Category ="Layout Customization" SourcePath="gridgroupingcontrol\Layout Customization\Frozen Column Demo" ImagePath="gridgroupingcontrol\Layout Customization\Frozen Column Demo\Images\FrozenColumnDemo.png" IsNETCoreSupported="True"/>
+    <Sample Name="Resizable Rows" Category ="Layout Customization" SourcePath="gridgroupingcontrol\Layout Customization\Resizable Rows Demo" ImagePath="gridgroupingcontrol\Layout Customization\Resizable Rows Demo\Images\ResizableRowsDemo.png"/>
+    <Sample Name="Cut-Copy-Paste" Category ="Layout Customization" SourcePath="gridgroupingcontrol\Layout Customization\Cut-Copy-Paste Demo" ImagePath="gridgroupingcontrol\Layout Customization\Cut-Copy-Paste Demo\Images\Cut-Copy-PasteDemo.png" IsNETCoreSupported="True"/>
+    <Sample Name="Find-Replace" Category ="Layout Customization" SourcePath="gridgroupingcontrol\Layout Customization\Find-Replace Demo" ImagePath="gridgroupingcontrol\Layout Customization\Find-Replace Demo\Images\Find-ReplaceDemo.png" IsNETCoreSupported="True"/>
+      
+    <Sample Name="Elements View" Category ="Grouping Architecture" SourcePath="gridgroupingcontrol\Grouping Architecture\Elements View Demo" ImagePath="gridgroupingcontrol\Grouping Architecture\Elements View Demo\Images\ElementsViewDemo.png"/>	
+    <Sample Name="Current Element Access" Category ="Grouping Architecture" SourcePath="gridgroupingcontrol\Grouping Architecture\Current Element Access Demo" ImagePath="gridgroupingcontrol\Grouping Architecture\Current Element Access Demo\Images\CurrentElementAccessDemo.png"/>
+    <Sample Name="Table Control Events" Category ="Grouping Architecture" SourcePath="gridgroupingcontrol\Grouping Architecture\Table Control Events Demo" ImagePath="gridgroupingcontrol\Grouping Architecture\Table Control Events Demo\Images\TableControlEventsDemo.png"/>
+    <Sample Name="Grouping Engine Events" Category ="Grouping Architecture" SourcePath="gridgroupingcontrol\Grouping Architecture\Grouping Engine Events Demo" ImagePath="gridgroupingcontrol\Grouping Architecture\Grouping Engine Events Demo\Images\GroupingEngineEventsDemo.png"/>
+    
+    <Sample Name="XML Serialization" Category ="Serialization" SourcePath="gridgroupingcontrol\Serialization\XML Serialization Demo" ImagePath="gridgroupingcontrol\Serialization\XML Serialization Demo\Images\XMLSerializationDemo.png"/>	
+    <Sample Name="Employee View" Category ="Serialization" SourcePath="gridgroupingcontrol\Serialization\Employee View Demo" ImagePath="gridgroupingcontrol\Serialization\Employee View Demo\Images\EmployeeViewDemo.png"/>
+      
+    <Sample Name="Flat Grid" Category ="Printing" SourcePath="gridgroupingcontrol\Printing\Flat Grid Demo" ImagePath="gridgroupingcontrol\Printing\Flat Grid Demo\Images\FlatGridDemo.png"/>
+    <Sample Name="Hierarchical Grid" Category ="Printing" SourcePath="gridgroupingcontrol\Printing\Hierarchical Grid Demo" ImagePath="gridgroupingcontrol\Printing\Hierarchical Grid Demo\Images\HierarchicalGridDemo.png"/>
+    
+    <Sample Name="Excel Exporting" Category ="Exporting"  SourcePath="gridgroupingcontrol\Exporting\Excel Exporting Demo" ImagePath="gridgroupingcontrol\Exporting\Excel Exporting Demo\Images\ExcelExporting.png"/>
+    <Sample Name="PDF Export" Category ="Exporting" SourcePath="gridgroupingcontrol\Exporting\PDF Export Demo" ImagePath="gridgroupingcontrol\Exporting\PDF Export Demo\Images\PDFExportDemo.png"/>
+    <Sample Name="Word Converter" Category ="Exporting" SourcePath="gridgroupingcontrol\Exporting\Word Converter Demo" ImagePath="gridgroupingcontrol\Exporting\Word Converter Demo\Images\WordConverterDemo.png"/>
+    
+    <Sample Name="Localization" Category ="Localization Samples" SourcePath="gridgroupingcontrol\Localization Samples\Localization Demo" ImagePath="gridgroupingcontrol\Localization Samples\Localization Demo\Images\LocalizationDemo.png"/>	
+    <Sample Name="Enum Localization" Category ="Localization Samples" SourcePath="gridgroupingcontrol\Localization Samples\Enum Localization Demo" ImagePath="gridgroupingcontrol\Localization Samples\Enum Localization Demo\Images\EnumLocalizationDemo.png"/>
+      
+    <Sample Name="Zooming" Category ="Zooming" SourcePath="gridgroupingcontrol\Zooming\Zooming Demo" ImagePath="gridgroupingcontrol\Zooming\Zooming Demo\Images\ZoomingDemo.png" IsNETCoreSupported="True"/>
+  </Product>
+
+  <Product Name="Grid List Control" Category="Grids" EnableSecondLevel="False">
+    <Sample Name="Getting Started" SourcePath="gridcontrol\Grid List Control\Getting Started" ImagePath="gridcontrol\Grid List Control\Getting Started\Images\GettingStarted.png" IsNETCoreSupported="True"/>
+    <Sample Name="Customization" SourcePath="gridcontrol\Grid List Control\Customization Demo" ImagePath="gridcontrol\Grid List Control\Customization Demo\Images\CustomizationDemo.png"/>
+    <Sample Name="Drop-Down Grid" SourcePath="gridcontrol\Grid List Control\Drop-Down Grid Demo" ImagePath="gridcontrol\Grid List Control\Drop-Down Grid Demo\Images\Drop-DownGridDemo.png"/>
+  </Product>
+  
+  <Product Name="Grouping" Category="Grids" EnableSecondLevel="True">
+    <Sample Name="Custom Summary" Category ="Grouping" SourcePath="grouping\Custom Summary Demo" ImagePath="grouping\Custom Summary Demo\Images\CustomSummaryDemo.png"/>
+    <Sample Name="Foreign-Key Reference" Category ="Grouping" SourcePath="grouping\Foreign-Key Reference Demo" ImagePath="grouping\Foreign-Key Reference Demo\Images\Foreign-KeyReferenceDemo.png" IsNETCoreSupported="False"/>
+    <Sample Name="Grouping Tutorial" Category ="Grouping" SourcePath="grouping\Grouping Tutorial" ImagePath="grouping\Grouping Tutorial\Images\GroupingTutorial.png" IsNETCoreSupported="True"/>
+    <Sample Name="Grouping With Data Grid" Category ="Grouping" SourcePath="grouping\Grouping With Data Grid Demo" ImagePath="grouping\Grouping With Data Grid Demo\Images\GroupingWithDataGridDemo.png" IsNETCoreSupported="False"/>
+    <Sample Name="List-Item Reference" Category ="Grouping" SourcePath="grouping\List-Item Reference Demo" ImagePath="grouping\List-Item Reference Demo\Images\List-ItemReferenceDemo.png"/>
+    <Sample Name="Manual Relations" Category ="Grouping" SourcePath="grouping\Manual Relations Demo" ImagePath="grouping\Manual Relations Demo\Images\ManualRelationsDemo.png"/>
+    <Sample Name="Random Test" Category ="Grouping" SourcePath="grouping\Random Test Demo" ImagePath="grouping\Random Test Demo\Images\RandomTestDemo.png" IsNETCoreSupported="True"/>
+    <Sample Name="Strong-Typed Collection" Category ="Grouping" SourcePath="grouping\Strong-Typed Collection Demo" ImagePath="grouping\Strong-Typed Collection Demo\Images\Strong-TypedCollectionDemo.png"/>
+  </Product>
+  
+  <Product Name="Pivot Grid" Category="Grids" EnableSecondLevel="True">
+		<Sample Name="Getting Started" Category="Getting Started" IsNETCoreSupported="True"
+				SourcePath="pivotgrid\Getting Started\Getting Started Demo" 
+				ImagePath="pivotgrid\Getting Started\Getting Started Demo\Images\PivotGridDemo.png"/>
+		<Sample Name="Customization" Category="Product Showcase" IsNETCoreSupported="True"
+				SourcePath="pivotgrid\Product Showcase\Customization Demo" 
+				ImagePath="pivotgrid\Product Showcase\Customization Demo\Images\PivotalChartDemo.png"/>
+	    <Sample Name="Field Caption" Category="Product Showcase" SourcePath="pivotgrid\Product Showcase\Field Caption" IsNETCoreSupported="True"
+				ImagePath="pivotgrid\Product Showcase\Field Caption\Images\FieldCaption.png"/>
+		<Sample Name="RowPivotsOnly" Category="Product Showcase" IsNETCoreSupported="True"
+				SourcePath="pivotgrid\Product Showcase\RowPivotsOnly Demo" 
+				ImagePath="pivotgrid\Product Showcase\RowPivotsOnly Demo\Images\Capture.png"/>		
+		<Sample Name="Asynchronous Data Loading" Category="Product Showcase" IsNETCoreSupported="True"
+				SourcePath="pivotgrid\Product Showcase\Asynchronous Data Demo" 
+				ImagePath="pivotgrid\Product Showcase\Asynchronous Data Demo\Images\asynload.png"/>
+		<Sample Name="Cell Selection" Category="Selection" IsNETCoreSupported="True"
+				SourcePath="pivotgrid\Selection\Cell Selection Demo" 
+				ImagePath="pivotgrid\Selection\Cell Selection Demo\Images\CellSelectionDemo.png"/>				
+		<Sample Name="Conditional Formatting" Category="Appearance" IsNETCoreSupported="True"
+				SourcePath="pivotgrid\Appearance\Conditional Formatting Demo" 
+				ImagePath="pivotgrid\Appearance\Conditional Formatting Demo\Images\ConditionalFormatDemo.png"/>
+		<Sample Name="Hyperlink Cell" Category="Appearance" IsNETCoreSupported="True"
+				SourcePath="pivotgrid\Appearance\Hyperlink Cell Demo" 
+				ImagePath="pivotgrid\Appearance\Hyperlink Cell Demo\Images\HyperlinkCellDemo.png"/>
+		<Sample Name="Visual Styles" Category="Appearance" IsNETCoreSupported="True"
+				SourcePath="pivotgrid\Appearance\Visual Styles Demo" 
+				ImagePath="pivotgrid\Appearance\Visual Styles Demo\Images\VisualStyleDemo.png"/>		
+		<Sample Name="Tooltip" Category="Appearance" IsNETCoreSupported="True"
+				SourcePath="pivotgrid\Appearance\ToolTip Demo" 
+				ImagePath="pivotgrid\Appearance\ToolTip Demo\Images\ToolTipDemo.png"/>
+		<Sample Name="Group Bar" Category="Group Bar" IsNETCoreSupported="True"
+				SourcePath="pivotgrid\Group Bar\Group Bar Demo" 
+				ImagePath="pivotgrid\Group Bar\Group Bar Demo\Images\GroupingBarDemo.png"/>
+		<Sample Name="Editing" Category="Interactive Features" IsNETCoreSupported="True"
+				SourcePath="pivotgrid\Interactive Features\Editing Demo" 
+				ImagePath="pivotgrid\Interactive Features\Editing Demo\Images\EditingDemo.png"/>
+		<Sample Name="Updating" Category="Interactive Features" IsNETCoreSupported="True"
+				SourcePath="pivotgrid\Interactive Features\Updating Demo" 
+				ImagePath="pivotgrid\Interactive Features\Updating Demo\Images\UpdatingDemo.png"/>
+		<Sample Name="Serialization" Category="Serialization" IsNETCoreSupported="True"
+				SourcePath="pivotgrid\Serialization\Serialization Demo" 
+				ImagePath="pivotgrid\Serialization\Serialization Demo\Images\Serialization.png"/>		
+		<Sample Name="Exporting" Category="Exporting" IsNETCoreSupported="True"
+				SourcePath="pivotgrid\Exporting\Exporting Demo" 
+				ImagePath="pivotgrid\Exporting\Exporting Demo\Images\ExportDemo.png"/>			
+		<Sample Name="Printing" Category="Printing" IsNETCoreSupported="True"
+				SourcePath="pivotgrid\Printing\Printing Demo" 
+				ImagePath="pivotgrid\Printing\Printing Demo\Images\PivotPrintDemo.png"/>
+		<Sample Name="Localization" Category="Localization" IsNETCoreSupported="True"
+				SourcePath="pivotgrid\Localization\Localization using Satellite Assemblies" 
+				ImagePath="pivotgrid\Localization\Localization using Satellite Assemblies\Images\LocalizationDemo.png"/>	
+	</Product>
+
+ <!--End of Region Grids--> 
+
+
+</Products>
