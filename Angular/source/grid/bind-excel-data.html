@@ -1,0 +1,105 @@
+<div class="control-section">
+  <div style="height: 100%; overflow: auto">
+
+<div class="total-record-count">
+    <button
+        ejs-button
+        cssClass="e-outline bind-excel-btn"
+        iconCss="e-icons e-export-xls"
+        (click)="openExcelDialog()">
+        Import from Excel
+    </button>
+</div>
+ <ejs-dialog
+    #excelDialog
+    header="Import from Excel"
+    [visible]="isExcelDialogOpen"
+    [showCloseIcon]="true"
+    [isModal]="true"
+    target="body"
+    width="450px"
+    (beforeOpen)="onBeforeOpen($event)"
+    (close)="handleExcelDialogCancel()">
+
+    <ng-template #content>
+        <div class="excel-dialog-content">
+            <div class="dialog-info">
+                <p style="margin: 0 0 16px 0; color: #666; font-size: 13px;">Select an Excel file to bind data to the grid.</p>
+            </div>
+
+            <div class="uploader-wrapper">
+                <ejs-uploader
+                    #excelUploader
+                    id="uploadFiles"
+                    [allowedExtensions]="'.*'"
+                    [asyncSettings]="asyncUploadSettings"
+                    (success)="onUploadSuccess($event)"
+                    (removing)="onUploadRemove($event)">
+                </ejs-uploader>
+            </div>
+        </div>
+    </ng-template>
+
+    <ng-template #footerTemplate>
+        <div class="dialog-footer">
+            <button
+                class="e-btn"
+                type="button"
+                (click)="handleExcelDialogCancel()">
+                Cancel
+            </button>
+
+            <button
+                class="e-btn e-primary"
+                type="button"
+                [disabled]="!excelFile"
+                (click)="handleExcelBind()">
+                OK
+            </button>
+        </div>
+    </ng-template>
+ </ejs-dialog>
+  
+   <ejs-grid
+    #grid
+    id="grid"
+    [dataSource]="gridData"
+    [allowFiltering]="true"
+    [filterSettings]="filterOptions"
+    [allowSorting]="true"
+    [enableInfiniteScrolling]="true"
+    [pageSettings]="pageSettings"
+    [allowExcelExport]="true"
+    [allowPdfExport]="true"
+    [allowSelection]="true"
+    height="400"
+    width='880'
+    clipMode='EllipsisWithTooltip'>
+</ejs-grid>
+    
+</div>
+<div id="action-description">
+    <p>This sample demonstrates how to import data from an Excel file and bind it to the Grid.</p>
+</div>
+<div id="description">
+    <p>
+        The <strong>Import from Excel</strong> button opens a dialog that uses the <code>Uploader</code> component to select an Excel file. Clicking <strong>OK</strong> reads the file and binds its data to the Grid.
+    </p>
+    <p>
+        <strong>Note:</strong> In this demo, the Uploader is configured with two service URLs for saving and removing files. This setup ensures that Excel file names containing spaces are validated before the file is imported.
+    </p>
+    <p> The selected file is processed on the client using the <code>xlsx</code> library. The worksheet data is converted to JSON and applied to the Grid through
+        <code><a target="_blank" className="code" href="https://ej2.syncfusion.com/angular/documentation/api/grid/index-default#changedatasource">changeDataSource</a></code>.
+        Once imported the data can then be sorted, and filtered using the enabled Grid features.
+    </p>
+    <p>
+        <strong>Injecting Module:</strong>
+    </p>
+    <p>
+        Grid features are provided through individual modules. To enable filtering, sorting, and infinite scrolling, inject the <code>FilterService</code>, <code>SortService</code>, <code>ToolbarService</code>, and <code>InfiniteScrollService</code> into the component providers.
+    </p>
+    <p> More information on importing data into the Grid can be found in the <a target="_blank" href="https://ej2.syncfusion.com/angular/documentation/grid/data-binding"> data binding documentation</a>.
+    </p>
+    <p> Looking for the full Angular Data Grid component overview, features, pricing, and documentation? Visit our <a target="_blank" href="https://www.syncfusion.com/angular-components/angular-data-grid"> Angular Data Grid component</a> page.
+    </p>
+</div>

@@ -1,0 +1,27 @@
+/* Dialog Styling */
+
+.excel-dialog-content {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.dialog-footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+
+.total-record-count {
+    margin-bottom: 10px;
+}
+
+/* Control Section */
+:host ::ng-deep .control-section {
+  margin-top: 20px;
+}
+
+:host ::ng-deep .total-record-count {
+  margin-bottom: 16px;
+}
