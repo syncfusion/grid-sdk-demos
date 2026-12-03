@@ -1,0 +1,985 @@
+<?xml version="1.0" encoding="UTF-8"?>
+ 
+  <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/grid/adaptive-layout/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/grid/advance-export/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/grid/advanced-filter/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/grid/aggregate/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/grid/auto-wrap/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/grid/batch-editing/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/grid/cell-editing/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/grid/chart/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/grid/checkbox-selection/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/grid/clipboard/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/grid/column-chooser/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/grid/column-menu/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/grid/column-resize/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/grid/column-spanning/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/grid/column-temp/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/grid/column-template/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/grid/command-column/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/grid/conditional-row-selection/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/grid/context-menu/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/grid/custom-binding/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/grid/default/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/grid/detail-temp/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/grid/detail-template-export/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/grid/detail-template/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/grid/dialog-editing/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/grid/dialog-temp/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/grid/dialog-template/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/grid/dom-virtualization/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/grid/drag-and-drop-within-grid/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/grid/empty-record-template/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/grid/enable-rtl/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/grid/export/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/grid/filter-menu/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/grid/filter-template/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/grid/filtering/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/grid/flexible-data/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/grid/foreign-key/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/grid/formula-cell/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/grid/frozen-api/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/grid/frozen-rows-columns/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/grid/grid-lines/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/grid/grid-overview/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/grid/group-caption-aggregate/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/grid/grouping/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/grid/header-template/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/grid/hierarchy-grid/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/grid/infinite-scrolling/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/grid/inline-editing/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/grid/keyboard-navigation/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/grid/lazy-load-grouping-with-infinite-scrolling/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/grid/lazy-load-grouping-with-paging/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/grid/lazy-load-grouping-with-virtual-scrolling/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/grid/live-data/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/grid/loading-animation/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/grid/local-data/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/grid/master-details-export/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/grid/master-details/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/grid/multiple-export/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/grid/paging/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/grid/pinned-rows/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/grid/print/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/grid/product-catalog/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/grid/reactive-aggregate/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/grid/remote-data/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/grid/reorder/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/grid/row-drag-and-drop/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/grid/row-height/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/grid/row-number/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/grid/row-spanning-api/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/grid/row-spanning/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/grid/row-temp/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/grid/row-template/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/grid/scrolling/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/grid/searching/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/grid/selection-api/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/grid/selection/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/grid/show-hide/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/grid/sorting/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/grid/stacked-header/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/grid/sticky-header/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/grid/url-temp/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/grid/virtual-scrolling/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/pivot-table/aggregation/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/pivot-table/calculated-field/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/pivot-table/cell-template/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/pivot-table/classic-layout/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/pivot-table/conditional-formatting/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/pivot-table/custom-sorting/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/pivot-table/default/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/pivot-table/defer-update/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/pivot-table/Drill-Down/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/pivot-table/drill-options/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/pivot-table/drill-through/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/pivot-table/dynamic-binding/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/pivot-table/editing/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/pivot-table/exporting/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/pivot-table/external-binding/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/pivot-table/external-data-based-filtering/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/pivot-table/field-list/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/pivot-table/filtering/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/pivot-table/grid-configuration/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/pivot-table/grouping-bar/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/pivot-table/grouping/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/pivot-table/heat-map/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/pivot-table/hyper-link/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/pivot-table/keyboard-navigation/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/pivot-table/label-filtering/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/pivot-table/live-data/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/pivot-table/local/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/pivot-table/olap/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/pivot-table/overview/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/pivot-table/paging/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/pivot-table/performance/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/pivot-table/pivot-chart-fieldlist/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/pivot-table/pivot-chart/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/pivot-table/pivot-table-exporting/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/pivot-table/remote/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/pivot-table/right-to-left/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/pivot-table/selection/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/pivot-table/server-side-aggregation/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/pivot-table/sorting/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/pivot-table/sparkline/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/pivot-table/summary-customization/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/pivot-table/tabular-layout/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/pivot-table/toolbar/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/pivot-table/value-filtering/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/pivot-table/value-sorting/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/pivot-table/virtual-scrolling/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/tree-grid/adaptive/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/tree-grid/aggregate/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/tree-grid/autowrap/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/tree-grid/batch-edit/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/tree-grid/cell-edit/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/tree-grid/cell-edittype/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/tree-grid/cellalignment/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/tree-grid/checkbox-column/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/tree-grid/checkbox-selection/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/tree-grid/clipboard/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/tree-grid/column-chooser/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/tree-grid/columnformatting/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/tree-grid/columnmenu/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/tree-grid/columntemplate/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/tree-grid/commandcolumn/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/tree-grid/conditionalformatting/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/tree-grid/contextmenu/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/tree-grid/custom-aggregate/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/tree-grid/custom-binding/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/tree-grid/custom-contextmenu/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/tree-grid/default-scrolling/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/tree-grid/default/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/tree-grid/dialogediting/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/tree-grid/dom-virtualization/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/tree-grid/drag-drop/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/tree-grid/dragdrop-between-treegrid/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/tree-grid/edittemplate/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/tree-grid/empty-record-template/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/tree-grid/events/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/tree-grid/export/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/tree-grid/filtering/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/tree-grid/filtermenu/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/tree-grid/frozen-api/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/tree-grid/frozencolumn/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/tree-grid/gridlines/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/tree-grid/headertemplate/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/tree-grid/infinite-scrolling/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/tree-grid/inline-editing/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/tree-grid/keyboard/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/tree-grid/livedata/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/tree-grid/loading-animation/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/tree-grid/localdata/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/tree-grid/lock-row/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/tree-grid/overview/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/tree-grid/paging-api/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/tree-grid/paging/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/tree-grid/print/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/tree-grid/remotedata/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/tree-grid/remotevirtual/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/tree-grid/reorder/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/tree-grid/resizing/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/tree-grid/restaurant-menu/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/tree-grid/row-spanning/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/tree-grid/row-template/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/tree-grid/rowheight/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/tree-grid/rowhover/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/tree-grid/search/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/tree-grid/selection-api/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/tree-grid/selection/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/tree-grid/selfreference/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/tree-grid/showhide/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/tree-grid/sorting-api/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/tree-grid/sorting/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/tree-grid/stackedheader/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/tree-grid/stickyheader/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/tree-grid/toolbar-template/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/tree-grid/usecase/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+   <url>
+   <loc>https://ej2.syncfusion.com/vue/demos/newWindowSamples/tree-grid/virtual-scrolling/index.html</loc>
+   <lastmod>2026-11-16</lastmod>
+   </url>
+  
+  </urlset>

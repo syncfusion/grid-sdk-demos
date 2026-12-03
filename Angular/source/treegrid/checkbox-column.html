@@ -1,0 +1,83 @@
+<div class="control-section">
+    <div class="content-wrapper">
+        <div class="checkboxprop">
+            <div class="checkboxmode">
+                <span>Hierarchy Checkbox Mode</span>
+                <div class="checkboxmode">
+                    <ejs-dropdownlist id="hierarchyModes" tabindex="1" width="180px" [dataSource]="hierarchyModeData"
+                        [fields]="hierarchyModeFields" value="Self" (change)="hierarchyModeChange($event)">
+                    </ejs-dropdownlist>
+                </div>
+            </div>
+        </div>
+        <ejs-treegrid #treegrid id="TreeGrid" aria-label="Tree Grid" [dataSource]="data" childMapping="subTasks"
+            [treeColumnIndex]="1" [toolbar]="toolbarOptions" [allowFiltering]="true" [height]="380" [editSettings]='editSettings'
+            [hierarchyCheckboxMode]="hierarchyCheckboxMode">
+            <e-columns>
+                <e-column field="taskID" [visible]="false" [isPrimaryKey]="true">
+                </e-column>
+                <e-column field="taskName" headerText="Task Name" width="270" [showCheckbox]="true">
+                </e-column>
+                <e-column field="assignee" headerText="Employee" width="180">
+                </e-column>
+                <e-column field="designation" headerText="Designation" width="220">
+                </e-column>
+                <e-column field="priority" headerText="Priority" width="140">
+                </e-column>
+                <e-column field="status" headerText="Status" width="120">
+                <ng-template #template let-data>
+                <span
+                [class]="'status-badge ' + getStatusClass(data.status)">
+                {{ data.status }}
+                </span>
+                </ng-template>
+                </e-column>
+                <e-column field="progress" headerText="Progress" width="120" textAlign="Right">
+                </e-column>
+            </e-columns>
+        </ejs-treegrid>
+    </div>
+</div>
+<div id="action-description">
+<p>
+    This sample demonstrates hierarchical checkbox selection in the TreeGrid
+    using the <code>hierarchyCheckboxMode</code> property.
+</p>
+</div>
+<div id="description">
+    <p>
+        Checkboxes are displayed in the Tree Grid tree column by enabling the
+        <code><a target="_blank" class="code"
+            href="https://ej2.syncfusion.com/angular/documentation/api/treegrid/treegridcolumn#showcheckbox">showCheckbox</a></code>
+        property. The checkbox selection behavior across hierarchical records is controlled through the
+        <code><a target="_blank" class="code"
+            href="https://ej2.syncfusion.com/angular/documentation/api/treegrid/#hierarchycheckboxmode">hierarchyCheckboxMode</a></code>
+        property.
+    </p>
+
+    <p>
+        In <strong>self</strong> mode, selecting a checkbox affects only the clicked row.
+        In <strong>hierarchy</strong> mode, selecting a parent row automatically selects all its child rows, and changes made to child rows are reflected in their parent rows.
+        The <strong>filteredHierarchy</strong> mode behaves similarly to hierarchy mode but applies selection only to the rows currently visible after filtering or searching.
+    </p>
+
+    <p>
+        On touch-enabled devices, checkboxes can be selected or cleared by tapping them directly.
+    </p>
+
+    <p>
+        More information on checkbox column can be found in this
+        <a target="_blank"
+            href="https://ej2.syncfusion.com/angular/documentation/treegrid/columns/columns#checkbox-column">
+            documentation section</a>.
+    </p>
+
+    <p>
+        Looking for the full Angular Tree Grid component overview, features, pricing, and documentation?
+        Visit our
+        <a target="_blank"
+            href="https://www.syncfusion.com/angular-components/angular-tree-grid">
+            Angular Tree Grid component</a>
+        page.
+    </p>
+</div>

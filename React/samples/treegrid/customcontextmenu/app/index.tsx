@@ -1,0 +1,93 @@
+import { createRoot } from 'react-dom/client';
+import * as ReactDOM from 'react-dom';
+import * as React from 'react';
+import { TreeGridComponent, ColumnsDirective, ColumnDirective, Page, Inject, Edit,
+  Toolbar, ContextMenu, Sort } from '@syncfusion/ej2-react-treegrid';
+import { ContextMenuItemModel, EditSettingsModel } from '@syncfusion/ej2-react-grids';
+import { sampleData } from '../data';
+import { SampleBase } from './sample-base';
+import { getValue, isNullOrUndefined } from '@syncfusion/ej2-base';
+import { BeforeOpenCloseEventArgs } from '@syncfusion/ej2-react-inputs';
+import { MenuEventArgs } from '@syncfusion/ej2-react-navigations'
+
+export class CustomContextMenu extends SampleBase<{}, {}> {
+
+  public treegridObj: TreeGridComponent;
+
+  public editSettings: EditSettingsModel  = { allowEditing: true, allowAdding: true, allowDeleting: true };
+  public contextMenuItems: ContextMenuItemModel[] = [
+    {text: 'Collapse the Row', target: '.e-content', id: 'collapserow'},
+    {text: 'Expand the Row', target: '.e-content', id: 'expandrow'},
+    { text: 'Collapse All', target: '.e-headercontent', id: 'collapseall' },
+    { text: 'Expand All', target: '.e-headercontent', id: 'expandall' }
+  ];
+
+  private contextMenuOpen(args: BeforeOpenCloseEventArgs): void {
+    let elem: Element = args.event.target as Element;
+    let row: Element = elem.closest('.e-row');
+    let uid: string = row && row.getAttribute('data-uid');
+    let items: NodeListOf<Element> = document.querySelectorAll('.e-menu-item');
+    for (let i: number = 0; i < items.length; i++) {
+      items.item(i).setAttribute('style','display: none;');
+    }
+    if (elem.closest('.e-row')) {
+      if ( isNullOrUndefined(uid) ||isNullOrUndefined(getValue('hasChildRecords', this.treegridObj.grid.getRowObjectFromUID(uid).data)) ||
+      !getValue('hasChildRecords', this.treegridObj.grid.getRowObjectFromUID(uid).data)) {
+        args.cancel = true;
+      } else {
+        let flag: boolean = getValue('expanded', this.treegridObj.grid.getRowObjectFromUID(uid).data);
+        let val: string = flag ? 'none' : 'block';
+        document.querySelectorAll('li#expandrow')[0].setAttribute('style', 'display: ' + val + ';');
+        val = !flag ? 'none' : 'block';
+        document.querySelectorAll('li#collapserow')[0].setAttribute('style', 'display: ' + val + ';');
+      }
+    } else {
+      let len = this.treegridObj.element.querySelectorAll('.e-treegridexpand').length;
+      if (len !== 0) {
+         document.querySelectorAll('li#collapseall')[0].setAttribute('style', 'display: block;');
+      } else {
+        document.querySelectorAll('li#expandall')[0].setAttribute('style', 'display: block;');
+      }
+    }
+  }
+
+  private contextMenuClick(args: MenuEventArgs): void {
+    if (args.item.id === 'collapserow') {
+      this.treegridObj.collapseRow(this.treegridObj.getSelectedRows()[0] as HTMLTableRowElement, this.treegridObj.getSelectedRecords()[0]);
+    } else if (args.item.id === 'expandrow') {
+      this.treegridObj.expandRow(this.treegridObj.getSelectedRows()[0] as HTMLTableRowElement, this.treegridObj.getSelectedRecords()[0]);
+    } else if (args.item.id === 'collapseall') {
+      this.treegridObj.collapseAll();
+    } else if (args.item.id === 'expandall') {
+      this.treegridObj.expandAll();
+    }
+  }
+
+  render() {
+    return (
+      <div className='control-pane'>
+        <div className='control-section'>
+          <TreeGridComponent dataSource={sampleData} treeColumnIndex={1} childMapping= 'subtasks' height='400'
+            contextMenuItems={this.contextMenuItems} contextMenuOpen={this.contextMenuOpen.bind(this)}
+            contextMenuClick={this.contextMenuClick.bind(this)} ref={treegrid=> this.treegridObj = treegrid}>
+            <ColumnsDirective>
+              <ColumnDirective field='taskID' headerText='Task ID' width='80' textAlign='Right'></ColumnDirective>
+              <ColumnDirective field='taskName' headerText='Task Name' width='210'></ColumnDirective>
+              <ColumnDirective field='startDate' headerText='Start Date' width='100' textAlign='Right'
+                format='yMd' type='date'/>
+              <ColumnDirective field='endDate' headerText='End Date' width='90' format='yMd' type='date' textAlign='Right'/>
+              <ColumnDirective field='duration' headerText='Duration' width='80' textAlign='Right' />
+              <ColumnDirective field='progress' headerText='Progress' width='80' textAlign='Right' />
+              <ColumnDirective field='priority' headerText='Priority' width='90' />
+            </ColumnsDirective>
+            <Inject services={[Page, Edit, Toolbar, ContextMenu, Sort]}/>
+          </TreeGridComponent>
+        </div>
+
+      </div>
+    )
+  }
+}
+
+const root = createRoot(document.getElementById('sample') as Element);
+root.render(<CustomContextMenu />);

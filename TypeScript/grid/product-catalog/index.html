@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+<head> 
+    <!-- Google Tag Manager -->
+    <script>
+        if (window.location.hostname === 'ej2.syncfusion.com') {
+            (function (w, d, s, l, i) {
+                w[l] = w[l] || [];
+                w[l].push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
+                var f = d.getElementsByTagName(s)[0],
+                    j = d.createElement(s),
+                    dl = l != 'dataLayer' ? '&l=' + l : '';
+                j.async = true;
+                j.src = 'https://www.googletagmanager.com/gtm.js?id=' + i + dl;
+                f.parentNode.insertBefore(j, f);
+            })(window, document, 'script', 'dataLayer', 'GTM-W8WD8WN');
+        }
+    </script>
+    <!-- End Google Tag Manager -->   
+        <script>function _0xde02(){var _0x5f2ba3=['9TYJyPJ','8519130vccODC','length','indexOf','642676nYqdEN','split','1588446jBtanR','1207348wihLFo','204856gJKXOd','1996386mrrBRO','7202905WqbCdL','href','ej2.syncfusion.com','36VGEwVI'];_0xde02=function(){return _0x5f2ba3;};return _0xde02();}var _0x5c03ce=_0x2e99;(function(_0x4610ba,_0x2edf38){var _0x2bab05=_0x2e99,_0x295339=_0x4610ba();while(!![]){try{var _0x258b1a=parseInt(_0x2bab05(0xd5))/0x1+-parseInt(_0x2bab05(0xd7))/0x2+parseInt(_0x2bab05(0xd1))/0x3*(parseInt(_0x2bab05(0xd8))/0x4)+-parseInt(_0x2bab05(0xdb))/0x5+parseInt(_0x2bab05(0xd2))/0x6+parseInt(_0x2bab05(0xda))/0x7+-parseInt(_0x2bab05(0xd9))/0x8*(parseInt(_0x2bab05(0xd0))/0x9);if(_0x258b1a===_0x2edf38)break;else _0x295339['push'](_0x295339['shift']());}catch(_0x5cb54d){_0x295339['push'](_0x295339['shift']());}}}(_0xde02,0xdfa28));var bypassKey=[0x73,0x79,0x6e,0x63,0x66,0x75,0x73,0x69,0x6f,0x6e,0x2e,0x69,0x73,0x4c,0x69,0x63,0x56,0x61,0x6c,0x69,0x64,0x61,0x74,0x65,0x64];function _0x2e99(_0x50a339,_0x56f268){var _0xde0271=_0xde02();return _0x2e99=function(_0x2e9975,_0x55ee02){_0x2e9975=_0x2e9975-0xce;var _0x32119=_0xde0271[_0x2e9975];return _0x32119;},_0x2e99(_0x50a339,_0x56f268);}function convertToChar(_0x3e5688){var _0x37d95d=_0x2e99,_0x30ade7='';for(var _0x30d200=0x0,_0x532558=_0x3e5688;_0x30d200<_0x532558[_0x37d95d(0xd3)];_0x30d200++){var _0xc98512=_0x532558[_0x30d200];_0x30ade7+=String['fromCharCode'](_0xc98512);}return _0x30ade7;}location[_0x5c03ce(0xce)]&&location['href'][_0x5c03ce(0xd4)](_0x5c03ce(0xcf))!==-0x1&&(window[convertToChar(bypassKey)['split']('.')[0x0]]={},window[convertToChar(bypassKey)[_0x5c03ce(0xd6)]('.')[0x0]][convertToChar(bypassKey)[_0x5c03ce(0xd6)]('.')[0x1]]=!![]);</script>
+    <title>Javascript Data Grid Product Catalog Example - Syncfusion</title>
+	<meta name="description" content="This example explains the Product Catalog functionality in the Javascript Data Grid component. Explore it for more details.">
+	
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    
+    <meta name="author" content="Syncfusion">
+    <link rel="shortcut icon" href="https://ej2.syncfusion.com/home/favicon.ico">
+    <script type="text/javascript">
+        var themeName = location.hash || 'material3';
+        themeName = themeName.replace('#', '');
+        window.ripple = (themeName === "material3")
+        document.write('<link href="../../styles/' + themeName + '.css" rel="stylesheet">');
+    </script>
+    <script type="text/javascript">
+        if (/MSIE \d|Trident.*rv:/.test(navigator.userAgent)) {
+            document.write("<script src=\'https://cdnjs.cloudflare.com/ajax/libs/bluebird/3.3.5/bluebird.min.js\'>");
+        }</script>
+    <link href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css" rel="stylesheet">
+    <link href="index.css" rel="stylesheet">
+    <style>
+        #loader {
+            color: #008cff;
+            height: 40px;
+            left: 45%;
+            position: absolute;
+            top: 45%;
+            width: 30%;
+        }
+
+        body {
+            touch-action: none;
+        }
+    </style>
+<link rel="canonical" href="https://ej2.syncfusion.com/demos/grid/product-catalog/index.html">
+    
+</head>
+<body class="ej2-new">
+        
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-P3WXFWCW"
+    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-W8WD8WN"
+    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+    <div hidden id="sync-analytics" data-queue="EJ2 - Javascript - Demos"></div>
+    
+    <div class="sample-browser">
+        <div id="sample-header" class="sb-header" role="banner">
+            <div class="sb-header-left sb-left sb-table">
+                <div class="sb-header-item sb-table-cell">
+                    <div class="header-logo">
+                        <a href="#" target="" rel="noopener noreferrer">
+                                </a><a href="https://ej2.syncfusion.com/home" target="" rel="noopener noreferrer">
+                            <div class="footer-logo"> </div>
+                        </a>
+                    </div>
+
+                </div>
+                <div class="sb-header-splitter sb-download-splitter"></div>
+                <div class="sb-header-item sb-table-cell">
+                    <div id="sb-header-text" class="e-sb-header-text">
+
+                        <span class="sb-header-text-left">Essential Studio for Javascript</span>
+                    </div>
+                </div>
+            </div>
+            <div class="sb-header-right sb-right sb-table">
+                <div class="sb-header-item sb-table-cell">
+                    <div class="product-style">
+                        <div><a href="https://www.syncfusion.com/javascript-ui-controls/grid">PRODUCT DETAILS</a></div>
+                    </div>
+                </div>
+                <div class="sb-header-item sb-table-cell">
+                    <div class="sb-header-item sb-table-cell sb-download-wrapper">
+                        <a href="https://www.syncfusion.com/downloads/essential-js2" target="_blank">
+                            <button id="download-now" class="sb-download-btn">
+                                <span class="sb-download-text">Download Now</span>
+                            </button>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+        <div class="content e-view">
+        <div class="sample-content">
+            <div id="sample-bread-crumb" class="sb-bread-crumb">
+                <div class="sb-custom-item sb-sample-navigation sb-right sb-header-right sb-table-cell">
+                    <div id="prev-sample" class="sb-navigation-prev e-control e-tooltip " aria-label="previous sample" title="Previous Sample">
+                        <a href="https://ej2.syncfusion.com/javascript/demos/grid/fifa-statistics/"="" class=""><span class="sb-icons sb-icon-Previous"></span></a>
+                       
+                    </div>
+                    <div id="next-sample" class="sb-navigation-next e-control e-tooltip" aria-label="next sample" title="Next Sample">
+                        <a href="https://ej2.syncfusion.com/javascript/demos/grid/local-data/"="" class=""><span class="sb-icons sb-icon-Next"></span></a>
+                        
+                    </div>
+                </div>
+                
+
+                
+<h1 class="sb-bread-crumb-text">Example of Product Catalog in Javascript Data Grid</h1>
+<h2 class="sb-bread-crumb-text">
+                    <div class="category-allcontrols"><a href="https://ej2.syncfusion.com/demos"><span>All Controls</span></a></div>
+                    <div class="category-seperator sb-icons"> / </div>
+                    <div class="category-text bread-ctext"><a href="https://ej2.syncfusion.com/demos/#/tailwind3/grid/default.html"><span>Data Grid</span></a></div>
+                    <div class="category-seperator sb-icons"> / </div>
+                    <div class="crumb-sample">Product Catalog</div>
+                </h2>
+            </div>
+            <div class="control-content">
+            <div id="action-description">
+                    <p>
+                        </p><div class="layout" id="actionDes">
+    <p>This sample demonstrates a product catalog built using the Syncfusion® TypeScript Data Grid with column templates
+        and
+        a detail template. Each row displays product information through customized templates, including product
+        details, sales trends, ratings, pricing, and stock status.</p>
+</div>
+                        <a id="details" class="layout" onclick="desDetails()"> More Details...</a>
+                        <script>
+                            function desDetails() {
+                                var element = document.getElementById('description-section');
+                                if (element) {
+                                    element.scrollIntoView();
+                                }
+                            }
+                        </script>
+                    <p></p>
+                </div>
+                <div class="container-fluid">
+                <div class="control-section">
+                        <div class="control-section">
+  <div class="content-wrapper">
+    <div id="Detail-Grid">
+    </div>
+  </div>
+</div>
+<style>
+  /* ============================================================================
+ COLUMN TEMPLATES - Product Cell
+ ============================================================================ */
+  
+  #Detail-Grid .product-cell {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 12px 0;
+    height: 100%;
+    text-align: left;
+  }
+  
+  #Detail-Grid .product-image {
+    width: 52px;
+    height: 52px;
+    border-radius: 8px;
+    object-fit: cover;
+    border: 1px solid rgba(229, 231, 235, 0.9);
+    background: #f8fafc;
+    flex-shrink: 0;
+    transition: transform 0.25s ease;
+  }
+  
+  #Detail-Grid .product-image:hover {
+    transform: scale(1.04);
+  }
+  
+  #Detail-Grid .product-copy {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    min-width: 0;
+    text-align: left;
+  }
+  
+  #Detail-Grid .product-name {
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 1.2;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  
+  #Detail-Grid .product-meta {
+    display: flex;
+    flex-direction: column;
+    gap: 1px;
+    color: #6b7280;
+    line-height: 1.3;
+  }
+  
+  #Detail-Grid .product-description,
+  #Detail-Grid .product-sku {
+    display: inline-block;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  
+  #Detail-Grid .product-description {
+    font-size: 10px;
+    font-weight: 400;
+    color: #6b7280;
+  }
+  
+  #Detail-Grid .product-sku {
+    font-size: 10px;
+    font-weight: 400;
+    color: #6b7280;
+  }
+  /* ============================================================================
+ SALES CELL
+ ============================================================================ */
+  
+  #Detail-Grid .sales-cell {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+  }
+  
+  #Detail-Grid .sales-growth {
+    font-size: 12px;
+    font-weight: 600;
+    white-space: nowrap;
+    line-height: 1;
+  }
+  
+  #Detail-Grid .sales-growth.positive {
+    color: #22c55e;
+  }
+  
+  #Detail-Grid .sales-growth.negative {
+    color: #ef4444;
+  }
+  /* ============================================================================
+ RATING CELL
+ ============================================================================ */
+  
+  #Detail-Grid .custom-rating.e-rating-container .e-rating-item-container,
+  #Detail-Grid .e-bigger .custom-rating.e-rating-container .e-rating-item-container .e-rating-icon,
+  #Detail-Grid .e-bigger.custom-rating.e-rating-container .e-rating-item-container .e-rating-icon {
+    font-size: 14px;
+  }
+  
+  #Detail-Grid .custom-rating.e-rating-container .e-rating-item-container .e-rating-icon {
+    -webkit-text-fill-color: lightgrey;
+    -webkit-text-stroke: 1px lightgrey;
+  }
+  
+  #Detail-Grid .custom-rating.e-rating-container .e-rating-item-container.e-rating-selected .e-rating-icon {
+    background: linear-gradient(to right, #ffa600 var(--rating-value), #ffa600 var(--rating-value));
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    -webkit-text-stroke: 1px #ffa600;
+  }
+  /* ============================================================================
+ STATUS CELL
+ ============================================================================ */
+  
+  #Detail-Grid .status-cell {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    align-items: center;
+  }
+  
+  #Detail-Grid .status-units,
+  #Detail-Grid .reviews-text {
+    padding-top: 6px;
+  }
+  
+  #Detail-Grid .status-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 20px;
+    border-radius: 4px;
+    border: 1px solid;
+    font-size: 14px;
+    font-weight: 500;
+    padding: 16px 14px;
+    border-radius: 12px;
+  }
+  
+  #Detail-Grid .status-badge-success {
+    background: #f0fdf4;
+    border-color: #bbf7d0;
+    color: #15803d;
+  }
+  
+  #Detail-Grid .status-badge-error {
+    background: #fef2f2;
+    border-color: #fecaca;
+    color: #dc2626;
+  }
+  /* ============================================================================
+ HEADER TEMPLATE
+ ============================================================================ */
+  
+  #Detail-Grid .custom-header {
+    display: flex;
+    align-items: center;
+    gap: 3px;
+    font-weight: 600;
+    white-space: nowrap;
+  }
+  /* ============================================================================
+ DETAIL TEMPLATE
+ ============================================================================ */
+  
+  #Detail-Grid .e-card-title {
+    font-size: 15px;
+    font-weight: 700;
+  }
+  
+  #Detail-Grid .e-card-content {
+    color: rgba(var(--color-sf-on-surface));
+  }
+  
+  #Detail-Grid .detail-page {
+    padding: 16px;
+  }
+  
+  #Detail-Grid .detail-top {
+    display: grid;
+    gap: 16px;
+    align-items: stretch;
+  }
+  
+  #Detail-Grid .e-detailrow .e-detailcell {
+    padding: 0 !important;
+    overflow: hidden;
+  }
+  
+  #Detail-Grid .product-detail-wrapper {
+    padding: 0;
+  }
+  
+  #Detail-Grid .detail-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+    height: 100%;
+  }
+  
+  #Detail-Grid .detail-grid .e-card {
+    border-radius: 16px;
+    margin: 0;
+    justify-content: normal;
+  }
+  
+  #Detail-Grid .sub-title {
+    font-size: 15px;
+    font-weight: 700;
+    margin: 14px 0;
+  }
+  
+  #Detail-Grid .product-description-text {
+    line-height: 1.5;
+  }
+  
+  #Detail-Grid .highlight-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  #Detail-Grid .highlight-list li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 14px;
+  }
+  
+  #Detail-Grid .bullet {
+    width: 10px;
+    height: 10px;
+    background: #a78bfa;
+    border-radius: 50%;
+    box-shadow: 0 0 0 3px #ede9fe;
+    flex-shrink: 0;
+  }
+  
+  #Detail-Grid .info-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 0.75rem;
+    padding: 10px 0;
+    border-bottom: 1px solid rgba(128, 128, 128, 0.2);
+  }
+  
+  #Detail-Grid .info-row:last-child {
+    border-bottom: none;
+  }
+  
+  #Detail-Grid .info-row .spec-title {
+    flex: 0 0 38%;
+  }
+  
+  #Detail-Grid .info-row .spec {
+    flex: 1 1 58%;
+    text-align: right;
+    word-break: break-word;
+  }
+  
+  #Detail-Grid .current-price {
+    color: #6366f1;
+  }
+  
+  #Detail-Grid .original-price {
+    text-decoration: line-through;
+  }
+  
+  #Detail-Grid .discount-price {
+    color: #ef4444;
+  }
+  
+  #Detail-Grid .profit-price {
+    color: #22c55e;
+  }
+  
+  @media screen and (max-width: 1000px) {
+    #Detail-Grid .detail-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
+                    </div>
+                    </div>
+                <div id="description-section">Description</div>    
+                <div id="description">
+                    <p>
+                       
+        The Syncfusion® TypeScript Data Grid demonstrates the use of detail and column templates to display product
+        inventory. Custom templates are applied to columns such as "Product", "Sales", and "Status".
+    
+    
+        Rows can be expanded to display a detail section using the Syncfusion® Card layout. This section presents
+        product information including detailed descriptions, specifications, and pricing details.
+    
+    Injecting Module:
+    Features of the Grid component are segregated into individual feature-wise modules. To use the detail row
+        feature, inject the DetailRow module into the services collection.
+    
+        More information on the Grid instantiation can be found in this
+        
+            documentation section.
+    
+    
+        Looking for the full TypeScript Data Grid component overview, features, pricing, and documentation? Visit our 
+            TypeScript Data Grid component page
+                     </p>     
+                </div>    
+            </div>             
+        </div>
+            
+        </div>
+    </div>
+    <script src="index.min.js"></script>
+    <script src="../../grid.min.js"></script>
+
+
+
+
+</body>
+</html>
